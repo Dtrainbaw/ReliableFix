@@ -1,0 +1,96 @@
+import argparse
+import json
+import subprocess
+import sys
+import time
+import uuid
+from pathlib import Path
+
+from .core import Task, Workspace, digest
+from .model import Actions, ChatModel, RULES
+from .sandbox import Docker, IMAGE
+from .verifier import verify
+
+
+def run(path, model, steps, root, sandbox):
+    run_id = uuid.uuid4().hex
+    directory = (root / run_id).resolve()
+    directory.mkdir(parents=True)
+    trace = directory / "trace.jsonl"
+    started = time.monotonic()
+    def event(kind, **fields):
+        with trace.open("a", encoding="utf-8") as out:
+            out.write(json.dumps(dict(run=run_id, t=round(time.monotonic()-started, 4),
+                                      event=kind, **fields), ensure_ascii=True) + "\n")
+
+    state = "budget_exhausted"
+    reason = ""
+    evidence = None
+    try:
+        code_id = {p.name: digest(p.read_bytes()) for p in Path(__file__).parent.glob("*.py")}
+        event("run.start", backend=model.name, model=model.model, budget=steps, image=IMAGE,
+              implementation=code_id)
+        task = Task(path)
+        (directory / "task.json").write_bytes(path.read_bytes())
+        event("task.loaded", task=task.name, commit=task.commit, manifest=digest(path.read_bytes()))
+        checks = sandbox.probe()
+        event("sandbox.ready", checks=checks)
+        workspace = Workspace(task.snapshot())
+        history = [dict(role="system", content=RULES),
+                   dict(role="user", content=task.issue + "\nFiles: " + ", ".join(task.paths))]
+        for step in range(1, steps + 1):
+            event("model.request", step=step, messages_sha256=digest(json.dumps(history).encode()))
+            raw, usage = model.action(history)
+            event("model.response", step=step, action=raw, usage=usage)
+            history.append(dict(role="assistant", content=raw))
+            try:
+                action = json.loads(raw)
+                if not isinstance(action, dict):
+                    raise ValueError("expected action object")
+            except (ValueError, TypeError):
+                action = {}
+            if action == {"tool":"submit"}:
+                event("agent.end", step=step, reason="submitted")
+                changes = workspace.freeze()
+                (directory / "candidate.diff").write_bytes(workspace.diff().encode())
+                evidence = verify(task, changes, sandbox, directory, event)
+                state = "succeeded" if evidence["passed"] and changes else "verification_failed"
+                break
+            try:
+                if action:
+                    observation = workspace.act(action)
+                else:
+                    observation = {"tool_error": "expected nonempty action object"}
+            except (KeyError, TypeError, ValueError) as error:
+                observation = {"tool_error": str(error)}
+            event("tool.result", step=step, observation=observation)
+            history.append(dict(role="user", content=json.dumps(observation)))
+    except subprocess.TimeoutExpired as error:
+        state, reason = "timeout", f"subprocess exceeded {error.timeout} seconds"
+    except KeyboardInterrupt:
+        state = "cancelled"
+    except Exception as error:
+        state, reason = "environment_error", f"{type(error).__name__}: {error}"
+    event("run.end", state=state, reason=reason, verification=evidence)
+    result = dict(run=run_id, state=state, reason=reason, verification=evidence)
+    (directory / "result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("task", type=Path)
+    backends = parser.add_mutually_exclusive_group()
+    backends.add_argument("--script", type=Path)
+    backends.add_argument("--interactive", action="store_true")
+    parser.add_argument("--steps", type=int, default=10, choices=range(1, 33), metavar="1..32")
+    parser.add_argument("--runs", type=Path, default=Path("runs"))
+    args = parser.parse_args()
+    model = Actions(args.script) if args.script or args.interactive else ChatModel()
+    result = run(args.task, model, args.steps, args.runs, Docker())
+    print(json.dumps(result, ensure_ascii=True), flush=True)
+    return 0 if result["state"] == "succeeded" else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

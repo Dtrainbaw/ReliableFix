@@ -1,0 +1,20 @@
+[
+  {
+    "tool": "search",
+    "query": "def all_unique"
+  },
+  {
+    "tool": "read",
+    "path": "more_itertools/more.py",
+    "line": 4264
+  },
+  {
+    "tool": "replace",
+    "path": "more_itertools/more.py",
+    "old": "for element in map(key, iterable) if key else iterable:",
+    "new": "for element in map(key, iterable):"
+  },
+  {
+    "tool": "submit"
+  }
+]

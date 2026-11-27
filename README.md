@@ -28,3 +28,5 @@ $env:PYTEST_DISABLE_PLUGIN_AUTOLOAD = '1'
 每次运行在 `runs/<run-id>/` 生成独立结果。先读 `result.json`，再读对应的 `trace.jsonl`、`candidate.diff`、`candidate.json`、`observations.json` 和 `pytest.txt`。提前终止的运行只产生已到达阶段的证据。新任务由可信操作者编写清单，列出固定 Git commit、允许读取与编辑的 Python 文件、操作程序及期望 JSON。候选只能修改清单声明的源码。pytest 在控制侧比较实际响应，候选代码只在容器内执行。
 
 [实施计划](docs/core-delivery-plan.md) · [已确认架构决策](docs/adr-core.md)
+
+第二阶段已完成六题资格检查和 Baseline 实验。[批量复跑](benchmark/README.md)

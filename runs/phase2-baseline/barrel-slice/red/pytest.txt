@@ -1,0 +1,24 @@
+FF.                                                                      [100%]
+================================== FAILURES ===================================
+___________________________ test_observation[clamp] ___________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 5, in...ce() must be None or an integer: 0 <= x <= sys.maxsize.\n', 'exit': 1, 'expected': [0, 1, 2, 3, 4], 'id': 'clamp', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\..\reliablefix\oracle.py:17: AssertionError
+__________________________ test_observation[matrix] ___________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 7, in...t for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n', 'exit': 1, 'expected': True, 'id': 'matrix', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\..\reliablefix\oracle.py:17: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[clamp] - assert 1 == 0
+FAILED \\.\nul::test_observation[matrix] - assert 1 == 0
+2 failed, 1 passed in 0.20s

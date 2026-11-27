@@ -1,0 +1,27 @@
+{
+  "commit": "eaedbf3cf1b70f1a951d22eab8e1bceba42efef7",
+  "manifests": {
+    "all-unique.json": "6e1343052ff9cc7189b2e5ee72b4ef635cfa8f3a07e0e705ea6ae2541d9c6376",
+    "huge-range.json": "a0f5d1e4e45a166013f06b1a39e0ed7083b6db265ccdb58e9c25eb860047751b",
+    "lazy-slice.json": "78530e41fb5d8e8d10647f96890549c0b54fbfe32d990506cfba52e7ed232a32",
+    "zero-readline.json": "38b5a0b669ba7038b04f976cf5849f2c384ea21fcbcaeefa246078302a3af46c",
+    "multi-self.json": "b0f880a9121499efc49569b7349eaf8887cf80cb9f94fecf7684e866ac18df87",
+    "barrel-slice.json": "a4c0b9d271feb88ba86773e2da7488d4ebae72ac613e7243301a351723965ef9"
+  },
+  "suite": "151a1a646c02bb6faa26abffb18716303196929df0dfc55e2157d5dbff6080dd",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "thinking": "disabled",
+  "steps": 10,
+  "max_output_tokens": 2048,
+  "image": "python@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b",
+  "tools": [
+    "search",
+    "read",
+    "replace",
+    "submit"
+  ],
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "pytest": "9.0.3"
+}

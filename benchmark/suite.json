@@ -1,0 +1,48 @@
+[
+  {
+    "task": "all-unique",
+    "fix": "71e070b35d8c136484e91189719c2a4eccd36fc3",
+    "red": [
+      "falsey-key"
+    ]
+  },
+  {
+    "task": "huge-range",
+    "fix": "c629214760c78c0a2235e896d335cccfb3a64466",
+    "red": [
+      "equal",
+      "hash"
+    ]
+  },
+  {
+    "task": "lazy-slice",
+    "fix": "e6ce1b0f65a57c459fc5004ad84158447b65b0ac",
+    "red": [
+      "bounded"
+    ]
+  },
+  {
+    "task": "zero-readline",
+    "fix": "73838fc27f1ee99f84fce7ab5ad52fb07cc4524c",
+    "red": [
+      "memory",
+      "rolled"
+    ]
+  },
+  {
+    "task": "multi-self",
+    "fix": "8a49b74eb9854f781f64d3a5d55f82482fe49685",
+    "red": [
+      "OrderedMultiDict",
+      "QueryParamDict"
+    ]
+  },
+  {
+    "task": "barrel-slice",
+    "fix": "448b1db11afdde8edaf7c2c280a5b38f0d8672a7",
+    "red": [
+      "clamp",
+      "matrix"
+    ]
+  }
+]

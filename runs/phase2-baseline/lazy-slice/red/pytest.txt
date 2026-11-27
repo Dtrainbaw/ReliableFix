@@ -1,0 +1,14 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+__________________________ test_observation[bounded] __________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 7, in...ring>", line 5, in source\nRuntimeError: unneeded read\n', 'exit': 1, 'expected': [[4, 2, 0], 0], 'id': 'bounded', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\..\reliablefix\oracle.py:17: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[bounded] - assert 1 == 0
+1 failed, 1 passed in 0.18s

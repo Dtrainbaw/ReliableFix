@@ -1,0 +1,66 @@
+{
+  "id": "zero-readline",
+  "repo": "../experiments/boltons.git",
+  "commit": "8a49b74eb9854f781f64d3a5d55f82482fe49685",
+  "issue": "SpooledStringIO.readline(0) can consume text. A zero-size line read should preserve the stream position, including after rollover.",
+  "files": [
+    "boltons/__init__.py",
+    "boltons/cacheutils.py",
+    "boltons/debugutils.py",
+    "boltons/deprutils.py",
+    "boltons/dictutils.py",
+    "boltons/easterutils.py",
+    "boltons/ecoutils.py",
+    "boltons/excutils.py",
+    "boltons/fileutils.py",
+    "boltons/formatutils.py",
+    "boltons/funcutils.py",
+    "boltons/gcutils.py",
+    "boltons/ioutils.py",
+    "boltons/iterutils.py",
+    "boltons/jsonutils.py",
+    "boltons/listutils.py",
+    "boltons/mathutils.py",
+    "boltons/mboxutils.py",
+    "boltons/namedutils.py",
+    "boltons/pathutils.py",
+    "boltons/queueutils.py",
+    "boltons/setutils.py",
+    "boltons/socketutils.py",
+    "boltons/statsutils.py",
+    "boltons/strutils.py",
+    "boltons/tableutils.py",
+    "boltons/tbutils.py",
+    "boltons/timeutils.py",
+    "boltons/typeutils.py",
+    "boltons/urlutils.py"
+  ],
+  "cases": [
+    {
+      "id": "memory",
+      "program": "import json\nfrom boltons.ioutils import SpooledStringIO\nf=SpooledStringIO()\nf.write('a\\nb')\nf.seek(0)\nprint(json.dumps([f.readline(0),f.tell(),f.readline()]))",
+      "expected": [
+        "",
+        0,
+        "a\n"
+      ]
+    },
+    {
+      "id": "rolled",
+      "program": "import json\nfrom boltons.ioutils import SpooledStringIO\nf=SpooledStringIO()\nf.write('a\\nb')\nf.seek(0)\nf.rollover()\nf.seek(0)\nprint(json.dumps([f.readline(0),f.tell(),f.readline()]))",
+      "expected": [
+        "",
+        0,
+        "a\n"
+      ]
+    },
+    {
+      "id": "normal",
+      "program": "import json\nfrom boltons.ioutils import SpooledStringIO\nf=SpooledStringIO()\nf.write('a\\nb')\nf.seek(0)\nprint(json.dumps([f.readline(),f.readline()]))",
+      "expected": [
+        "a\n",
+        "b"
+      ]
+    }
+  ]
+}

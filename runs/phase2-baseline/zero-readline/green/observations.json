@@ -1,0 +1,1 @@
+[{"id": "memory", "exit": 0, "valid": true, "actual": ["", 0, "a\n"], "expected": ["", 0, "a\n"]}, {"id": "rolled", "exit": 0, "valid": true, "actual": ["", 0, "a\n"], "expected": ["", 0, "a\n"]}, {"id": "normal", "exit": 0, "valid": true, "actual": ["a\n", "b"], "expected": ["a\n", "b"]}]

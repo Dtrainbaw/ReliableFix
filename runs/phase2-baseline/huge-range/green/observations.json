@@ -1,0 +1,1 @@
+[{"id": "equal", "exit": 0, "valid": true, "actual": [true, true], "expected": [true, true]}, {"id": "hash", "exit": 0, "valid": true, "actual": true, "expected": true}, {"id": "small", "exit": 0, "valid": true, "actual": [true, true], "expected": [true, true]}]

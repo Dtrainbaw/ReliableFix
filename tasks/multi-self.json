@@ -1,0 +1,118 @@
+{
+  "id": "multi-self",
+  "repo": "../experiments/boltons.git",
+  "commit": "1c2db4664d24cea0f3f466772c730a5f78919b36",
+  "issue": "Self-extension of ordered multi-value dictionaries drops repeated entries. Preserve insertion order and duplicates, including for URL query parameters.",
+  "files": [
+    "boltons/__init__.py",
+    "boltons/cacheutils.py",
+    "boltons/debugutils.py",
+    "boltons/deprutils.py",
+    "boltons/dictutils.py",
+    "boltons/easterutils.py",
+    "boltons/ecoutils.py",
+    "boltons/excutils.py",
+    "boltons/fileutils.py",
+    "boltons/formatutils.py",
+    "boltons/funcutils.py",
+    "boltons/gcutils.py",
+    "boltons/ioutils.py",
+    "boltons/iterutils.py",
+    "boltons/jsonutils.py",
+    "boltons/listutils.py",
+    "boltons/mathutils.py",
+    "boltons/mboxutils.py",
+    "boltons/namedutils.py",
+    "boltons/pathutils.py",
+    "boltons/queueutils.py",
+    "boltons/setutils.py",
+    "boltons/socketutils.py",
+    "boltons/statsutils.py",
+    "boltons/strutils.py",
+    "boltons/tableutils.py",
+    "boltons/tbutils.py",
+    "boltons/timeutils.py",
+    "boltons/typeutils.py",
+    "boltons/urlutils.py"
+  ],
+  "cases": [
+    {
+      "id": "OrderedMultiDict",
+      "program": "import json\nfrom boltons.dictutils import OrderedMultiDict\nfrom boltons.urlutils import QueryParamDict\npairs=[('a',1),('b',2),('a',3)]\nm=OrderedMultiDict(pairs)\nm.update_extend(m)\nprint(json.dumps(m.items(multi=True)))",
+      "expected": [
+        [
+          "a",
+          1
+        ],
+        [
+          "b",
+          2
+        ],
+        [
+          "a",
+          3
+        ],
+        [
+          "a",
+          1
+        ],
+        [
+          "b",
+          2
+        ],
+        [
+          "a",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "QueryParamDict",
+      "program": "import json\nfrom boltons.dictutils import OrderedMultiDict\nfrom boltons.urlutils import QueryParamDict\npairs=[('a',1),('b',2),('a',3)]\nm=QueryParamDict(pairs)\nm.update_extend(m)\nprint(json.dumps(m.items(multi=True)))",
+      "expected": [
+        [
+          "a",
+          1
+        ],
+        [
+          "b",
+          2
+        ],
+        [
+          "a",
+          3
+        ],
+        [
+          "a",
+          1
+        ],
+        [
+          "b",
+          2
+        ],
+        [
+          "a",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "other",
+      "program": "import json\nfrom boltons.dictutils import OrderedMultiDict\nfrom boltons.urlutils import QueryParamDict\npairs=[('a',1),('b',2),('a',3)]\nm=OrderedMultiDict()\nm.update_extend(OrderedMultiDict(pairs))\nprint(json.dumps(m.items(multi=True)))",
+      "expected": [
+        [
+          "a",
+          1
+        ],
+        [
+          "b",
+          2
+        ],
+        [
+          "a",
+          3
+        ]
+      ]
+    }
+  ]
+}

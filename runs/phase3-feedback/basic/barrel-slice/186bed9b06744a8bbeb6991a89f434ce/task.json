@@ -1,0 +1,65 @@
+{
+  "id": "barrel-slice",
+  "repo": "../experiments/boltons.git",
+  "commit": "967864f89791509f9eb36b22b4579d36b72a6df2",
+  "issue": "Slicing a BarrelList diverges from ordinary Python lists for out-of-range endpoints and reverse strides. Preserve normal forward slices.",
+  "files": [
+    "boltons/__init__.py",
+    "boltons/cacheutils.py",
+    "boltons/debugutils.py",
+    "boltons/deprutils.py",
+    "boltons/dictutils.py",
+    "boltons/easterutils.py",
+    "boltons/ecoutils.py",
+    "boltons/excutils.py",
+    "boltons/fileutils.py",
+    "boltons/formatutils.py",
+    "boltons/funcutils.py",
+    "boltons/gcutils.py",
+    "boltons/ioutils.py",
+    "boltons/iterutils.py",
+    "boltons/jsonutils.py",
+    "boltons/listutils.py",
+    "boltons/mathutils.py",
+    "boltons/mboxutils.py",
+    "boltons/namedutils.py",
+    "boltons/pathutils.py",
+    "boltons/queueutils.py",
+    "boltons/setutils.py",
+    "boltons/socketutils.py",
+    "boltons/statsutils.py",
+    "boltons/strutils.py",
+    "boltons/tableutils.py",
+    "boltons/tbutils.py",
+    "boltons/timeutils.py",
+    "boltons/typeutils.py",
+    "boltons/urlutils.py"
+  ],
+  "cases": [
+    {
+      "id": "clamp",
+      "program": "import json\nfrom boltons.listutils import BarrelList\nref=list(range(8))\nb=BarrelList(ref)\nprint(json.dumps(list(b[-20:5])))",
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "matrix",
+      "program": "import json\nfrom boltons.listutils import BarrelList\nref=list(range(8))\nb=BarrelList(ref)\nfrom itertools import product\nbounds=(None,-20,-1,0,2,20)\nprint(json.dumps(all(list(b[slice(i,j,k)])==ref[slice(i,j,k)] for i,j,k in product(bounds,bounds,(-3,-1,1,2)))))",
+      "expected": true
+    },
+    {
+      "id": "forward",
+      "program": "import json\nfrom boltons.listutils import BarrelList\nref=list(range(8))\nb=BarrelList(ref)\nprint(json.dumps(list(b[1:6:2])))",
+      "expected": [
+        1,
+        3,
+        5
+      ]
+    }
+  ]
+}

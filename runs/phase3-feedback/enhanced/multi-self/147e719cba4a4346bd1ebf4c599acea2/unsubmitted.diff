@@ -1,0 +1,11 @@
+--- a/boltons/dictutils.py
++++ b/boltons/dictutils.py
+@@ -322,7 +322,7 @@
+         instead of overwriting them.
+         """
+         if E is self:
+-            iterator = iter(E.items())
++            iterator = E.iteritems(multi=True)
+         elif isinstance(E, OrderedMultiDict):
+             iterator = E.iteritems(multi=True)
+         elif hasattr(E, 'keys'):

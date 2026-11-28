@@ -1,0 +1,761 @@
+{
+  "historical": {
+    "totals": {
+      "calls": 55,
+      "tools": 53,
+      "tool_errors": 31,
+      "input": 141794,
+      "output": 21167,
+      "seconds": 136.7151,
+      "recovered": 10,
+      "opportunities": 28,
+      "successes": 1,
+      "tasks": 6,
+      "categories": {
+        "format": 31
+      }
+    },
+    "rows": [
+      {
+        "task": "all-unique",
+        "state": "succeeded",
+        "run": "772d988e773a4dbf9a1a3a264b8206d5",
+        "reason": "succeeded",
+        "calls": 5,
+        "tools": 4,
+        "tool_errors": 1,
+        "input": 2046,
+        "output": 106,
+        "seconds": 9.2579,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "tool_selector"
+          }
+        ],
+        "first_edit": 4,
+        "opportunities": 1,
+        "recovered": 1
+      },
+      {
+        "task": "huge-range",
+        "state": "budget_exhausted",
+        "run": "4918e8213b164d63906f3a4bf8f79fe9",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 10,
+        "input": 2889,
+        "output": 126,
+        "seconds": 8.0608,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 2,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 3,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 4,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 5,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 6,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 7,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 8,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 9,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 10,
+            "category": "format",
+            "code": "tool_selector"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 9,
+        "recovered": 0
+      },
+      {
+        "task": "lazy-slice",
+        "state": "budget_exhausted",
+        "run": "97bfc32315f94725b69b069852b28f2e",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 2,
+        "input": 17706,
+        "output": 205,
+        "seconds": 9.1722,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "tool_selector"
+          },
+          {
+            "step": 7,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 2,
+        "recovered": 2
+      },
+      {
+        "task": "zero-readline",
+        "state": "verification_failed",
+        "run": "da2b11d544ee490fa0d33d3b38a830f0",
+        "reason": "verification_failed",
+        "calls": 10,
+        "tools": 9,
+        "tool_errors": 4,
+        "input": 12672,
+        "output": 381,
+        "seconds": 22.2369,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 2,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 4,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 9,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 4,
+        "recovered": 3
+      },
+      {
+        "task": "multi-self",
+        "state": "budget_exhausted",
+        "run": "4912f466eba6411c9b24be0bfcea4223",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 9,
+        "input": 92207,
+        "output": 18450,
+        "seconds": 68.9202,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 2,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 3,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 4,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 5,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 6,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 8,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 9,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 10,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 8,
+        "recovered": 1
+      },
+      {
+        "task": "barrel-slice",
+        "state": "budget_exhausted",
+        "run": "22411ea19a4642bfb5cd3c1e07925d2d",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 5,
+        "input": 14274,
+        "output": 1899,
+        "seconds": 19.0671,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 4,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 6,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 9,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 10,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 4,
+        "recovered": 3
+      }
+    ]
+  },
+  "basic": {
+    "totals": {
+      "calls": 57,
+      "tools": 55,
+      "tool_errors": 35,
+      "input": 161635,
+      "output": 23312,
+      "seconds": 156.6716,
+      "recovered": 5,
+      "opportunities": 31,
+      "successes": 1,
+      "tasks": 6,
+      "categories": {
+        "argument": 8,
+        "format": 27
+      }
+    },
+    "rows": [
+      {
+        "task": "all-unique",
+        "state": "budget_exhausted",
+        "run": "4cf5b5d81e5d497f9de9e01ecdce1dc9",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 7,
+        "input": 6777,
+        "output": 197,
+        "seconds": 7.5933,
+        "errors": [
+          {
+            "step": 4,
+            "category": "argument",
+            "code": "submit_fields"
+          },
+          {
+            "step": 5,
+            "category": "argument",
+            "code": "submit_fields"
+          },
+          {
+            "step": 6,
+            "category": "argument",
+            "code": "submit_fields"
+          },
+          {
+            "step": 7,
+            "category": "argument",
+            "code": "submit_fields"
+          },
+          {
+            "step": 8,
+            "category": "argument",
+            "code": "submit_fields"
+          },
+          {
+            "step": 9,
+            "category": "argument",
+            "code": "submit_fields"
+          },
+          {
+            "step": 10,
+            "category": "argument",
+            "code": "submit_fields"
+          }
+        ],
+        "first_edit": 3,
+        "opportunities": 6,
+        "recovered": 0
+      },
+      {
+        "task": "huge-range",
+        "state": "budget_exhausted",
+        "run": "aa092315da774f4d847986f921f1e449",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 10,
+        "input": 3715,
+        "output": 286,
+        "seconds": 7.6301,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 2,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 3,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 4,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 5,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 6,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 7,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 8,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 9,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 10,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 9,
+        "recovered": 0
+      },
+      {
+        "task": "lazy-slice",
+        "state": "budget_exhausted",
+        "run": "a261f7a914aa4018a05780c0ca2ca944",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 5,
+        "input": 18605,
+        "output": 854,
+        "seconds": 11.0108,
+        "errors": [
+          {
+            "step": 5,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 6,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 7,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 9,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 10,
+            "category": "argument",
+            "code": "submit_fields"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 4,
+        "recovered": 1
+      },
+      {
+        "task": "zero-readline",
+        "state": "succeeded",
+        "run": "e263c9737d9b479bb9ae3464ffba45eb",
+        "reason": "succeeded",
+        "calls": 8,
+        "tools": 7,
+        "tool_errors": 1,
+        "input": 11057,
+        "output": 290,
+        "seconds": 19.1223,
+        "errors": [
+          {
+            "step": 4,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": 7,
+        "opportunities": 1,
+        "recovered": 1
+      },
+      {
+        "task": "multi-self",
+        "state": "budget_exhausted",
+        "run": "13b1da76080f4ea688b2a38435bda442",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 9,
+        "input": 86743,
+        "output": 18450,
+        "seconds": 72.3227,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 2,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 4,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 5,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 6,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 7,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 8,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 9,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 10,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 8,
+        "recovered": 1
+      },
+      {
+        "task": "barrel-slice",
+        "state": "verification_failed",
+        "run": "186bed9b06744a8bbeb6991a89f434ce",
+        "reason": "verification_failed",
+        "calls": 9,
+        "tools": 8,
+        "tool_errors": 3,
+        "input": 34738,
+        "output": 3235,
+        "seconds": 38.9924,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 2,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 8,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 3,
+        "recovered": 2
+      }
+    ]
+  },
+  "enhanced": {
+    "totals": {
+      "calls": 53,
+      "tools": 51,
+      "tool_errors": 13,
+      "input": 111893,
+      "output": 8435,
+      "seconds": 92.2152,
+      "recovered": 12,
+      "opportunities": 12,
+      "successes": 2,
+      "tasks": 6,
+      "categories": {
+        "format": 13
+      }
+    },
+    "rows": [
+      {
+        "task": "all-unique",
+        "state": "succeeded",
+        "run": "7f0cac9f3154487d9c4a9d4e6d9028fb",
+        "reason": "succeeded",
+        "calls": 5,
+        "tools": 4,
+        "tool_errors": 1,
+        "input": 10414,
+        "output": 2138,
+        "seconds": 16.0626,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": 4,
+        "opportunities": 1,
+        "recovered": 1
+      },
+      {
+        "task": "huge-range",
+        "state": "budget_exhausted",
+        "run": "d44ce67b46294df1961e71ae32214c48",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 2,
+        "input": 16573,
+        "output": 271,
+        "seconds": 8.3071,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 8,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 2,
+        "recovered": 2
+      },
+      {
+        "task": "lazy-slice",
+        "state": "budget_exhausted",
+        "run": "0ec3284da9e045d2a50cab6896ece4b4",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 1,
+        "input": 16259,
+        "output": 1152,
+        "seconds": 12.5921,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": 7,
+        "opportunities": 1,
+        "recovered": 1
+      },
+      {
+        "task": "zero-readline",
+        "state": "succeeded",
+        "run": "dbc57557d4774dc0b2282aebf29f6ef3",
+        "reason": "succeeded",
+        "calls": 8,
+        "tools": 7,
+        "tool_errors": 1,
+        "input": 11240,
+        "output": 288,
+        "seconds": 18.9349,
+        "errors": [
+          {
+            "step": 5,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": 7,
+        "opportunities": 1,
+        "recovered": 1
+      },
+      {
+        "task": "multi-self",
+        "state": "budget_exhausted",
+        "run": "147e719cba4a4346bd1ebf4c599acea2",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 3,
+        "input": 15885,
+        "output": 298,
+        "seconds": 12.7356,
+        "errors": [
+          {
+            "step": 1,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 3,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 7,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": 10,
+        "opportunities": 3,
+        "recovered": 3
+      },
+      {
+        "task": "barrel-slice",
+        "state": "budget_exhausted",
+        "run": "1b8ae120db2b4d41831a87efab5399b8",
+        "reason": "budget_exhausted",
+        "calls": 10,
+        "tools": 10,
+        "tool_errors": 5,
+        "input": 41522,
+        "output": 4288,
+        "seconds": 23.5829,
+        "errors": [
+          {
+            "step": 2,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 4,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 6,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 8,
+            "category": "format",
+            "code": "invalid_json"
+          },
+          {
+            "step": 10,
+            "category": "format",
+            "code": "invalid_json"
+          }
+        ],
+        "first_edit": null,
+        "opportunities": 4,
+        "recovered": 4
+      }
+    ]
+  }
+}

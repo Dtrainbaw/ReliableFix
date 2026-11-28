@@ -30,3 +30,5 @@ $env:PYTEST_DISABLE_PLUGIN_AUTOLOAD = '1'
 [实施计划](docs/core-delivery-plan.md) · [已确认架构决策](docs/adr-core.md)
 
 第二阶段已完成六题资格检查和 Baseline 实验。[批量复跑](benchmark/README.md)
+
+[工具错误反馈配对实验](benchmark/feedback-protocol.md)

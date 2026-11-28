@@ -1,0 +1,8 @@
+{"step": 1, "changed": null, "sent_sha256": "b51ce9a1acf78bd8d10bf26820cdb12ec856dfce9d9d72481ebbc8e1127806a3"}
+{"step": 2, "changed": null, "sent_sha256": "9d50ee42ab07649795c93e3d3e4e94c698f7ea0010213c95f25b2185c7809cba"}
+{"step": 3, "changed": null, "sent_sha256": "b38ed1d5063beab9b6c72d183ee1688e5de08775bc698443ec76b62d30ff8485"}
+{"step": 4, "changed": null, "sent_sha256": "5584ff99abafaa2562db0a71f22ece072f8a3a536f5bf449599cfe2d89647e87"}
+{"step": 5, "changed": null, "sent_sha256": "aa809aae2e1b25e385724a1f353ddffd89de2f0e36d6b6b1347f00135dbc3088"}
+{"step": 6, "changed": {"tool_error": {"category": "format", "code": "invalid_json", "reason": "Return exactly one JSON object without extra objects, fences or prose.", "format": "Send one JSON object. Use listed paths and real source text.", "example": {"tool": "search", "query": "symbol_name"}}}, "sent_sha256": "ca8b6947ab07c1237c9623ab9f0a3a63557b593eb14a46772ef9b31bb2e972c6"}
+{"step": 7, "changed": null, "sent_sha256": "8935c694a72e8d373b5a1f22d21bb99aae062c60a9e272b9b075e540035d663c"}
+{"step": 8, "changed": null, "sent_sha256": "9be8f7f920577f529640f02657ab554b26ecdaf6bb8f306dc5b31060cae267fc"}

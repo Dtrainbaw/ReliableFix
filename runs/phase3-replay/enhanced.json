@@ -1,0 +1,50 @@
+{
+  "all-unique": {
+    "run": "7f0cac9f3154487d9c4a9d4e6d9028fb",
+    "signals": [],
+    "cap_hits": 1,
+    "error_types": {
+      "multiple_objects": 1
+    }
+  },
+  "barrel-slice": {
+    "run": "1b8ae120db2b4d41831a87efab5399b8",
+    "signals": [],
+    "cap_hits": 2,
+    "error_types": {
+      "multiple_objects": 5
+    }
+  },
+  "huge-range": {
+    "run": "d44ce67b46294df1961e71ae32214c48",
+    "signals": [],
+    "cap_hits": 0,
+    "error_types": {
+      "multiple_objects": 2
+    }
+  },
+  "lazy-slice": {
+    "run": "0ec3284da9e045d2a50cab6896ece4b4",
+    "signals": [],
+    "cap_hits": 0,
+    "error_types": {
+      "invalid_json": 1
+    }
+  },
+  "multi-self": {
+    "run": "147e719cba4a4346bd1ebf4c599acea2",
+    "signals": [],
+    "cap_hits": 0,
+    "error_types": {
+      "invalid_json": 3
+    }
+  },
+  "zero-readline": {
+    "run": "dbc57557d4774dc0b2282aebf29f6ef3",
+    "signals": [],
+    "cap_hits": 0,
+    "error_types": {
+      "invalid_json": 1
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "requests": 110,
+  "trials": {
+    "basic/all-unique": 10,
+    "enhanced/all-unique": 5,
+    "basic/huge-range": 10,
+    "enhanced/huge-range": 10,
+    "basic/lazy-slice": 10,
+    "enhanced/lazy-slice": 10,
+    "basic/zero-readline": 8,
+    "enhanced/zero-readline": 8,
+    "basic/multi-self": 10,
+    "enhanced/multi-self": 10,
+    "basic/barrel-slice": 9,
+    "enhanced/barrel-slice": 10
+  },
+  "paired_initial_requests": 6
+}

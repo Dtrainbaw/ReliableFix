@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="32" time="2.544" timestamp="2026-11-28T16:48:07.418571+08:00" hostname="rainbaw"><testcase classname="tests.test_benchmark" name="test_incomplete_batch_has_no_success_rate" time="0.012" /><testcase classname="tests.test_benchmark" name="test_unanswered_request_has_unknown_usage" time="0.001" /><testcase classname="tests.test_benchmark" name="test_submit_excluded_from_tool_count" time="0.001" /><testcase classname="tests.test_docker" name="test_isolation_and_limits" time="0.062"><failure message="reliablefix.sandbox.SandboxError: container launch failed: docker: error during connect: Head &quot;http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/_ping&quot;: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.&#10;&#10;Run 'docker run --help' for more information">def test_isolation_and_limits():
+        box = Docker()
+&gt;       assert all(box.probe().values())
+                   ^^^^^^^^^^^
+
+tests\test_docker.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+reliablefix\sandbox.py:104: in probe
+    code, out = self._run(PROBE, b"", 30)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;reliablefix.sandbox.Docker object at 0x000002E770468440&gt;
+program = "\nimport os, pathlib, json, errno, socket\np = pathlib.Path\ncpu, period = map(int, p('/sys/fs/cgroup/cpu.max').read_...un/docker.sock').exists(),\n 'verifier_private': not p('/acceptance').exists() and not p('/workspace').exists()\n}))\n"
+data = b'', timeout = 30
+
+    def _run(self, program, data, timeout):
+        name = "rf-" + uuid.uuid4().hex
+        config = tempfile.TemporaryDirectory()
+        cmd = self.cli + ["--config", config.name] + ["run", "--pull=never", "--rm", "-i", "--name", name,
+              "--network=none", "--read-only", "--tmpfs", "/tmp:rw,noexec,nosuid,nodev,size=16m,mode=1777",
+              "--memory=128m", "--memory-swap=128m", "--cpus=1", "--pids-limit=32",
+              "--user=65534:65534", "--cap-drop=ALL", "--security-opt=no-new-privileges",
+              "--log-driver=none", IMAGE, "python", "-I", "-B", "-c", program]
+        proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                env={**os.environ, "RF_HOST_CANARY": name})
+        output = bytearray()
+        overflow = threading.Event()
+    
+        def drain():
+            while chunk := proc.stdout.read(8192):
+                if len(output) + len(chunk) &gt; 65536:
+                    overflow.set()
+                    proc.kill()
+                    return
+                output.extend(chunk)
+    
+        def feed():
+            try:
+                with proc.stdin:
+                    proc.stdin.write(data)
+            except (OSError, ValueError):
+                pass
+    
+        threads = [threading.Thread(target=f, daemon=True) for f in (drain, feed)]
+        for thread in threads:
+            thread.start()
+        try:
+            code = proc.wait(timeout=timeout)
+        finally:
+            if proc.poll() is None or overflow.is_set():
+                proc.kill()
+                proc.wait()
+                subprocess.run(self.cli + ["rm", "-f", name], capture_output=True, timeout=15)
+            for thread in threads:
+                thread.join()
+            proc.stdout.close()
+            config.cleanup()
+        if overflow.is_set():
+            raise SandboxError("output limit exceeded")
+        if code in (125, 126, 127):
+&gt;           raise SandboxError("container launch failed: " + output.decode(errors="replace")[:500])
+E           reliablefix.sandbox.SandboxError: container launch failed: docker: error during connect: Head "http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/_ping": open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+E           
+E           Run 'docker run --help' for more information
+
+reliablefix\sandbox.py:99: SandboxError</failure></testcase><testcase classname="tests.test_feedback_trial" name="test_error_category[{}{}-expected nonempty action object-format]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{&quot;type&quot;:&quot;read&quot;}-'tool'-format]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{&quot;tool&quot;:&quot;search&quot;}-'query'-argument]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{&quot;tool&quot;:&quot;read&quot;,&quot;path&quot;:&quot;../oracle.py&quot;}-path outside task source set-permission]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{&quot;tool&quot;:&quot;replace&quot;,&quot;path&quot;:&quot;a.py&quot;,&quot;old&quot;:&quot;x&quot;,&quot;new&quot;:&quot;y&quot;}-edit must match exactly once-execution]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_request_changes_only_rejected_observations[basic]" time="0.004" /><testcase classname="tests.test_feedback_trial" name="test_request_changes_only_rejected_observations[enhanced]" time="0.003" /><testcase classname="tests.test_feedback_trial" name="test_recovery_counts_submit_and_excludes_last_error" time="0.001" /><testcase classname="tests.test_harness" name="test_edit_is_confined[../oracle.py]" time="0.001" /><testcase classname="tests.test_harness" name="test_edit_is_confined[/tmp/x]" time="0.001" /><testcase classname="tests.test_harness" name="test_edit_is_confined[new.py]" time="0.001" /><testcase classname="tests.test_harness" name="test_edit_is_confined[.git/config]" time="0.000" /><testcase classname="tests.test_harness" name="test_tools_require_exact_match" time="0.000" /><testcase classname="tests.test_harness" name="test_probe_required" time="0.000" /><testcase classname="tests.test_harness" name="test_invalid_commit" time="0.005" /><testcase classname="tests.test_harness" name="test_verifier_rejects_extra_files" time="0.504" /><testcase classname="tests.test_harness" name="test_probe_failure_stops_model" time="0.009" /><testcase classname="tests.test_harness" name="test_loop_terminal_states[response0-budget_exhausted]" time="0.538" /><testcase classname="tests.test_harness" name="test_loop_terminal_states[response1-budget_exhausted]" time="0.540" /><testcase classname="tests.test_harness" name="test_loop_terminal_states[response2-cancelled]" time="0.599" /><testcase classname="tests.test_harness" name="test_missing_credentials" time="0.001" /><testcase classname="tests.test_stagnation" name="test_canonical_pair_and_alternation" time="0.001" /><testcase classname="tests.test_stagnation" name="test_single_error_and_repeated_normal_work" time="0.001" /><testcase classname="tests.test_stagnation" name="test_cooldown_quota_trace_and_recovery" time="0.001" /><testcase classname="tests.test_stagnation" name="test_budget_veto_spends_no_quota[budget0]" time="0.001" /><testcase classname="tests.test_stagnation" name="test_budget_veto_spends_no_quota[budget1]" time="0.001" /><testcase classname="tests.test_stagnation" name="test_budget_veto_spends_no_quota[budget2]" time="0.001" /><testcase classname="tests.test_stagnation" name="test_scripted_next_response_after_advice" time="0.001" /></testsuite></testsuites>

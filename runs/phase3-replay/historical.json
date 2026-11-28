@@ -1,0 +1,406 @@
+{
+  "all-unique": {
+    "run": "772d988e773a4dbf9a1a3a264b8206d5",
+    "signals": [],
+    "cap_hits": 0,
+    "error_types": {
+      "missing_selector": 1
+    }
+  },
+  "barrel-slice": {
+    "run": "22411ea19a4642bfb5cd3c1e07925d2d",
+    "signals": [],
+    "cap_hits": 0,
+    "error_types": {
+      "multiple_objects": 3,
+      "invalid_json": 2
+    }
+  },
+  "huge-range": {
+    "run": "4918e8213b164d63906f3a4bf8f79fe9",
+    "signals": [
+      {
+        "step": 3,
+        "signal": {
+          "pattern": "consecutive_failures",
+          "evidence": [
+            [
+              1,
+              "e6baae2e524555fe361b0e066c1d4b262dbba9f822e1edf5bb15e5849590130f"
+            ],
+            [
+              2,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              3,
+              "daf344560ffcfbc4f07b3d1f79a22c4a9611af5b40b76a6da72a01195bf228c6"
+            ]
+          ],
+          "code": "tool_selector"
+        },
+        "proposed_message": {
+          "role": "user",
+          "content": "{\"repeated_failure\": \"consecutive_failures\", \"correction\": {\"category\": \"format\", \"code\": \"tool_selector\", \"reason\": \"The action needs the field tool with one of search, read, replace, submit.\", \"format\": \"Send one JSON object. Use listed paths and real source text.\", \"example\": {\"tool\": \"search\", \"query\": \"symbol_name\"}}}"
+        },
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 4,
+        "signal": {
+          "pattern": "consecutive_failures",
+          "evidence": [
+            [
+              1,
+              "e6baae2e524555fe361b0e066c1d4b262dbba9f822e1edf5bb15e5849590130f"
+            ],
+            [
+              2,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              3,
+              "daf344560ffcfbc4f07b3d1f79a22c4a9611af5b40b76a6da72a01195bf228c6"
+            ],
+            [
+              4,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ]
+          ],
+          "code": "tool_selector"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 5,
+        "signal": {
+          "pattern": "consecutive_failures",
+          "evidence": [
+            [
+              2,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              3,
+              "daf344560ffcfbc4f07b3d1f79a22c4a9611af5b40b76a6da72a01195bf228c6"
+            ],
+            [
+              4,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              5,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ]
+          ],
+          "code": "tool_selector"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 6,
+        "signal": {
+          "pattern": "identical_failures",
+          "evidence": [
+            [
+              3,
+              "daf344560ffcfbc4f07b3d1f79a22c4a9611af5b40b76a6da72a01195bf228c6"
+            ],
+            [
+              4,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              5,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              6,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ]
+          ],
+          "code": "tool_selector"
+        },
+        "proposed_message": {
+          "role": "user",
+          "content": "{\"repeated_failure\": \"identical_failures\", \"correction\": {\"category\": \"format\", \"code\": \"tool_selector\", \"reason\": \"The action needs the field tool with one of search, read, replace, submit.\", \"format\": \"Send one JSON object. Use listed paths and real source text.\", \"example\": {\"tool\": \"search\", \"query\": \"symbol_name\"}}}"
+        },
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 7,
+        "signal": {
+          "pattern": "identical_failures",
+          "evidence": [
+            [
+              4,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              5,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              6,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              7,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ]
+          ],
+          "code": "tool_selector"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 8,
+        "signal": {
+          "pattern": "identical_failures",
+          "evidence": [
+            [
+              5,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              6,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              7,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              8,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ]
+          ],
+          "code": "tool_selector"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 9,
+        "signal": {
+          "pattern": "identical_failures",
+          "evidence": [
+            [
+              6,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              7,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              8,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              9,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ]
+          ],
+          "code": "tool_selector"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 10,
+        "signal": {
+          "pattern": "identical_failures",
+          "evidence": [
+            [
+              7,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              8,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              9,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ],
+            [
+              10,
+              "4bece2546eef6226e982cdaa269faeef507c547dfb89b687b0dba879ef695888"
+            ]
+          ],
+          "code": "tool_selector"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": null
+      }
+    ],
+    "cap_hits": 0,
+    "error_types": {
+      "multiple_objects": 1,
+      "missing_selector": 9
+    }
+  },
+  "lazy-slice": {
+    "run": "97bfc32315f94725b69b069852b28f2e",
+    "signals": [],
+    "cap_hits": 0,
+    "error_types": {
+      "missing_selector": 1,
+      "invalid_json": 1
+    }
+  },
+  "multi-self": {
+    "run": "4912f466eba6411c9b24be0bfcea4223",
+    "signals": [
+      {
+        "step": 3,
+        "signal": {
+          "pattern": "consecutive_failures",
+          "evidence": [
+            [
+              1,
+              "864c5bdead1021d2ef0f21ed4e9b036b1e089d3e05b065b90eec009ba4b6af13"
+            ],
+            [
+              2,
+              "864c5bdead1021d2ef0f21ed4e9b036b1e089d3e05b065b90eec009ba4b6af13"
+            ],
+            [
+              3,
+              "ceea1480ba1ef98b797d061e04fa11bd07bb6bf29e407e02ad92f5cbaa6eba92"
+            ]
+          ],
+          "code": "invalid_json"
+        },
+        "proposed_message": {
+          "role": "user",
+          "content": "{\"repeated_failure\": \"consecutive_failures\", \"correction\": {\"category\": \"format\", \"code\": \"invalid_json\", \"reason\": \"Return exactly one JSON object without extra objects, fences or prose.\", \"format\": \"Send one JSON object. Use listed paths and real source text.\", \"example\": {\"tool\": \"search\", \"query\": \"symbol_name\"}}}"
+        },
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 4,
+        "signal": {
+          "pattern": "consecutive_failures",
+          "evidence": [
+            [
+              1,
+              "864c5bdead1021d2ef0f21ed4e9b036b1e089d3e05b065b90eec009ba4b6af13"
+            ],
+            [
+              2,
+              "864c5bdead1021d2ef0f21ed4e9b036b1e089d3e05b065b90eec009ba4b6af13"
+            ],
+            [
+              3,
+              "ceea1480ba1ef98b797d061e04fa11bd07bb6bf29e407e02ad92f5cbaa6eba92"
+            ],
+            [
+              4,
+              "8c6959304931424e7f38cdda0de60c2a3fbf4845bb40483e25e80e519c99476f"
+            ]
+          ],
+          "code": "invalid_json"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 5,
+        "signal": {
+          "pattern": "consecutive_failures",
+          "evidence": [
+            [
+              2,
+              "864c5bdead1021d2ef0f21ed4e9b036b1e089d3e05b065b90eec009ba4b6af13"
+            ],
+            [
+              3,
+              "ceea1480ba1ef98b797d061e04fa11bd07bb6bf29e407e02ad92f5cbaa6eba92"
+            ],
+            [
+              4,
+              "8c6959304931424e7f38cdda0de60c2a3fbf4845bb40483e25e80e519c99476f"
+            ],
+            [
+              5,
+              "ceea1480ba1ef98b797d061e04fa11bd07bb6bf29e407e02ad92f5cbaa6eba92"
+            ]
+          ],
+          "code": "invalid_json"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": false
+      },
+      {
+        "step": 6,
+        "signal": {
+          "pattern": "consecutive_failures",
+          "evidence": [
+            [
+              3,
+              "ceea1480ba1ef98b797d061e04fa11bd07bb6bf29e407e02ad92f5cbaa6eba92"
+            ],
+            [
+              4,
+              "8c6959304931424e7f38cdda0de60c2a3fbf4845bb40483e25e80e519c99476f"
+            ],
+            [
+              5,
+              "ceea1480ba1ef98b797d061e04fa11bd07bb6bf29e407e02ad92f5cbaa6eba92"
+            ],
+            [
+              6,
+              "ceea1480ba1ef98b797d061e04fa11bd07bb6bf29e407e02ad92f5cbaa6eba92"
+            ]
+          ],
+          "code": "invalid_json"
+        },
+        "proposed_message": {
+          "role": "user",
+          "content": "{\"repeated_failure\": \"consecutive_failures\", \"correction\": {\"category\": \"format\", \"code\": \"invalid_json\", \"reason\": \"Return exactly one JSON object without extra objects, fences or prose.\", \"format\": \"Send one JSON object. Use listed paths and real source text.\", \"example\": {\"tool\": \"search\", \"query\": \"symbol_name\"}}}"
+        },
+        "observed_next_legal_without_new_policy": true
+      },
+      {
+        "step": 10,
+        "signal": {
+          "pattern": "consecutive_failures",
+          "evidence": [
+            [
+              8,
+              "8c6959304931424e7f38cdda0de60c2a3fbf4845bb40483e25e80e519c99476f"
+            ],
+            [
+              9,
+              "8c6959304931424e7f38cdda0de60c2a3fbf4845bb40483e25e80e519c99476f"
+            ],
+            [
+              10,
+              "a707e9507eac5d1b1504cd765cac18b2c043c92917db2acabe18e646c384af56"
+            ]
+          ],
+          "code": "invalid_json"
+        },
+        "proposed_message": null,
+        "observed_next_legal_without_new_policy": null
+      }
+    ],
+    "cap_hits": 9,
+    "error_types": {
+      "multiple_objects": 9
+    }
+  },
+  "zero-readline": {
+    "run": "da2b11d544ee490fa0d33d3b38a830f0",
+    "signals": [],
+    "cap_hits": 0,
+    "error_types": {
+      "multiple_objects": 4
+    }
+  }
+}

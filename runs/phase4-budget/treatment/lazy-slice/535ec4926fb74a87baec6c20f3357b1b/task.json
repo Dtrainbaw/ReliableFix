@@ -1,0 +1,44 @@
+{
+  "id": "lazy-slice",
+  "repo": "../experiments/python-upstream.git",
+  "commit": "b21ec4ee8e139ebe297e2221980a694bebb69523",
+  "issue": "A reverse slice on a peekable iterator with a finite starting position and omitted stop consumes the remaining stream, even when later elements aren't needed. Preserve list-like slice results.",
+  "files": [
+    "more_itertools/__init__.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "cases": [
+    {
+      "id": "bounded",
+      "program": "import json\nfrom more_itertools import peekable\ndef source():\n    yield from range(5)\n    raise RuntimeError('unneeded read')\np=peekable(source())\nprint(json.dumps([p[4::-2],next(p)]))",
+      "expected": [
+        [
+          4,
+          2,
+          0
+        ],
+        0
+      ]
+    },
+    {
+      "id": "tail",
+      "program": "import json\nfrom more_itertools import peekable\np=peekable(range(6))\nprint(json.dumps([p[::-2],p[-2:],p[1:3]]))",
+      "expected": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ]
+}

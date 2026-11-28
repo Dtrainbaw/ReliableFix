@@ -1,0 +1,520 @@
+{
+  "control": [
+    {
+      "state": "succeeded",
+      "run": "6837ad13967e49a9904350109de1dd2e",
+      "reason": "succeeded",
+      "calls": 5,
+      "tools": 4,
+      "tool_errors": 1,
+      "input": 10648,
+      "output": 2137,
+      "seconds": 13.4756,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": 4,
+      "opportunities": 1,
+      "recovered": 1,
+      "task": "all-unique",
+      "submit": 5,
+      "edit_to_submit": 1,
+      "candidate": true,
+      "verifier": true,
+      "verification": {
+        "candidate": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+        "cases": 4,
+        "passed": true,
+        "pytest_exit": 0,
+        "observations_sha256": "b4fe280c1a0fa705c244f5ec10f0efc4bec8faf7b2a90bda39335469c694f966"
+      },
+      "notices": [],
+      "after_notice": [],
+      "audited": 5
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "cc2e6d56800b409d9fb364addf81aa94",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 2,
+      "input": 13879,
+      "output": 182,
+      "seconds": 7.7181,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 6,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "huge-range",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "ff0c7fe4a80c4009b9b043d1c28e904f",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 1,
+      "input": 20509,
+      "output": 1030,
+      "seconds": 10.4115,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "tool_selector"
+        }
+      ],
+      "first_edit": 6,
+      "opportunities": 1,
+      "recovered": 1,
+      "task": "lazy-slice",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": true,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "succeeded",
+      "run": "f97951bfd1474a31b6e5224fe3055bbf",
+      "reason": "succeeded",
+      "calls": 6,
+      "tools": 5,
+      "tool_errors": 1,
+      "input": 15506,
+      "output": 2242,
+      "seconds": 21.1682,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": 5,
+      "opportunities": 1,
+      "recovered": 1,
+      "task": "zero-readline",
+      "submit": 6,
+      "edit_to_submit": 1,
+      "candidate": true,
+      "verifier": true,
+      "verification": {
+        "candidate": "f2c330eb3983abf7afefb4d18b7475a5c91e851162c7859ba54f2277acd9d6c4",
+        "cases": 3,
+        "passed": true,
+        "pytest_exit": 0,
+        "observations_sha256": "915c3452d9cd279c65804a8aae6ae4e2a89b980328218bdd085dae5ae833df26"
+      },
+      "notices": [],
+      "after_notice": [],
+      "audited": 6
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "48b466dfb9e14ede9557a9481c01cc50",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 3,
+      "input": 50310,
+      "output": 6248,
+      "seconds": 23.697,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 4,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 6,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 3,
+      "recovered": 3,
+      "task": "multi-self",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "c994614077234b96bb86a7c39e66ae03",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 1,
+      "input": 43764,
+      "output": 2195,
+      "seconds": 18.1168,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 1,
+      "recovered": 1,
+      "task": "barrel-slice",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    }
+  ],
+  "treatment": [
+    {
+      "state": "succeeded",
+      "run": "dc4fbec44a614b529fbb9d8b8119df76",
+      "reason": "succeeded",
+      "calls": 5,
+      "tools": 4,
+      "tool_errors": 1,
+      "input": 2446,
+      "output": 146,
+      "seconds": 9.2936,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": 4,
+      "opportunities": 1,
+      "recovered": 1,
+      "task": "all-unique",
+      "submit": 5,
+      "edit_to_submit": 1,
+      "candidate": true,
+      "verifier": true,
+      "verification": {
+        "candidate": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+        "cases": 4,
+        "passed": true,
+        "pytest_exit": 0,
+        "observations_sha256": "b4fe280c1a0fa705c244f5ec10f0efc4bec8faf7b2a90bda39335469c694f966"
+      },
+      "notices": [],
+      "after_notice": [],
+      "audited": 5
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "7a3fc089be25468e89b3ece08b952ee2",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 2,
+      "input": 13755,
+      "output": 159,
+      "seconds": 8.1322,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "tool_selector"
+        },
+        {
+          "step": 6,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "huge-range",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [
+        {
+          "run": "7a3fc089be25468e89b3ece08b952ee2",
+          "t": 6.3641,
+          "event": "budget.notice",
+          "step": 8,
+          "remaining": 3,
+          "has_candidate": false,
+          "content": "Harness step budget: 3 actions remain, including this one. There is no candidate yet. Focus exploration and leave room for an edit and submission."
+        }
+      ],
+      "after_notice": [
+        "read",
+        "search",
+        "search"
+      ],
+      "audited": 10
+    },
+    {
+      "state": "succeeded",
+      "run": "535ec4926fb74a87baec6c20f3357b1b",
+      "reason": "succeeded",
+      "calls": 10,
+      "tools": 9,
+      "tool_errors": 1,
+      "input": 11763,
+      "output": 681,
+      "seconds": 13.1383,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "tool_selector"
+        }
+      ],
+      "first_edit": 8,
+      "opportunities": 1,
+      "recovered": 1,
+      "task": "lazy-slice",
+      "submit": 10,
+      "edit_to_submit": 2,
+      "candidate": true,
+      "verifier": true,
+      "verification": {
+        "candidate": "621cb71703a603bfd775be3036f6e04c96ed55eec3d5950aec6e67da97b214d9",
+        "cases": 2,
+        "passed": true,
+        "pytest_exit": 0,
+        "observations_sha256": "c4c2a202bd969714972e064efb155ef07ef6e3fdcd387775fdbd3842038894fd"
+      },
+      "notices": [
+        {
+          "run": "535ec4926fb74a87baec6c20f3357b1b",
+          "t": 6.8378,
+          "event": "budget.notice",
+          "step": 8,
+          "remaining": 3,
+          "has_candidate": false,
+          "content": "Harness step budget: 3 actions remain, including this one. There is no candidate yet. Focus exploration and leave room for an edit and submission."
+        }
+      ],
+      "after_notice": [
+        "replace",
+        "replace",
+        "submit"
+      ],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "d482c974c9b84f5c9b8d78bc17e180f2",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 5,
+      "input": 30155,
+      "output": 2384,
+      "seconds": 16.6969,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 3,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 5,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 7,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 10,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 4,
+      "recovered": 4,
+      "task": "zero-readline",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [
+        {
+          "run": "d482c974c9b84f5c9b8d78bc17e180f2",
+          "t": 14.4738,
+          "event": "budget.notice",
+          "step": 8,
+          "remaining": 3,
+          "has_candidate": false,
+          "content": "Harness step budget: 3 actions remain, including this one. There is no candidate yet. Focus exploration and leave room for an edit and submission."
+        }
+      ],
+      "after_notice": [
+        "read",
+        "read",
+        "invalid"
+      ],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "e22c32a790f34f1f954467ed19824980",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 3,
+      "input": 33490,
+      "output": 2333,
+      "seconds": 17.2989,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 3,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 7,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": 10,
+      "opportunities": 3,
+      "recovered": 3,
+      "task": "multi-self",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": true,
+      "verifier": false,
+      "verification": null,
+      "notices": [
+        {
+          "run": "e22c32a790f34f1f954467ed19824980",
+          "t": 14.9069,
+          "event": "budget.notice",
+          "step": 8,
+          "remaining": 3,
+          "has_candidate": false,
+          "content": "Harness step budget: 3 actions remain, including this one. There is no candidate yet. Focus exploration and leave room for an edit and submission."
+        }
+      ],
+      "after_notice": [
+        "search",
+        "read",
+        "replace"
+      ],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "b88e5639a57b4ac99deff228093bf442",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 3,
+      "input": 15893,
+      "output": 659,
+      "seconds": 13.5904,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 5,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 10,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "barrel-slice",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [
+        {
+          "run": "b88e5639a57b4ac99deff228093bf442",
+          "t": 10.3898,
+          "event": "budget.notice",
+          "step": 8,
+          "remaining": 3,
+          "has_candidate": false,
+          "content": "Harness step budget: 3 actions remain, including this one. There is no candidate yet. Focus exploration and leave room for an edit and submission."
+        }
+      ],
+      "after_notice": [
+        "search",
+        "read",
+        "invalid"
+      ],
+      "audited": 10
+    }
+  ]
+}

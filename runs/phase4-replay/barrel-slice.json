@@ -1,0 +1,263 @@
+{
+  "trace": "runs/phase3-feedback/enhanced/barrel-slice/1b8ae120db2b4d41831a87efab5399b8/trace.jsonl",
+  "trace_sha256": "a96024928a2600155bfb357573d7de20cb3468e4c330edd21532e20dfa5cafbf",
+  "run": "1b8ae120db2b4d41831a87efab5399b8",
+  "commit": "967864f89791509f9eb36b22b4579d36b72a6df2",
+  "state": "budget_exhausted",
+  "rows": [
+    {
+      "step": 1,
+      "before": 10,
+      "after": 9,
+      "tool": "search",
+      "usage": {
+        "prompt_tokens": 349,
+        "completion_tokens": 12,
+        "total_tokens": 361,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 221
+      },
+      "finish_reason": null,
+      "raw_response_step": 1,
+      "transition": "unchanged",
+      "path": null,
+      "query": "class BarrelList",
+      "hits": 1,
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 2,
+      "before": 9,
+      "after": 8,
+      "tool": null,
+      "usage": {
+        "prompt_tokens": 380,
+        "completion_tokens": 2048,
+        "total_tokens": 2428,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        },
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 252
+      },
+      "finish_reason": null,
+      "raw_response_step": 2,
+      "transition": "unchanged",
+      "error": "invalid_json",
+      "reported": "expected nonempty action object",
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 3,
+      "before": 8,
+      "after": 7,
+      "tool": "search",
+      "usage": {
+        "prompt_tokens": 2500,
+        "completion_tokens": 12,
+        "total_tokens": 2512,
+        "prompt_tokens_details": {
+          "cached_tokens": 2304
+        },
+        "prompt_cache_hit_tokens": 2304,
+        "prompt_cache_miss_tokens": 196
+      },
+      "finish_reason": null,
+      "raw_response_step": 3,
+      "transition": "unchanged",
+      "path": null,
+      "query": "__getitem__",
+      "hits": 24,
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 4,
+      "before": 7,
+      "after": 6,
+      "tool": null,
+      "usage": {
+        "prompt_tokens": 3047,
+        "completion_tokens": 2048,
+        "total_tokens": 5095,
+        "prompt_tokens_details": {
+          "cached_tokens": 2432
+        },
+        "prompt_cache_hit_tokens": 2432,
+        "prompt_cache_miss_tokens": 615
+      },
+      "finish_reason": null,
+      "raw_response_step": 4,
+      "transition": "unchanged",
+      "error": "invalid_json",
+      "reported": "expected nonempty action object",
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 5,
+      "before": 6,
+      "after": 5,
+      "tool": "read",
+      "usage": {
+        "prompt_tokens": 5167,
+        "completion_tokens": 17,
+        "total_tokens": 5184,
+        "prompt_tokens_details": {
+          "cached_tokens": 4992
+        },
+        "prompt_cache_hit_tokens": 4992,
+        "prompt_cache_miss_tokens": 175
+      },
+      "finish_reason": null,
+      "raw_response_step": 5,
+      "transition": "unchanged",
+      "path": "boltons/listutils.py",
+      "read": {
+        "first": 238,
+        "last": 286,
+        "visible_lines": 49,
+        "new_lines": 49,
+        "visible_chars": 1643,
+        "new_chars": 1643,
+        "last_line_chars": 45,
+        "clipped": false,
+        "file_sha256": "13a9a7b530a9238e7f6f0860a46846be9887903beb1db8eb4197b3282042e4e0"
+      },
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 6,
+      "before": 5,
+      "after": 4,
+      "tool": null,
+      "usage": {
+        "prompt_tokens": 5630,
+        "completion_tokens": 38,
+        "total_tokens": 5668,
+        "prompt_tokens_details": {
+          "cached_tokens": 5120
+        },
+        "prompt_cache_hit_tokens": 5120,
+        "prompt_cache_miss_tokens": 510
+      },
+      "finish_reason": null,
+      "raw_response_step": 6,
+      "transition": "unchanged",
+      "error": "invalid_json",
+      "reported": "expected nonempty action object",
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 7,
+      "before": 4,
+      "after": 3,
+      "tool": "search",
+      "usage": {
+        "prompt_tokens": 5740,
+        "completion_tokens": 11,
+        "total_tokens": 5751,
+        "prompt_tokens_details": {
+          "cached_tokens": 5504
+        },
+        "prompt_cache_hit_tokens": 5504,
+        "prompt_cache_miss_tokens": 236
+      },
+      "finish_reason": null,
+      "raw_response_step": 7,
+      "transition": "unchanged",
+      "path": null,
+      "query": "iter_slice",
+      "hits": 10,
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 8,
+      "before": 3,
+      "after": 2,
+      "tool": null,
+      "usage": {
+        "prompt_tokens": 5989,
+        "completion_tokens": 34,
+        "total_tokens": 6023,
+        "prompt_tokens_details": {
+          "cached_tokens": 5632
+        },
+        "prompt_cache_hit_tokens": 5632,
+        "prompt_cache_miss_tokens": 357
+      },
+      "finish_reason": null,
+      "raw_response_step": 8,
+      "transition": "unchanged",
+      "error": "invalid_json",
+      "reported": "expected nonempty action object",
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 9,
+      "before": 2,
+      "after": 1,
+      "tool": "read",
+      "usage": {
+        "prompt_tokens": 6095,
+        "completion_tokens": 17,
+        "total_tokens": 6112,
+        "prompt_tokens_details": {
+          "cached_tokens": 5888
+        },
+        "prompt_cache_hit_tokens": 5888,
+        "prompt_cache_miss_tokens": 207
+      },
+      "finish_reason": null,
+      "raw_response_step": 9,
+      "transition": "unchanged",
+      "path": "boltons/listutils.py",
+      "read": {
+        "first": 170,
+        "last": 218,
+        "visible_lines": 49,
+        "new_lines": 49,
+        "visible_chars": 1889,
+        "new_chars": 1889,
+        "last_line_chars": 0,
+        "clipped": false,
+        "file_sha256": "13a9a7b530a9238e7f6f0860a46846be9887903beb1db8eb4197b3282042e4e0"
+      },
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    },
+    {
+      "step": 10,
+      "before": 1,
+      "after": 0,
+      "tool": null,
+      "usage": {
+        "prompt_tokens": 6625,
+        "completion_tokens": 51,
+        "total_tokens": 6676,
+        "prompt_tokens_details": {
+          "cached_tokens": 6016
+        },
+        "prompt_cache_hit_tokens": 6016,
+        "prompt_cache_miss_tokens": 609
+      },
+      "finish_reason": null,
+      "raw_response_step": 10,
+      "transition": "unchanged",
+      "error": "invalid_json",
+      "reported": "expected nonempty action object",
+      "fingerprint": "fd7a0ed56e7a32a5abd9914cb703829bfc1f5a9ebbf72f102e9691b8c89fa8ff",
+      "candidate_paths": []
+    }
+  ],
+  "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

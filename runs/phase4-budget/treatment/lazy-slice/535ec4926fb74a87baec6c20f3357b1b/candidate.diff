@@ -1,0 +1,25 @@
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -473,8 +473,22 @@
+ 
+         return list(self._cache)[index]
+ 
++    def _get_reverse_slice(self, index):
++        # A reverse slice with a finite start and omitted stop only needs
++        # elements up to the start index; do not consume the rest of the
++        # stream.
++        if index.stop is None and index.start is not None and index.start >= 0:
++            n = index.start + 1
++            cache_len = len(self._cache)
++            if n >= cache_len:
++                self._cache.extend(islice(self._it, n - cache_len))
++            return list(self._cache)[index]
++        return self._get_slice(index)
++
+     def __getitem__(self, index):
+         if isinstance(index, slice):
++            if index.step is not None and index.step < 0:
++                return self._get_reverse_slice(index)
+             return self._get_slice(index)
+ 
+         cache_len = len(self._cache)

@@ -42,6 +42,10 @@ def lock():
         frozen = subprocess.check_output(git + ["show", f"{BASE}:reliablefix/{src.name}"])
         if frozen.splitlines() != src.read_bytes().splitlines():
             raise ValueError(f"baseline changed: {src.name}")
+    return configuration()
+
+
+def configuration():
     return dict(commit=BASE, manifests={p.name:digest(p.read_bytes()) for _, p in manifests()},
                 suite=digest(SUITE.read_bytes()), model="deepseek-flash", temperature=0,
                 thinking="disabled", steps=BUDGET, max_output_tokens=2048, image=IMAGE,

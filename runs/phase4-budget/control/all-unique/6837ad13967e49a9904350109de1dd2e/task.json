@@ -1,0 +1,39 @@
+{
+  "id": "all-unique-falsey-key",
+  "repo": "../experiments/python-upstream.git",
+  "commit": "81c21a8db1c922260cd673841257fb9b112c1318",
+  "issue": "all_unique ignores a callable key when its truth value is false. Honor any supplied callable and preserve behavior for omitted keys and unhashable values.",
+  "files": [
+    "more_itertools/__init__.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "cases": [
+    {
+      "id": "falsey-key",
+      "program": "import json\nfrom more_itertools import all_unique\nclass Fold:\n    def __bool__(self): return False\n    def __call__(self, item): return item.casefold()\nprint(json.dumps(all_unique(['a','A'], key=Fold())))",
+      "expected": false
+    },
+    {
+      "id": "no-key",
+      "program": "import json\nfrom more_itertools import all_unique\nprint(json.dumps([all_unique(['a','A']), all_unique(['a','a'])]))",
+      "expected": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "ordinary-key",
+      "program": "import json\nfrom more_itertools import all_unique\nprint(json.dumps(all_unique(['a','A'], key=str.lower)))",
+      "expected": false
+    },
+    {
+      "id": "unhashable",
+      "program": "import json\nfrom more_itertools import all_unique\nprint(json.dumps([all_unique([[1],[2]]), all_unique([[1],[1]])]))",
+      "expected": [
+        true,
+        false
+      ]
+    }
+  ]
+}

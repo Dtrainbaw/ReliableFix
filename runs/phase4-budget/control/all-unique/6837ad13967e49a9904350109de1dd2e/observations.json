@@ -1,0 +1,1 @@
+[{"id": "falsey-key", "exit": 0, "valid": true, "actual": false, "expected": false}, {"id": "no-key", "exit": 0, "valid": true, "actual": [true, false], "expected": [true, false]}, {"id": "ordinary-key", "exit": 0, "valid": true, "actual": false, "expected": false}, {"id": "unhashable", "exit": 0, "valid": true, "actual": [true, false], "expected": [true, false]}]

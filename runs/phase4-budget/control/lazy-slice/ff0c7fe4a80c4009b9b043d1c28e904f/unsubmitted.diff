@@ -1,0 +1,35 @@
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -473,6 +473,32 @@
+ 
+         return list(self._cache)[index]
+ 
++    def _get_slice(self, index):
++        # Normalize the slice's arguments
++        step = 1 if (index.step is None) else index.step
++        if step > 0:
++            start = 0 if (index.start is None) else index.start
++            stop = maxsize if (index.stop is None) else index.stop
++        elif step < 0:
++            start = -1 if (index.start is None) else index.start
++            stop = (-maxsize - 1) if (index.stop is None) else index.stop
++        else:
++            raise ValueError('slice step cannot be zero')
++
++        # If either the start or stop index is negative, we'll need to cache
++        # the rest of the iterable in order to slice from the right side.
++        if (start < 0) or (stop < 0):
++            self._cache.extend(self._it)
++        # Otherwise we'll need to find the rightmost index and cache to that
++        # point.
++        else:
++            n = min(max(start, stop) + 1, maxsize)
++            cache_len = len(self._cache)
++            if n >= cache_len:
++                self._cache.extend(islice(self._it, n - cache_len))
++
++        return list(self._cache)[index]
++
+     def __getitem__(self, index):
+         if isinstance(index, slice):
+             return self._get_slice(index)

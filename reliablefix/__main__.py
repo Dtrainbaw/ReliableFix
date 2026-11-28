@@ -12,7 +12,7 @@ from .sandbox import Docker, IMAGE
 from .verifier import verify
 
 
-def run(path, model, steps, root, sandbox):
+def run(path, model, steps, root, sandbox, before_request=None):
     run_id = uuid.uuid4().hex
     directory = (root / run_id).resolve()
     directory.mkdir(parents=True)
@@ -26,6 +26,9 @@ def run(path, model, steps, root, sandbox):
     state = "budget_exhausted"
     reason = ""
     evidence = None
+    first_edit = None
+    verifier_entered = False
+    workspace = None
     try:
         code_id = {p.name: digest(p.read_bytes()) for p in Path(__file__).parent.glob("*.py")}
         event("run.start", backend=model.name, model=model.model, budget=steps, image=IMAGE,
@@ -39,23 +42,40 @@ def run(path, model, steps, root, sandbox):
         history = [dict(role="system", content=RULES),
                    dict(role="user", content=task.issue + "\nFiles: " + ", ".join(task.paths))]
         for step in range(1, steps + 1):
-            event("model.request", step=step, messages_sha256=digest(json.dumps(history).encode()))
+            remaining = steps-step+1
+            has_candidate = bool(workspace.freeze())
+            if before_request is not None:
+                notice = before_request(step, remaining, has_candidate)
+                if notice:
+                    event("budget.notice", step=step, remaining=remaining,
+                          has_candidate=has_candidate, content=notice)
+            event("model.request", step=step, remaining_before=remaining, has_candidate=has_candidate,
+                  messages_sha256=digest(json.dumps(history).encode()))
             raw, usage = model.action(history)
-            event("model.response", step=step, action=raw, usage=usage)
+            finish = getattr(model, "finish_reason", None)
+            event("model.response", step=step, action=raw, usage=usage, remaining_after=remaining-1,
+                  finish_reason=finish if isinstance(finish, str) else None)
             history.append(dict(role="assistant", content=raw))
+            parse_error = None
             try:
                 action = json.loads(raw)
                 if not isinstance(action, dict):
                     raise ValueError("expected action object")
-            except (ValueError, TypeError):
+            except (ValueError, TypeError) as error:
+                parse_error = str(error)
                 action = {}
             if action == {"tool":"submit"}:
-                event("agent.end", step=step, reason="submitted")
+                event("agent.end", step=step, reason="submitted", has_candidate=has_candidate,
+                      remaining_after=remaining-1)
                 changes = workspace.freeze()
                 (directory / "candidate.diff").write_bytes(workspace.diff().encode())
+                verifier_entered = True
+                event("verification.start", step=step)
                 evidence = verify(task, changes, sandbox, directory, event)
                 state = "succeeded" if evidence["passed"] and changes else "verification_failed"
                 break
+            target = action.get("path")
+            old_text = workspace.files.get(target) if isinstance(target, str) else None
             try:
                 if action:
                     observation = workspace.act(action)
@@ -63,7 +83,14 @@ def run(path, model, steps, root, sandbox):
                     observation = {"tool_error": "expected nonempty action object"}
             except (KeyError, TypeError, ValueError) as error:
                 observation = {"tool_error": str(error)}
-            event("tool.result", step=step, observation=observation)
+            changed = (action.get("tool") == "replace" and observation == "edited"
+                       and old_text != workspace.files[target])
+            if changed and first_edit is None:
+                first_edit = step
+            event("tool.result", step=step, observation=observation, parse_error=parse_error,
+                  rejection=observation.get("tool_error") if isinstance(observation, dict) else None,
+                  changed=changed, first_edit=first_edit, has_candidate=bool(workspace.freeze()),
+                  remaining_after=remaining-1)
             history.append(dict(role="user", content=json.dumps(observation)))
     except subprocess.TimeoutExpired as error:
         state, reason = "timeout", f"subprocess exceeded {error.timeout} seconds"
@@ -71,7 +98,9 @@ def run(path, model, steps, root, sandbox):
         state = "cancelled"
     except Exception as error:
         state, reason = "environment_error", f"{type(error).__name__}: {error}"
-    event("run.end", state=state, reason=reason, verification=evidence)
+    event("run.end", state=state, reason=reason, verification=evidence, first_edit=first_edit,
+          has_candidate=bool(workspace.freeze()) if workspace is not None else None,
+          verifier_entered=verifier_entered)
     result = dict(run=run_id, state=state, reason=reason, verification=evidence)
     (directory / "result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
     return result

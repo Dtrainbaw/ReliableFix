@@ -1,0 +1,34 @@
+{
+  "id": "huge-range",
+  "repo": "../experiments/python-upstream.git",
+  "commit": "08dca284ba5446a026afdc34067b658f9da989eb",
+  "issue": "Comparing and hashing numeric_range instances longer than sys.maxsize raises OverflowError. They should retain the equality and hash semantics of short ranges.",
+  "files": [
+    "more_itertools/__init__.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "cases": [
+    {
+      "id": "equal",
+      "program": "import json\nfrom more_itertools import numeric_range as R\nn=10**30\nprint(json.dumps([R(n)==R(0,n),R(n)!=R(n+1)]))",
+      "expected": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "hash",
+      "program": "import json\nfrom more_itertools import numeric_range as R\nn=10**30\nprint(json.dumps(hash(R(n))==hash(range(n))))",
+      "expected": true
+    },
+    {
+      "id": "small",
+      "program": "import json\nfrom more_itertools import numeric_range as R\nn=10**30\nprint(json.dumps([R(0)==R(1,1),R(1)!=R(2)]))",
+      "expected": [
+        true,
+        true
+      ]
+    }
+  ]
+}

@@ -16,13 +16,17 @@ class ChatModel:
 
     def __init__(self):
         self.model = os.getenv("RF_MODEL", "deepseek-flash")
+        self.finish_reason = None
+
+    def request_body(self, history):
+        return json.dumps(dict(model=self.model, messages=history, temperature=0,
+                               thinking={"type": "disabled"}, max_tokens=2048, response_format={"type":"json_object"})).encode()
 
     def action(self, history):
         key = os.getenv("DEEPSEEK_API_KEY")
         if not key:
             raise RuntimeError("missing DEEPSEEK_API_KEY")
-        data = json.dumps(dict(model=self.model, messages=history, temperature=0,
-                               thinking={"type": "disabled"}, max_tokens=2048, response_format={"type":"json_object"})).encode()
+        data = self.request_body(history)
         conn = http.client.HTTPSConnection("api.deepseek.com", timeout=60)
         try:
             conn.request("POST", "/chat/completions", body=data, headers={
@@ -33,7 +37,9 @@ class ChatModel:
             body = json.load(response)
         finally:
             conn.close()
-        return body["choices"][0]["message"]["content"], body.get("usage", {})
+        choice = body["choices"][0]
+        self.finish_reason = choice.get("finish_reason")
+        return choice["message"]["content"], body.get("usage", {})
 
 
 class Actions:

@@ -1,0 +1,10 @@
+{"step": 1, "changed": null, "sent_sha256": "ceb8e3af1df2a368a64aa06cac96e661899971e0697f352484c1e6f4f13d5e3d"}
+{"step": 2, "changed": {"tool_error": {"category": "format", "code": "tool_selector", "reason": "The action needs the field tool with one of search, read, replace, submit.", "format": "Send one JSON object. Use listed paths and real source text.", "example": {"tool": "search", "query": "symbol_name"}}}, "sent_sha256": "9e472652879ba10ba20e8046fbdfdabc34e56488f34c825a62e30bc773b671fc"}
+{"step": 3, "changed": null, "sent_sha256": "99454623900b966b3eab1b21a03c9a8c53c2481faca36d345c246882849e0af7"}
+{"step": 4, "changed": null, "sent_sha256": "de3b0efd1748fb654ceb3ba8aa71e3042c85fa8d62401d29ab37e8eb5bb08387"}
+{"step": 5, "changed": null, "sent_sha256": "a2e0493260490516fc3cbd6411bffe9558b55141f5f0bd452064725bf13a6925"}
+{"step": 6, "changed": null, "sent_sha256": "672d01386e53232eee857634047debfbb021d469a5dd7d638a937085d0ddc948"}
+{"step": 7, "changed": null, "sent_sha256": "9db0daa54a36c557328a143fc1ddbb666ac2d9c30462660df9455f8b369f2f15"}
+{"step": 8, "changed": null, "sent_sha256": "270822e1e941fcf1b2cbd6359b5d54fcab715b84ace383e80a05bf03260a7ad1"}
+{"step": 9, "changed": null, "sent_sha256": "81572016a6db492d0484fe4a687f73a915d44b5fdc55a75f88045dfadd4d738d"}
+{"step": 10, "changed": null, "sent_sha256": "37ae831191622c2fda7b883d557d428386e99ab9f2325ace64b5ff312adda35f"}

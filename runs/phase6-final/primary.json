@@ -1,0 +1,5476 @@
+[
+  {
+    "task": "all-unique",
+    "arm": "phase3",
+    "trace": "runs/phase3-feedback/enhanced/all-unique/7f0cac9f3154487d9c4a9d4e6d9028fb/trace.jsonl",
+    "trace_sha256": "121fba12b9a4fd624910af9f9bccaabd5f14c0a37f67e6c7aecd7cbfe123f990",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "ac7e271c9f690534222c531ff18ac552f91af86cba92491ca8f1bf41637506ea",
+        "query": "def all_unique",
+        "lexical": [
+          "more_itertools/more.py:4259: def all_unique(iterable, key=None):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+              "name": "all_unique",
+              "qualified": "all_unique",
+              "scope": "",
+              "kind": "function",
+              "start": 4259,
+              "end": 4291
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:4259: def all_unique(iterable, key=None):"
+          }
+        ],
+        "refreshed": {
+          "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+          "more_itertools/more.py": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+          "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "build_ns": 67480300,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "more_itertools/more.py:4259: def all_unique(iterable, key=None):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 0,
+              "hits": 1,
+              "chars": 64
+            }
+          }
+        },
+        "matched": [
+          "more_itertools/more.py:4259: def all_unique(iterable, key=None):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "all-unique",
+    "arm": "phase4",
+    "trace": "runs/phase4-budget/control/all-unique/6837ad13967e49a9904350109de1dd2e/trace.jsonl",
+    "trace_sha256": "507826d502eae4654ba405c0fd037aa4d48a06c167a0c4608957058437ce9ca4",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "ac7e271c9f690534222c531ff18ac552f91af86cba92491ca8f1bf41637506ea",
+        "query": "all_unique",
+        "lexical": [
+          "more_itertools/more.py:65:     'all_unique',",
+          "more_itertools/more.py:4259: def all_unique(iterable, key=None):",
+          "more_itertools/more.py:4264:         >>> all_unique('ABCB')",
+          "more_itertools/more.py:4269:         >>> all_unique('ABCb')",
+          "more_itertools/more.py:4271:         >>> all_unique('ABCb', str.lower)"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+              "name": "all_unique",
+              "qualified": "all_unique",
+              "scope": "",
+              "kind": "function",
+              "start": 4259,
+              "end": 4291
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:4259: def all_unique(iterable, key=None):"
+          }
+        ],
+        "refreshed": {
+          "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+          "more_itertools/more.py": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+          "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "build_ns": 69852200,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "more_itertools/more.py:4259: def all_unique(iterable, key=None):",
+          "more_itertools/more.py:65:     'all_unique',",
+          "more_itertools/more.py:4264:         >>> all_unique('ABCB')",
+          "more_itertools/more.py:4269:         >>> all_unique('ABCb')",
+          "more_itertools/more.py:4271:         >>> all_unique('ABCb', str.lower)"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 1,
+              "hits": 5,
+              "chars": 296
+            }
+          }
+        },
+        "matched": [
+          "more_itertools/more.py:4259: def all_unique(iterable, key=None):",
+          "more_itertools/more.py:65:     'all_unique',",
+          "more_itertools/more.py:4264:         >>> all_unique('ABCB')",
+          "more_itertools/more.py:4269:         >>> all_unique('ABCb')",
+          "more_itertools/more.py:4271:         >>> all_unique('ABCb', str.lower)"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "huge-range",
+    "arm": "phase3",
+    "trace": "runs/phase3-feedback/enhanced/huge-range/d44ce67b46294df1961e71ae32214c48/trace.jsonl",
+    "trace_sha256": "43356f695dfd6036b6e47d1405d5077ff0f129fc455b712aadb89af74407c804",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "291b3647f80943776a1a7bc77d262d1692a6f0fb05b6e983f73fab016b49cb00",
+        "query": "class numeric_range",
+        "lexical": [
+          "more_itertools/more.py:2276: class numeric_range(Sequence):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "6b1a199256e5cf49795bb2c451215422b4f69a28f166230544d8c97862f8f48b",
+              "name": "numeric_range",
+              "qualified": "numeric_range",
+              "scope": "",
+              "kind": "class",
+              "start": 2276,
+              "end": 2512
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:2276: class numeric_range(Sequence):"
+          }
+        ],
+        "refreshed": {
+          "more_itertools/__init__.py": "e7988a22d707340f59eb4cc01a4a534994fdcfb8420c01f768b42fd5e9caeccc",
+          "more_itertools/more.py": "6b1a199256e5cf49795bb2c451215422b4f69a28f166230544d8c97862f8f48b",
+          "more_itertools/recipes.py": "468ab191bbb5fd62e8603d741e6983acdfa9d697d0ff9252b0c56ffdd24ca9bc"
+        },
+        "build_ns": 77322900,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "more_itertools/more.py:2276: class numeric_range(Sequence):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          }
+        },
+        "matched": [
+          "more_itertools/more.py:2276: class numeric_range(Sequence):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      },
+      {
+        "step": 9,
+        "workspace": "291b3647f80943776a1a7bc77d262d1692a6f0fb05b6e983f73fab016b49cb00",
+        "query": "sys.maxsize",
+        "lexical": [],
+        "definitions": [],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "no_definition",
+        "returned": [],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          }
+        },
+        "matched": [],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      },
+      {
+        "step": 10,
+        "workspace": "291b3647f80943776a1a7bc77d262d1692a6f0fb05b6e983f73fab016b49cb00",
+        "query": "import sys",
+        "lexical": [],
+        "definitions": [],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "non_symbol_query",
+        "returned": [],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          }
+        },
+        "matched": [],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "huge-range",
+    "arm": "phase4",
+    "trace": "runs/phase4-budget/control/huge-range/cc2e6d56800b409d9fb364addf81aa94/trace.jsonl",
+    "trace_sha256": "f0902598f4fbb7d84292b3ebf85ae399648263a08a9645bf522fe3fdfb7e96ad",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "291b3647f80943776a1a7bc77d262d1692a6f0fb05b6e983f73fab016b49cb00",
+        "query": "class numeric_range",
+        "lexical": [
+          "more_itertools/more.py:2276: class numeric_range(Sequence):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "6b1a199256e5cf49795bb2c451215422b4f69a28f166230544d8c97862f8f48b",
+              "name": "numeric_range",
+              "qualified": "numeric_range",
+              "scope": "",
+              "kind": "class",
+              "start": 2276,
+              "end": 2512
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:2276: class numeric_range(Sequence):"
+          }
+        ],
+        "refreshed": {
+          "more_itertools/__init__.py": "e7988a22d707340f59eb4cc01a4a534994fdcfb8420c01f768b42fd5e9caeccc",
+          "more_itertools/more.py": "6b1a199256e5cf49795bb2c451215422b4f69a28f166230544d8c97862f8f48b",
+          "more_itertools/recipes.py": "468ab191bbb5fd62e8603d741e6983acdfa9d697d0ff9252b0c56ffdd24ca9bc"
+        },
+        "build_ns": 79782700,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "more_itertools/more.py:2276: class numeric_range(Sequence):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 59
+            }
+          }
+        },
+        "matched": [
+          "more_itertools/more.py:2276: class numeric_range(Sequence):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      },
+      {
+        "step": 7,
+        "workspace": "291b3647f80943776a1a7bc77d262d1692a6f0fb05b6e983f73fab016b49cb00",
+        "query": "def __len__",
+        "lexical": [
+          "more_itertools/more.py:622:     def __len__(self):",
+          "more_itertools/more.py:2428:     def __len__(self):",
+          "more_itertools/more.py:2991:     def __len__(self):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "6b1a199256e5cf49795bb2c451215422b4f69a28f166230544d8c97862f8f48b",
+              "name": "__len__",
+              "qualified": "sized_iterator.__len__",
+              "scope": "sized_iterator",
+              "kind": "method",
+              "start": 622,
+              "end": 623
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:622:     def __len__(self):"
+          },
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "6b1a199256e5cf49795bb2c451215422b4f69a28f166230544d8c97862f8f48b",
+              "name": "__len__",
+              "qualified": "numeric_range.__len__",
+              "scope": "numeric_range",
+              "kind": "method",
+              "start": 2428,
+              "end": 2429
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:2428:     def __len__(self):"
+          },
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "6b1a199256e5cf49795bb2c451215422b4f69a28f166230544d8c97862f8f48b",
+              "name": "__len__",
+              "qualified": "SequenceView.__len__",
+              "scope": "SequenceView",
+              "kind": "method",
+              "start": 2991,
+              "end": 2992
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:2991:     def __len__(self):"
+          }
+        ],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "more_itertools/more.py:622:     def __len__(self):",
+          "more_itertools/more.py:2428:     def __len__(self):",
+          "more_itertools/more.py:2991:     def __len__(self):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 3,
+              "hits": 3,
+              "chars": 152
+            }
+          }
+        },
+        "matched": [
+          "more_itertools/more.py:622:     def __len__(self):",
+          "more_itertools/more.py:2428:     def __len__(self):",
+          "more_itertools/more.py:2991:     def __len__(self):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      },
+      {
+        "step": 9,
+        "workspace": "291b3647f80943776a1a7bc77d262d1692a6f0fb05b6e983f73fab016b49cb00",
+        "query": "sys.maxsize",
+        "lexical": [],
+        "definitions": [],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "no_definition",
+        "returned": [],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 0,
+              "hits": 0,
+              "chars": 0
+            }
+          }
+        },
+        "matched": [],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      },
+      {
+        "step": 10,
+        "workspace": "291b3647f80943776a1a7bc77d262d1692a6f0fb05b6e983f73fab016b49cb00",
+        "query": "maxsize",
+        "lexical": [
+          "more_itertools/more.py:42: from sys import maxsize",
+          "more_itertools/more.py:455:             stop = maxsize if (index.stop is None) else index.stop",
+          "more_itertools/more.py:458:             stop = (-maxsize - 1) if (index.stop is None) else index.stop",
+          "more_itertools/more.py:481:             n = min(rightmost + 1, maxsize)"
+        ],
+        "definitions": [],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "no_definition",
+        "returned": [
+          "more_itertools/more.py:42: from sys import maxsize",
+          "more_itertools/more.py:455:             stop = maxsize if (index.stop is None) else index.stop",
+          "more_itertools/more.py:458:             stop = (-maxsize - 1) if (index.stop is None) else index.stop",
+          "more_itertools/more.py:481:             n = min(rightmost + 1, maxsize)"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 4,
+              "hits": 4,
+              "chars": 316
+            }
+          }
+        },
+        "matched": [
+          "more_itertools/more.py:42: from sys import maxsize",
+          "more_itertools/more.py:455:             stop = maxsize if (index.stop is None) else index.stop",
+          "more_itertools/more.py:458:             stop = (-maxsize - 1) if (index.stop is None) else index.stop",
+          "more_itertools/more.py:481:             n = min(rightmost + 1, maxsize)"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "lazy-slice",
+    "arm": "phase3",
+    "trace": "runs/phase3-feedback/enhanced/lazy-slice/0ec3284da9e045d2a50cab6896ece4b4/trace.jsonl",
+    "trace_sha256": "b725256a49375d75ad796d504f9a6f291b39a75d26051b10a3399af8c82c949e",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "8e3d7a0c6949880d443a1d07ed79c1fc753b00996cebf67c35d578821018ea70",
+        "query": "class peekable",
+        "lexical": [
+          "more_itertools/more.py:322: class peekable:"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+              "name": "peekable",
+              "qualified": "peekable",
+              "scope": "",
+              "kind": "class",
+              "start": 322,
+              "end": 486
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:322: class peekable:"
+          }
+        ],
+        "refreshed": {
+          "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+          "more_itertools/more.py": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+          "more_itertools/recipes.py": "98bf2a0f8ca454a4674c99e50cb883c3d602032b2fa21b3f3a7e56f4950285e0"
+        },
+        "build_ns": 65999700,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "more_itertools/more.py:322: class peekable:"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 43
+            }
+          }
+        },
+        "matched": [
+          "more_itertools/more.py:322: class peekable:"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "lazy-slice",
+    "arm": "phase4",
+    "trace": "runs/phase4-budget/control/lazy-slice/ff0c7fe4a80c4009b9b043d1c28e904f/trace.jsonl",
+    "trace_sha256": "7ffeb0774468f8cec519fe6f0c8ca3a8889780dd37310fcae22c3d960eb17f8b",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "8e3d7a0c6949880d443a1d07ed79c1fc753b00996cebf67c35d578821018ea70",
+        "query": "peekable",
+        "lexical": [
+          "more_itertools/more.py:138:     'peekable',",
+          "more_itertools/more.py:322: class peekable:",
+          "more_itertools/more.py:328:         >>> p = peekable(['a', 'b'])",
+          "more_itertools/more.py:337:         >>> p = peekable([])",
+          "more_itertools/more.py:341:     peekables also offer a :meth:`prepend` method, which \"inserts\" items",
+          "more_itertools/more.py:344:         >>> p = peekable([1, 2, 3])",
+          "more_itertools/more.py:353:     peekables can be indexed. Index 0 is the item that will be returned by",
+          "more_itertools/more.py:357:         >>> p = peekable(['a', 'b', 'c', 'd'])",
+          "more_itertools/more.py:369:     To check whether a peekable is exhausted, check its truth value:",
+          "more_itertools/more.py:371:         >>> p = peekable(['a', 'b'])",
+          "more_itertools/more.py:372:         >>> if p:  # peekable has items",
+          "more_itertools/more.py:375:         >>> if not p:  # peekable is exhausted",
+          "more_itertools/more.py:416:             >>> p = peekable([1, 2, 3])",
+          "more_itertools/more.py:423:         It is possible, by prepending items, to \"resurrect\" a peekable that",
+          "more_itertools/more.py:426:             >>> p = peekable([])",
+          "more_itertools/more.py:654:     is only one item. See :func:`spy` or :func:`peekable` to check iterable",
+          "more_itertools/more.py:3102:             peekable(iterable) if self._maxlen_zero else iter(iterable)",
+          "more_itertools/more.py:3287:     The :func:`peekable` and :func:`seekable` wrappers make for practical",
+          "more_itertools/more.py:3290:         >>> from more_itertools import peekable",
+          "more_itertools/more.py:3291:         >>> peekable_function = make_decorator(peekable)",
+          "more_itertools/more.py:3292:         >>> @peekable_function()",
+          "more_itertools/more.py:3686:     is only one item.  See :func:`spy` or :func:`peekable` to check"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "more_itertools/more.py",
+              "version": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+              "name": "peekable",
+              "qualified": "peekable",
+              "scope": "",
+              "kind": "class",
+              "start": 322,
+              "end": 486
+            },
+            "reason": "name",
+            "hit": "more_itertools/more.py:322: class peekable:"
+          }
+        ],
+        "refreshed": {
+          "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+          "more_itertools/more.py": "1bdc5f323ea18906436a42268b942d5b4d15ac8b3ff17c1211a59fb192fa068e",
+          "more_itertools/recipes.py": "98bf2a0f8ca454a4674c99e50cb883c3d602032b2fa21b3f3a7e56f4950285e0"
+        },
+        "build_ns": 85586000,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "more_itertools/more.py:322: class peekable:",
+          "more_itertools/more.py:138:     'peekable',",
+          "more_itertools/more.py:328:         >>> p = peekable(['a', 'b'])",
+          "more_itertools/more.py:337:         >>> p = peekable([])",
+          "more_itertools/more.py:341:     peekables also offer a :meth:`prepend` method, which \"inserts\" items",
+          "more_itertools/more.py:344:         >>> p = peekable([1, 2, 3])",
+          "more_itertools/more.py:353:     peekables can be indexed. Index 0 is the item that will be returned by",
+          "more_itertools/more.py:357:         >>> p = peekable(['a', 'b', 'c', 'd'])",
+          "more_itertools/more.py:369:     To check whether a peekable is exhausted, check its truth value:",
+          "more_itertools/more.py:371:         >>> p = peekable(['a', 'b'])",
+          "more_itertools/more.py:372:         >>> if p:  # peekable has items",
+          "more_itertools/more.py:375:         >>> if not p:  # peekable is exhausted",
+          "more_itertools/more.py:416:             >>> p = peekable([1, 2, 3])",
+          "more_itertools/more.py:423:         It is possible, by prepending items, to \"resurrect\" a peekable that",
+          "more_itertools/more.py:426:             >>> p = peekable([])",
+          "more_itertools/more.py:654:     is only one item. See :func:`spy` or :func:`peekable` to check iterable",
+          "more_itertools/more.py:3102:             peekable(iterable) if self._maxlen_zero else iter(iterable)",
+          "more_itertools/more.py:3287:     The :func:`peekable` and :func:`seekable` wrappers make for practical",
+          "more_itertools/more.py:3290:         >>> from more_itertools import peekable",
+          "more_itertools/more.py:3291:         >>> peekable_function = make_decorator(peekable)",
+          "more_itertools/more.py:3292:         >>> @peekable_function()",
+          "more_itertools/more.py:3686:     is only one item.  See :func:`spy` or :func:`peekable` to check"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 22,
+              "hits": 22,
+              "chars": 1699
+            }
+          }
+        },
+        "matched": [
+          "more_itertools/more.py:322: class peekable:",
+          "more_itertools/more.py:138:     'peekable',",
+          "more_itertools/more.py:328:         >>> p = peekable(['a', 'b'])",
+          "more_itertools/more.py:337:         >>> p = peekable([])",
+          "more_itertools/more.py:341:     peekables also offer a :meth:`prepend` method, which \"inserts\" items",
+          "more_itertools/more.py:344:         >>> p = peekable([1, 2, 3])",
+          "more_itertools/more.py:353:     peekables can be indexed. Index 0 is the item that will be returned by",
+          "more_itertools/more.py:357:         >>> p = peekable(['a', 'b', 'c', 'd'])",
+          "more_itertools/more.py:369:     To check whether a peekable is exhausted, check its truth value:",
+          "more_itertools/more.py:371:         >>> p = peekable(['a', 'b'])",
+          "more_itertools/more.py:372:         >>> if p:  # peekable has items",
+          "more_itertools/more.py:375:         >>> if not p:  # peekable is exhausted",
+          "more_itertools/more.py:416:             >>> p = peekable([1, 2, 3])",
+          "more_itertools/more.py:423:         It is possible, by prepending items, to \"resurrect\" a peekable that",
+          "more_itertools/more.py:426:             >>> p = peekable([])",
+          "more_itertools/more.py:654:     is only one item. See :func:`spy` or :func:`peekable` to check iterable",
+          "more_itertools/more.py:3102:             peekable(iterable) if self._maxlen_zero else iter(iterable)",
+          "more_itertools/more.py:3287:     The :func:`peekable` and :func:`seekable` wrappers make for practical",
+          "more_itertools/more.py:3290:         >>> from more_itertools import peekable",
+          "more_itertools/more.py:3291:         >>> peekable_function = make_decorator(peekable)",
+          "more_itertools/more.py:3292:         >>> @peekable_function()",
+          "more_itertools/more.py:3686:     is only one item.  See :func:`spy` or :func:`peekable` to check"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "zero-readline",
+    "arm": "phase3",
+    "trace": "runs/phase3-feedback/enhanced/zero-readline/dbc57557d4774dc0b2282aebf29f6ef3/trace.jsonl",
+    "trace_sha256": "18713723fc8a1f9e4a7f6d4834fccb1960bf08b51b56cfeb9275300ac8380b58",
+    "rows": [
+      {
+        "step": 1,
+        "workspace": "0025ff2bccd144ad57f4dfdf87746ee9bf9cff39737c8d8671c23c76fa09103e",
+        "query": "class SpooledStringIO",
+        "lexical": [
+          "boltons/ioutils.py:363: class SpooledStringIO(SpooledIOBase):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/ioutils.py",
+              "version": "66f7c387eab5514c92ecb41fc93c15ac94fef91d3e8dcdee01ee55263886eecf",
+              "name": "SpooledStringIO",
+              "qualified": "SpooledStringIO",
+              "scope": "",
+              "kind": "class",
+              "start": 363,
+              "end": 513
+            },
+            "reason": "name",
+            "hit": "boltons/ioutils.py:363: class SpooledStringIO(SpooledIOBase):"
+          }
+        ],
+        "refreshed": {
+          "boltons/__init__.py": "ba0f4ee941c9a000b66251d4a39263a8ed009c2a3e0b77b8665c8aeff7ebe730",
+          "boltons/cacheutils.py": "21724c8e4536f90831d0e6fb876319d72ffdc5a3f54f94709d45c94b24c37e80",
+          "boltons/debugutils.py": "06ea49b3d15c88c29565d7f695a750ac49306ca5eb5a920fda8edbc62d943ead",
+          "boltons/deprutils.py": "d8f2c0fdce9d8276466127f093771e1a0a8844bcd1bd92e6880f30d2782e0151",
+          "boltons/dictutils.py": "68d9a7a55dd50b577d470d0df4f537e57f056da6e4749014d408c153bc8b1e7f",
+          "boltons/easterutils.py": "1bfc6e9e05606689ab4087b00585c183ff4fcc4eb4a423f9be153a0be6818d40",
+          "boltons/ecoutils.py": "ce3663d4e772fe871c17dcd0847717f8a610616a6b0141106564bedc5ab8a3b6",
+          "boltons/excutils.py": "338812bcae52534d9f477f57d2aabbb902968875455cde2af0afc5512827b1a8",
+          "boltons/fileutils.py": "4d06b1aef83af8178da79d44b358ce9fbeddb0a7cf4f413a46169281cb18796f",
+          "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4",
+          "boltons/funcutils.py": "c950203489b989be96dbe762aedea579f9269d8525521a93052dafdb3637b572",
+          "boltons/gcutils.py": "54676a5eb6d5b685bfda870d0e82c619c531428005361a713d3129d3f7f72935",
+          "boltons/ioutils.py": "66f7c387eab5514c92ecb41fc93c15ac94fef91d3e8dcdee01ee55263886eecf",
+          "boltons/iterutils.py": "8f62bb690159f7d88eb3bbf38caa15df7d0495b4022ba175fc716629c1495241",
+          "boltons/jsonutils.py": "b5916907775951cd6e4f96faf1d945c892f8a7540920e0b9abdc198842c20ddc",
+          "boltons/listutils.py": "5330c20a1cf4a0e960e39c70a18f6c77266550c308e561ac9b6a38c477e818a1",
+          "boltons/mathutils.py": "f832235006d1a1fac34ff0d83f0f9819d00a3086cfb4df6169212b4d8d31d4fe",
+          "boltons/mboxutils.py": "426b5211f7b3ce6ee9d1c80d794b56d9544435865b48a016d1955cd0a1e0320d",
+          "boltons/namedutils.py": "73c3b51e22e08cbb88ede14d89e31df377a7329e8961d8b1ca06d672a2931294",
+          "boltons/pathutils.py": "3d1ae1d04766115ead50597bb32503e3930d969fd2872be88466c7a9627d4af0",
+          "boltons/queueutils.py": "ce2c3741d8034dd80253ecb13805ad93b74a548d5d006876f7d730facdbad09f",
+          "boltons/setutils.py": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+          "boltons/socketutils.py": "f4b6acaf3f2ec5ed6bcfcfc7ac35aa5505afceffa279af932bb02154ec9e07b1",
+          "boltons/statsutils.py": "374e390e77eadbe15c1fecba3883e2e1e94cda5d50f1cdc1acd47ae3a553cc64",
+          "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3",
+          "boltons/tableutils.py": "8be8ad817e22b731ad22acbf0b43d58f7be73b6f8e9595678e3f6c5eb2104252",
+          "boltons/tbutils.py": "68bc5bdfb0a1fd85aac58c36a73ac59e8e33953edd41a56deaddb50d0193c4f5",
+          "boltons/timeutils.py": "0dbfcce519a4b46f3872e1ce2e0ad8e7cee12755341f996ede06cc973f079963",
+          "boltons/typeutils.py": "622ff62ccb8228f81dbb4139d0248accf233f3f65fd820868fedcbd66d3e0c51",
+          "boltons/urlutils.py": "34aa7c7750051e3c537890bb107ec5e24d347b2c27444a3070c0e362454ebd02"
+        },
+        "build_ns": 240427200,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/ioutils.py:363: class SpooledStringIO(SpooledIOBase):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          }
+        },
+        "matched": [
+          "boltons/ioutils.py:363: class SpooledStringIO(SpooledIOBase):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "zero-readline",
+    "arm": "phase4",
+    "trace": "runs/phase4-budget/control/zero-readline/f97951bfd1474a31b6e5224fe3055bbf/trace.jsonl",
+    "trace_sha256": "9fc415fb8ca45811f8c9760117d5cd8c852664fbe5e5e5ae3f1d604d5fe12e1c",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "0025ff2bccd144ad57f4dfdf87746ee9bf9cff39737c8d8671c23c76fa09103e",
+        "query": "class SpooledStringIO",
+        "lexical": [
+          "boltons/ioutils.py:363: class SpooledStringIO(SpooledIOBase):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/ioutils.py",
+              "version": "66f7c387eab5514c92ecb41fc93c15ac94fef91d3e8dcdee01ee55263886eecf",
+              "name": "SpooledStringIO",
+              "qualified": "SpooledStringIO",
+              "scope": "",
+              "kind": "class",
+              "start": 363,
+              "end": 513
+            },
+            "reason": "name",
+            "hit": "boltons/ioutils.py:363: class SpooledStringIO(SpooledIOBase):"
+          }
+        ],
+        "refreshed": {
+          "boltons/__init__.py": "ba0f4ee941c9a000b66251d4a39263a8ed009c2a3e0b77b8665c8aeff7ebe730",
+          "boltons/cacheutils.py": "21724c8e4536f90831d0e6fb876319d72ffdc5a3f54f94709d45c94b24c37e80",
+          "boltons/debugutils.py": "06ea49b3d15c88c29565d7f695a750ac49306ca5eb5a920fda8edbc62d943ead",
+          "boltons/deprutils.py": "d8f2c0fdce9d8276466127f093771e1a0a8844bcd1bd92e6880f30d2782e0151",
+          "boltons/dictutils.py": "68d9a7a55dd50b577d470d0df4f537e57f056da6e4749014d408c153bc8b1e7f",
+          "boltons/easterutils.py": "1bfc6e9e05606689ab4087b00585c183ff4fcc4eb4a423f9be153a0be6818d40",
+          "boltons/ecoutils.py": "ce3663d4e772fe871c17dcd0847717f8a610616a6b0141106564bedc5ab8a3b6",
+          "boltons/excutils.py": "338812bcae52534d9f477f57d2aabbb902968875455cde2af0afc5512827b1a8",
+          "boltons/fileutils.py": "4d06b1aef83af8178da79d44b358ce9fbeddb0a7cf4f413a46169281cb18796f",
+          "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4",
+          "boltons/funcutils.py": "c950203489b989be96dbe762aedea579f9269d8525521a93052dafdb3637b572",
+          "boltons/gcutils.py": "54676a5eb6d5b685bfda870d0e82c619c531428005361a713d3129d3f7f72935",
+          "boltons/ioutils.py": "66f7c387eab5514c92ecb41fc93c15ac94fef91d3e8dcdee01ee55263886eecf",
+          "boltons/iterutils.py": "8f62bb690159f7d88eb3bbf38caa15df7d0495b4022ba175fc716629c1495241",
+          "boltons/jsonutils.py": "b5916907775951cd6e4f96faf1d945c892f8a7540920e0b9abdc198842c20ddc",
+          "boltons/listutils.py": "5330c20a1cf4a0e960e39c70a18f6c77266550c308e561ac9b6a38c477e818a1",
+          "boltons/mathutils.py": "f832235006d1a1fac34ff0d83f0f9819d00a3086cfb4df6169212b4d8d31d4fe",
+          "boltons/mboxutils.py": "426b5211f7b3ce6ee9d1c80d794b56d9544435865b48a016d1955cd0a1e0320d",
+          "boltons/namedutils.py": "73c3b51e22e08cbb88ede14d89e31df377a7329e8961d8b1ca06d672a2931294",
+          "boltons/pathutils.py": "3d1ae1d04766115ead50597bb32503e3930d969fd2872be88466c7a9627d4af0",
+          "boltons/queueutils.py": "ce2c3741d8034dd80253ecb13805ad93b74a548d5d006876f7d730facdbad09f",
+          "boltons/setutils.py": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+          "boltons/socketutils.py": "f4b6acaf3f2ec5ed6bcfcfc7ac35aa5505afceffa279af932bb02154ec9e07b1",
+          "boltons/statsutils.py": "374e390e77eadbe15c1fecba3883e2e1e94cda5d50f1cdc1acd47ae3a553cc64",
+          "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3",
+          "boltons/tableutils.py": "8be8ad817e22b731ad22acbf0b43d58f7be73b6f8e9595678e3f6c5eb2104252",
+          "boltons/tbutils.py": "68bc5bdfb0a1fd85aac58c36a73ac59e8e33953edd41a56deaddb50d0193c4f5",
+          "boltons/timeutils.py": "0dbfcce519a4b46f3872e1ce2e0ad8e7cee12755341f996ede06cc973f079963",
+          "boltons/typeutils.py": "622ff62ccb8228f81dbb4139d0248accf233f3f65fd820868fedcbd66d3e0c51",
+          "boltons/urlutils.py": "34aa7c7750051e3c537890bb107ec5e24d347b2c27444a3070c0e362454ebd02"
+        },
+        "build_ns": 201109700,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/ioutils.py:363: class SpooledStringIO(SpooledIOBase):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 61
+            }
+          }
+        },
+        "matched": [
+          "boltons/ioutils.py:363: class SpooledStringIO(SpooledIOBase):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "multi-self",
+    "arm": "phase3",
+    "trace": "runs/phase3-feedback/enhanced/multi-self/147e719cba4a4346bd1ebf4c599acea2/trace.jsonl",
+    "trace_sha256": "b6041b14cc2bf0681d43cdeeb67f1baa8abfd9a14446271ad14acb57065a17d8",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "232a717d8a70bdc3b3e49a6b0e471be5f3a2dcce65805b57e96d83ba819772c1",
+        "query": "def extend",
+        "lexical": [
+          "boltons/listutils.py:155:     def extend(self, iterable):",
+          "boltons/tableutils.py:275:     def extend(self, data):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/listutils.py",
+              "version": "5330c20a1cf4a0e960e39c70a18f6c77266550c308e561ac9b6a38c477e818a1",
+              "name": "extend",
+              "qualified": "BarrelList.extend",
+              "scope": "BarrelList",
+              "kind": "method",
+              "start": 155,
+              "end": 158
+            },
+            "reason": "name",
+            "hit": "boltons/listutils.py:155:     def extend(self, iterable):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/tableutils.py",
+              "version": "8be8ad817e22b731ad22acbf0b43d58f7be73b6f8e9595678e3f6c5eb2104252",
+              "name": "extend",
+              "qualified": "Table.extend",
+              "scope": "Table",
+              "kind": "method",
+              "start": 275,
+              "end": 283
+            },
+            "reason": "name",
+            "hit": "boltons/tableutils.py:275:     def extend(self, data):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "update_extend",
+              "qualified": "OrderedMultiDict.update_extend",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 318,
+              "end": 335
+            },
+            "reason": "component",
+            "hit": "boltons/dictutils.py:318:     def update_extend(self, E, **F):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/urlutils.py",
+              "version": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a",
+              "name": "update_extend",
+              "qualified": "OrderedMultiDict.update_extend",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 1222,
+              "end": 1239
+            },
+            "reason": "component",
+            "hit": "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+          }
+        ],
+        "refreshed": {
+          "boltons/__init__.py": "ba0f4ee941c9a000b66251d4a39263a8ed009c2a3e0b77b8665c8aeff7ebe730",
+          "boltons/cacheutils.py": "21724c8e4536f90831d0e6fb876319d72ffdc5a3f54f94709d45c94b24c37e80",
+          "boltons/debugutils.py": "06ea49b3d15c88c29565d7f695a750ac49306ca5eb5a920fda8edbc62d943ead",
+          "boltons/deprutils.py": "d8f2c0fdce9d8276466127f093771e1a0a8844bcd1bd92e6880f30d2782e0151",
+          "boltons/dictutils.py": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+          "boltons/easterutils.py": "1bfc6e9e05606689ab4087b00585c183ff4fcc4eb4a423f9be153a0be6818d40",
+          "boltons/ecoutils.py": "ce3663d4e772fe871c17dcd0847717f8a610616a6b0141106564bedc5ab8a3b6",
+          "boltons/excutils.py": "338812bcae52534d9f477f57d2aabbb902968875455cde2af0afc5512827b1a8",
+          "boltons/fileutils.py": "4d06b1aef83af8178da79d44b358ce9fbeddb0a7cf4f413a46169281cb18796f",
+          "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4",
+          "boltons/funcutils.py": "c950203489b989be96dbe762aedea579f9269d8525521a93052dafdb3637b572",
+          "boltons/gcutils.py": "54676a5eb6d5b685bfda870d0e82c619c531428005361a713d3129d3f7f72935",
+          "boltons/ioutils.py": "66f7c387eab5514c92ecb41fc93c15ac94fef91d3e8dcdee01ee55263886eecf",
+          "boltons/iterutils.py": "8f62bb690159f7d88eb3bbf38caa15df7d0495b4022ba175fc716629c1495241",
+          "boltons/jsonutils.py": "b5916907775951cd6e4f96faf1d945c892f8a7540920e0b9abdc198842c20ddc",
+          "boltons/listutils.py": "5330c20a1cf4a0e960e39c70a18f6c77266550c308e561ac9b6a38c477e818a1",
+          "boltons/mathutils.py": "f832235006d1a1fac34ff0d83f0f9819d00a3086cfb4df6169212b4d8d31d4fe",
+          "boltons/mboxutils.py": "426b5211f7b3ce6ee9d1c80d794b56d9544435865b48a016d1955cd0a1e0320d",
+          "boltons/namedutils.py": "73c3b51e22e08cbb88ede14d89e31df377a7329e8961d8b1ca06d672a2931294",
+          "boltons/pathutils.py": "3d1ae1d04766115ead50597bb32503e3930d969fd2872be88466c7a9627d4af0",
+          "boltons/queueutils.py": "ce2c3741d8034dd80253ecb13805ad93b74a548d5d006876f7d730facdbad09f",
+          "boltons/setutils.py": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+          "boltons/socketutils.py": "f4b6acaf3f2ec5ed6bcfcfc7ac35aa5505afceffa279af932bb02154ec9e07b1",
+          "boltons/statsutils.py": "374e390e77eadbe15c1fecba3883e2e1e94cda5d50f1cdc1acd47ae3a553cc64",
+          "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3",
+          "boltons/tableutils.py": "8be8ad817e22b731ad22acbf0b43d58f7be73b6f8e9595678e3f6c5eb2104252",
+          "boltons/tbutils.py": "68bc5bdfb0a1fd85aac58c36a73ac59e8e33953edd41a56deaddb50d0193c4f5",
+          "boltons/timeutils.py": "0dbfcce519a4b46f3872e1ce2e0ad8e7cee12755341f996ede06cc973f079963",
+          "boltons/typeutils.py": "622ff62ccb8228f81dbb4139d0248accf233f3f65fd820868fedcbd66d3e0c51",
+          "boltons/urlutils.py": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a"
+        },
+        "build_ns": 241623000,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/listutils.py:155:     def extend(self, iterable):",
+          "boltons/tableutils.py:275:     def extend(self, data):",
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 2,
+              "hits": 4,
+              "chars": 235
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 2,
+              "hits": 4,
+              "chars": 235
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 2,
+              "hits": 4,
+              "chars": 235
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            }
+          }
+        },
+        "matched": [
+          "boltons/listutils.py:155:     def extend(self, iterable):",
+          "boltons/tableutils.py:275:     def extend(self, data):"
+        ],
+        "gained": [
+          [
+            "boltons/dictutils.py",
+            "OrderedMultiDict.update_extend"
+          ],
+          [
+            "boltons/urlutils.py",
+            "OrderedMultiDict.update_extend"
+          ]
+        ],
+        "lost": [],
+        "new_hits": [
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+        ],
+        "dropped": []
+      },
+      {
+        "step": 4,
+        "workspace": "232a717d8a70bdc3b3e49a6b0e471be5f3a2dcce65805b57e96d83ba819772c1",
+        "query": "OrderedMultiDict",
+        "lexical": [
+          "boltons/dictutils.py:37: The :class:`OrderedMultiDict` contrasts to the built-in :class:`dict`,",
+          "boltons/dictutils.py:44: A prime advantage of the :class:`OrderedMultiDict` (OMD) is its",
+          "boltons/dictutils.py:83: __all__ = ['MultiDict', 'OMD', 'OrderedMultiDict', 'OneToOne', 'ManyToMany', 'subdict', 'FrozenDict']",
+          "boltons/dictutils.py:86: class OrderedMultiDict(dict):",
+          "boltons/dictutils.py:88:     and the OrderedMultiDict (OMD) is a MultiDict that retains",
+          "boltons/dictutils.py:95:     The OrderedMultiDict constructor is identical to the built-in",
+          "boltons/dictutils.py:99:     >>> omd = OrderedMultiDict()",
+          "boltons/dictutils.py:119:     OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)])",
+          "boltons/dictutils.py:123:     OrderedMultiDict([('a', 1), ('b', 2)])",
+          "boltons/dictutils.py:127:     OrderedMultiDict([('b', 2)])",
+          "boltons/dictutils.py:130:     :meth:`OrderedMultiDict.todict()`.",
+          "boltons/dictutils.py:133:     >>> omd = OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)])",
+          "boltons/dictutils.py:143:     >>> OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)]).items(multi=False)",
+          "boltons/dictutils.py:157:        behavior, just use :meth:`~OrderedMultiDict.todict()`.",
+          "boltons/dictutils.py:220:         >>> omd = OrderedMultiDict([('a', -1)])",
+          "boltons/dictutils.py:223:         OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])",
+          "boltons/dictutils.py:244:         To get all values under a key, use :meth:`OrderedMultiDict.getlist`.",
+          "boltons/dictutils.py:296:         if isinstance(E, OrderedMultiDict):",
+          "boltons/dictutils.py:326:         elif isinstance(E, OrderedMultiDict):",
+          "boltons/dictutils.py:358:         if isinstance(other, OrderedMultiDict):",
+          "boltons/dictutils.py:511:         a new :class:`OrderedMultiDict` sorted by the provided key",
+          "boltons/dictutils.py:520:         >>> omd = OrderedMultiDict(zip(range(3), range(3)))",
+          "boltons/dictutils.py:522:         OrderedMultiDict([(2, 2), (1, 1), (0, 0)])",
+          "boltons/dictutils.py:527:         >>> omd = OrderedMultiDict(zip('hello', 'world'))",
+          "boltons/dictutils.py:529:         OrderedMultiDict([('o', 'd'), ('l', 'l'), ('e', 'o'), ('l', 'r'), ('h', 'w')])"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "OrderedMultiDict",
+              "qualified": "OrderedMultiDict",
+              "scope": "",
+              "kind": "class",
+              "start": 86,
+              "end": 653
+            },
+            "reason": "name",
+            "hit": "boltons/dictutils.py:86: class OrderedMultiDict(dict):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/urlutils.py",
+              "version": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a",
+              "name": "OrderedMultiDict",
+              "qualified": "OrderedMultiDict",
+              "scope": "",
+              "kind": "class",
+              "start": 998,
+              "end": 1557
+            },
+            "reason": "name",
+            "hit": "boltons/urlutils.py:998: class OrderedMultiDict(dict):"
+          }
+        ],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/dictutils.py:86: class OrderedMultiDict(dict):",
+          "boltons/urlutils.py:998: class OrderedMultiDict(dict):",
+          "boltons/dictutils.py:37: The :class:`OrderedMultiDict` contrasts to the built-in :class:`dict`,",
+          "boltons/dictutils.py:44: A prime advantage of the :class:`OrderedMultiDict` (OMD) is its",
+          "boltons/dictutils.py:83: __all__ = ['MultiDict', 'OMD', 'OrderedMultiDict', 'OneToOne', 'ManyToMany', 'subdict', 'FrozenDict']",
+          "boltons/dictutils.py:88:     and the OrderedMultiDict (OMD) is a MultiDict that retains",
+          "boltons/dictutils.py:95:     The OrderedMultiDict constructor is identical to the built-in",
+          "boltons/dictutils.py:99:     >>> omd = OrderedMultiDict()",
+          "boltons/dictutils.py:119:     OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)])",
+          "boltons/dictutils.py:123:     OrderedMultiDict([('a', 1), ('b', 2)])",
+          "boltons/dictutils.py:127:     OrderedMultiDict([('b', 2)])",
+          "boltons/dictutils.py:130:     :meth:`OrderedMultiDict.todict()`.",
+          "boltons/dictutils.py:133:     >>> omd = OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)])",
+          "boltons/dictutils.py:143:     >>> OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)]).items(multi=False)",
+          "boltons/dictutils.py:157:        behavior, just use :meth:`~OrderedMultiDict.todict()`.",
+          "boltons/dictutils.py:220:         >>> omd = OrderedMultiDict([('a', -1)])",
+          "boltons/dictutils.py:223:         OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])",
+          "boltons/dictutils.py:244:         To get all values under a key, use :meth:`OrderedMultiDict.getlist`.",
+          "boltons/dictutils.py:296:         if isinstance(E, OrderedMultiDict):",
+          "boltons/dictutils.py:326:         elif isinstance(E, OrderedMultiDict):",
+          "boltons/dictutils.py:358:         if isinstance(other, OrderedMultiDict):",
+          "boltons/dictutils.py:511:         a new :class:`OrderedMultiDict` sorted by the provided key",
+          "boltons/dictutils.py:520:         >>> omd = OrderedMultiDict(zip(range(3), range(3)))",
+          "boltons/dictutils.py:522:         OrderedMultiDict([(2, 2), (1, 1), (0, 0)])",
+          "boltons/dictutils.py:527:         >>> omd = OrderedMultiDict(zip('hello', 'world'))"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2070
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2070
+            },
+            "25": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2070
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 20,
+              "rr": 0.05,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2012
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": 20,
+              "rr": 0.05,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2012
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.5,
+              "first": 20,
+              "rr": 0.05,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2012
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 20,
+              "rr": 0.05,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2012
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": 20,
+              "rr": 0.05,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2012
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.5,
+              "first": 20,
+              "rr": 0.05,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 2012
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 23,
+              "hits": 24,
+              "chars": 1958
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 23,
+              "hits": 24,
+              "chars": 1958
+            },
+            "25": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 23,
+              "hits": 24,
+              "chars": 1958
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 23,
+              "hits": 24,
+              "chars": 1958
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 23,
+              "hits": 24,
+              "chars": 1958
+            },
+            "25": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 19,
+              "rr": 0.05263157894736842,
+              "unlabeled": 23,
+              "hits": 24,
+              "chars": 1958
+            }
+          }
+        },
+        "matched": [
+          "boltons/dictutils.py:86: class OrderedMultiDict(dict):",
+          "boltons/urlutils.py:998: class OrderedMultiDict(dict):",
+          "boltons/dictutils.py:37: The :class:`OrderedMultiDict` contrasts to the built-in :class:`dict`,",
+          "boltons/dictutils.py:44: A prime advantage of the :class:`OrderedMultiDict` (OMD) is its",
+          "boltons/dictutils.py:83: __all__ = ['MultiDict', 'OMD', 'OrderedMultiDict', 'OneToOne', 'ManyToMany', 'subdict', 'FrozenDict']",
+          "boltons/dictutils.py:88:     and the OrderedMultiDict (OMD) is a MultiDict that retains",
+          "boltons/dictutils.py:95:     The OrderedMultiDict constructor is identical to the built-in",
+          "boltons/dictutils.py:99:     >>> omd = OrderedMultiDict()",
+          "boltons/dictutils.py:119:     OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)])",
+          "boltons/dictutils.py:123:     OrderedMultiDict([('a', 1), ('b', 2)])",
+          "boltons/dictutils.py:127:     OrderedMultiDict([('b', 2)])",
+          "boltons/dictutils.py:130:     :meth:`OrderedMultiDict.todict()`.",
+          "boltons/dictutils.py:133:     >>> omd = OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)])",
+          "boltons/dictutils.py:143:     >>> OrderedMultiDict([('a', 1), ('b', 2), ('a', 3)]).items(multi=False)",
+          "boltons/dictutils.py:157:        behavior, just use :meth:`~OrderedMultiDict.todict()`.",
+          "boltons/dictutils.py:220:         >>> omd = OrderedMultiDict([('a', -1)])",
+          "boltons/dictutils.py:223:         OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])",
+          "boltons/dictutils.py:244:         To get all values under a key, use :meth:`OrderedMultiDict.getlist`.",
+          "boltons/dictutils.py:296:         if isinstance(E, OrderedMultiDict):",
+          "boltons/dictutils.py:326:         elif isinstance(E, OrderedMultiDict):",
+          "boltons/dictutils.py:358:         if isinstance(other, OrderedMultiDict):",
+          "boltons/dictutils.py:511:         a new :class:`OrderedMultiDict` sorted by the provided key",
+          "boltons/dictutils.py:520:         >>> omd = OrderedMultiDict(zip(range(3), range(3)))",
+          "boltons/dictutils.py:522:         OrderedMultiDict([(2, 2), (1, 1), (0, 0)])",
+          "boltons/dictutils.py:527:         >>> omd = OrderedMultiDict(zip('hello', 'world'))"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [
+          "boltons/urlutils.py:998: class OrderedMultiDict(dict):"
+        ],
+        "dropped": [
+          "boltons/dictutils.py:529:         OrderedMultiDict([('o', 'd'), ('l', 'l'), ('e', 'o'), ('l', 'r'), ('h', 'w')])"
+        ]
+      },
+      {
+        "step": 8,
+        "workspace": "232a717d8a70bdc3b3e49a6b0e471be5f3a2dcce65805b57e96d83ba819772c1",
+        "query": "extend",
+        "lexical": [
+          "boltons/cacheutils.py:421:     # key.extend(args)",
+          "boltons/cacheutils.py:426:         key.extend(sorted_items)",
+          "boltons/cacheutils.py:428:         key.extend([type(v) for v in args])",
+          "boltons/cacheutils.py:430:             key.extend([type(v) for k, v in sorted_items])",
+          "boltons/dictutils.py:172:             self.update_extend(args[0])",
+          "boltons/dictutils.py:181:         self.update_extend(state)",
+          "boltons/dictutils.py:237:         values.extend(v)",
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/dictutils.py:890:         keys_vals.extend(kw.items())",
+          "boltons/ecoutils.py:444:                     result.extend(bs_buf)",
+          "boltons/ecoutils.py:450:             result.extend(bs_buf)",
+          "boltons/ecoutils.py:453:             result.extend(bs_buf)",
+          "boltons/excutils.py:112:             ret.extend(['Traceback (most recent call last):\\n', trace_str])",
+          "boltons/excutils.py:138:             ret.extend([message, ' (caused by ', cause_str, ')'])",
+          "boltons/excutils.py:140:             ret.extend([' caused by ', cause_str])",
+          "boltons/excutils.py:151:                 ret.extend([message, ' --- '])",
+          "boltons/excutils.py:152:             ret.extend(['Wrapped traceback (most recent call last):\\n',",
+          "boltons/fileutils.py:603:             errors.extend(e.args[0])",
+          "boltons/formatutils.py:268:             args.extend([self.fspec, self.conv])",
+          "boltons/gcutils.py:134:         to_check.extend(type.__subclasses__(cur))",
+          "boltons/iterutils.py:1139:             new_parent.extend(vals)",
+          "boltons/iterutils.py:1229:             :meth:`list.extend` and :meth:`dict.update` to add to the",
+          "boltons/iterutils.py:1325:                     stack.extend(reversed(list(new_items)))",
+          "boltons/listutils.py:100:             self.extend(iterable)",
+          "boltons/listutils.py:155:     def extend(self, iterable):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/listutils.py",
+              "version": "5330c20a1cf4a0e960e39c70a18f6c77266550c308e561ac9b6a38c477e818a1",
+              "name": "extend",
+              "qualified": "BarrelList.extend",
+              "scope": "BarrelList",
+              "kind": "method",
+              "start": 155,
+              "end": 158
+            },
+            "reason": "name",
+            "hit": "boltons/listutils.py:155:     def extend(self, iterable):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/tableutils.py",
+              "version": "8be8ad817e22b731ad22acbf0b43d58f7be73b6f8e9595678e3f6c5eb2104252",
+              "name": "extend",
+              "qualified": "Table.extend",
+              "scope": "Table",
+              "kind": "method",
+              "start": 275,
+              "end": 283
+            },
+            "reason": "name",
+            "hit": "boltons/tableutils.py:275:     def extend(self, data):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "update_extend",
+              "qualified": "OrderedMultiDict.update_extend",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 318,
+              "end": 335
+            },
+            "reason": "component",
+            "hit": "boltons/dictutils.py:318:     def update_extend(self, E, **F):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/urlutils.py",
+              "version": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a",
+              "name": "update_extend",
+              "qualified": "OrderedMultiDict.update_extend",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 1222,
+              "end": 1239
+            },
+            "reason": "component",
+            "hit": "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+          }
+        ],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/listutils.py:155:     def extend(self, iterable):",
+          "boltons/tableutils.py:275:     def extend(self, data):",
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):",
+          "boltons/cacheutils.py:421:     # key.extend(args)",
+          "boltons/cacheutils.py:426:         key.extend(sorted_items)",
+          "boltons/cacheutils.py:428:         key.extend([type(v) for v in args])",
+          "boltons/cacheutils.py:430:             key.extend([type(v) for k, v in sorted_items])",
+          "boltons/dictutils.py:172:             self.update_extend(args[0])",
+          "boltons/dictutils.py:181:         self.update_extend(state)",
+          "boltons/dictutils.py:237:         values.extend(v)",
+          "boltons/dictutils.py:890:         keys_vals.extend(kw.items())",
+          "boltons/ecoutils.py:444:                     result.extend(bs_buf)",
+          "boltons/ecoutils.py:450:             result.extend(bs_buf)",
+          "boltons/ecoutils.py:453:             result.extend(bs_buf)",
+          "boltons/excutils.py:112:             ret.extend(['Traceback (most recent call last):\\n', trace_str])",
+          "boltons/excutils.py:138:             ret.extend([message, ' (caused by ', cause_str, ')'])",
+          "boltons/excutils.py:140:             ret.extend([' caused by ', cause_str])",
+          "boltons/excutils.py:151:                 ret.extend([message, ' --- '])",
+          "boltons/excutils.py:152:             ret.extend(['Wrapped traceback (most recent call last):\\n',",
+          "boltons/fileutils.py:603:             errors.extend(e.args[0])",
+          "boltons/formatutils.py:268:             args.extend([self.fspec, self.conv])",
+          "boltons/gcutils.py:134:         to_check.extend(type.__subclasses__(cur))",
+          "boltons/iterutils.py:1139:             new_parent.extend(vals)",
+          "boltons/iterutils.py:1229:             :meth:`list.extend` and :meth:`dict.update` to add to the"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 8,
+              "rr": 0.125,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 1746
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 8,
+              "rr": 0.125,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 1746
+            },
+            "25": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 8,
+              "rr": 0.125,
+              "unlabeled": 24,
+              "hits": 25,
+              "chars": 1746
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 23,
+              "hits": 25,
+              "chars": 1717
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 23,
+              "hits": 25,
+              "chars": 1717
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 23,
+              "hits": 25,
+              "chars": 1717
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 23,
+              "hits": 25,
+              "chars": 1717
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 23,
+              "hits": 25,
+              "chars": 1717
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 23,
+              "hits": 25,
+              "chars": 1717
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 8,
+              "rr": 0.125,
+              "unlabeled": 22,
+              "hits": 23,
+              "chars": 1601
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 8,
+              "rr": 0.125,
+              "unlabeled": 22,
+              "hits": 23,
+              "chars": 1601
+            },
+            "25": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 8,
+              "rr": 0.125,
+              "unlabeled": 22,
+              "hits": 23,
+              "chars": 1601
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 22,
+              "hits": 23,
+              "chars": 1601
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 22,
+              "hits": 23,
+              "chars": 1601
+            },
+            "25": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 2,
+              "rr": 0.5,
+              "unlabeled": 22,
+              "hits": 23,
+              "chars": 1601
+            }
+          }
+        },
+        "matched": [
+          "boltons/listutils.py:155:     def extend(self, iterable):",
+          "boltons/tableutils.py:275:     def extend(self, data):",
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):",
+          "boltons/cacheutils.py:421:     # key.extend(args)",
+          "boltons/cacheutils.py:426:         key.extend(sorted_items)",
+          "boltons/cacheutils.py:428:         key.extend([type(v) for v in args])",
+          "boltons/cacheutils.py:430:             key.extend([type(v) for k, v in sorted_items])",
+          "boltons/dictutils.py:172:             self.update_extend(args[0])",
+          "boltons/dictutils.py:181:         self.update_extend(state)",
+          "boltons/dictutils.py:237:         values.extend(v)",
+          "boltons/dictutils.py:890:         keys_vals.extend(kw.items())",
+          "boltons/ecoutils.py:444:                     result.extend(bs_buf)",
+          "boltons/ecoutils.py:450:             result.extend(bs_buf)",
+          "boltons/ecoutils.py:453:             result.extend(bs_buf)",
+          "boltons/excutils.py:112:             ret.extend(['Traceback (most recent call last):\\n', trace_str])",
+          "boltons/excutils.py:138:             ret.extend([message, ' (caused by ', cause_str, ')'])",
+          "boltons/excutils.py:140:             ret.extend([' caused by ', cause_str])",
+          "boltons/excutils.py:151:                 ret.extend([message, ' --- '])",
+          "boltons/excutils.py:152:             ret.extend(['Wrapped traceback (most recent call last):\\n',",
+          "boltons/fileutils.py:603:             errors.extend(e.args[0])",
+          "boltons/formatutils.py:268:             args.extend([self.fspec, self.conv])",
+          "boltons/gcutils.py:134:         to_check.extend(type.__subclasses__(cur))",
+          "boltons/iterutils.py:1139:             new_parent.extend(vals)",
+          "boltons/iterutils.py:1229:             :meth:`list.extend` and :meth:`dict.update` to add to the"
+        ],
+        "gained": [
+          [
+            "boltons/urlutils.py",
+            "OrderedMultiDict.update_extend"
+          ]
+        ],
+        "lost": [],
+        "new_hits": [
+          "boltons/tableutils.py:275:     def extend(self, data):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+        ],
+        "dropped": [
+          "boltons/iterutils.py:1325:                     stack.extend(reversed(list(new_items)))",
+          "boltons/listutils.py:100:             self.extend(iterable)"
+        ]
+      }
+    ]
+  },
+  {
+    "task": "multi-self",
+    "arm": "phase4",
+    "trace": "runs/phase4-budget/control/multi-self/48b466dfb9e14ede9557a9481c01cc50/trace.jsonl",
+    "trace_sha256": "5aab7e07abc2f47a0756f40ce0f70fec287dff14e8bdfa7618fa444f69c78f93",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "232a717d8a70bdc3b3e49a6b0e471be5f3a2dcce65805b57e96d83ba819772c1",
+        "query": "class OrderedMultiDict",
+        "lexical": [
+          "boltons/dictutils.py:86: class OrderedMultiDict(dict):",
+          "boltons/urlutils.py:998: class OrderedMultiDict(dict):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "OrderedMultiDict",
+              "qualified": "OrderedMultiDict",
+              "scope": "",
+              "kind": "class",
+              "start": 86,
+              "end": 653
+            },
+            "reason": "name",
+            "hit": "boltons/dictutils.py:86: class OrderedMultiDict(dict):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/urlutils.py",
+              "version": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a",
+              "name": "OrderedMultiDict",
+              "qualified": "OrderedMultiDict",
+              "scope": "",
+              "kind": "class",
+              "start": 998,
+              "end": 1557
+            },
+            "reason": "name",
+            "hit": "boltons/urlutils.py:998: class OrderedMultiDict(dict):"
+          }
+        ],
+        "refreshed": {
+          "boltons/__init__.py": "ba0f4ee941c9a000b66251d4a39263a8ed009c2a3e0b77b8665c8aeff7ebe730",
+          "boltons/cacheutils.py": "21724c8e4536f90831d0e6fb876319d72ffdc5a3f54f94709d45c94b24c37e80",
+          "boltons/debugutils.py": "06ea49b3d15c88c29565d7f695a750ac49306ca5eb5a920fda8edbc62d943ead",
+          "boltons/deprutils.py": "d8f2c0fdce9d8276466127f093771e1a0a8844bcd1bd92e6880f30d2782e0151",
+          "boltons/dictutils.py": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+          "boltons/easterutils.py": "1bfc6e9e05606689ab4087b00585c183ff4fcc4eb4a423f9be153a0be6818d40",
+          "boltons/ecoutils.py": "ce3663d4e772fe871c17dcd0847717f8a610616a6b0141106564bedc5ab8a3b6",
+          "boltons/excutils.py": "338812bcae52534d9f477f57d2aabbb902968875455cde2af0afc5512827b1a8",
+          "boltons/fileutils.py": "4d06b1aef83af8178da79d44b358ce9fbeddb0a7cf4f413a46169281cb18796f",
+          "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4",
+          "boltons/funcutils.py": "c950203489b989be96dbe762aedea579f9269d8525521a93052dafdb3637b572",
+          "boltons/gcutils.py": "54676a5eb6d5b685bfda870d0e82c619c531428005361a713d3129d3f7f72935",
+          "boltons/ioutils.py": "66f7c387eab5514c92ecb41fc93c15ac94fef91d3e8dcdee01ee55263886eecf",
+          "boltons/iterutils.py": "8f62bb690159f7d88eb3bbf38caa15df7d0495b4022ba175fc716629c1495241",
+          "boltons/jsonutils.py": "b5916907775951cd6e4f96faf1d945c892f8a7540920e0b9abdc198842c20ddc",
+          "boltons/listutils.py": "5330c20a1cf4a0e960e39c70a18f6c77266550c308e561ac9b6a38c477e818a1",
+          "boltons/mathutils.py": "f832235006d1a1fac34ff0d83f0f9819d00a3086cfb4df6169212b4d8d31d4fe",
+          "boltons/mboxutils.py": "426b5211f7b3ce6ee9d1c80d794b56d9544435865b48a016d1955cd0a1e0320d",
+          "boltons/namedutils.py": "73c3b51e22e08cbb88ede14d89e31df377a7329e8961d8b1ca06d672a2931294",
+          "boltons/pathutils.py": "3d1ae1d04766115ead50597bb32503e3930d969fd2872be88466c7a9627d4af0",
+          "boltons/queueutils.py": "ce2c3741d8034dd80253ecb13805ad93b74a548d5d006876f7d730facdbad09f",
+          "boltons/setutils.py": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+          "boltons/socketutils.py": "f4b6acaf3f2ec5ed6bcfcfc7ac35aa5505afceffa279af932bb02154ec9e07b1",
+          "boltons/statsutils.py": "374e390e77eadbe15c1fecba3883e2e1e94cda5d50f1cdc1acd47ae3a553cc64",
+          "boltons/strutils.py": "0ec4e98a5fa6368199915d0f488b129e4e5cb8d330b6663d76a79992beb15dd3",
+          "boltons/tableutils.py": "8be8ad817e22b731ad22acbf0b43d58f7be73b6f8e9595678e3f6c5eb2104252",
+          "boltons/tbutils.py": "68bc5bdfb0a1fd85aac58c36a73ac59e8e33953edd41a56deaddb50d0193c4f5",
+          "boltons/timeutils.py": "0dbfcce519a4b46f3872e1ce2e0ad8e7cee12755341f996ede06cc973f079963",
+          "boltons/typeutils.py": "622ff62ccb8228f81dbb4139d0248accf233f3f65fd820868fedcbd66d3e0c51",
+          "boltons/urlutils.py": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a"
+        },
+        "build_ns": 191462000,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/dictutils.py:86: class OrderedMultiDict(dict):",
+          "boltons/urlutils.py:998: class OrderedMultiDict(dict):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 108
+            }
+          }
+        },
+        "matched": [
+          "boltons/dictutils.py:86: class OrderedMultiDict(dict):",
+          "boltons/urlutils.py:998: class OrderedMultiDict(dict):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      },
+      {
+        "step": 5,
+        "workspace": "232a717d8a70bdc3b3e49a6b0e471be5f3a2dcce65805b57e96d83ba819772c1",
+        "query": "def extend",
+        "lexical": [
+          "boltons/listutils.py:155:     def extend(self, iterable):",
+          "boltons/tableutils.py:275:     def extend(self, data):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/listutils.py",
+              "version": "5330c20a1cf4a0e960e39c70a18f6c77266550c308e561ac9b6a38c477e818a1",
+              "name": "extend",
+              "qualified": "BarrelList.extend",
+              "scope": "BarrelList",
+              "kind": "method",
+              "start": 155,
+              "end": 158
+            },
+            "reason": "name",
+            "hit": "boltons/listutils.py:155:     def extend(self, iterable):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/tableutils.py",
+              "version": "8be8ad817e22b731ad22acbf0b43d58f7be73b6f8e9595678e3f6c5eb2104252",
+              "name": "extend",
+              "qualified": "Table.extend",
+              "scope": "Table",
+              "kind": "method",
+              "start": 275,
+              "end": 283
+            },
+            "reason": "name",
+            "hit": "boltons/tableutils.py:275:     def extend(self, data):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "update_extend",
+              "qualified": "OrderedMultiDict.update_extend",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 318,
+              "end": 335
+            },
+            "reason": "component",
+            "hit": "boltons/dictutils.py:318:     def update_extend(self, E, **F):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/urlutils.py",
+              "version": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a",
+              "name": "update_extend",
+              "qualified": "OrderedMultiDict.update_extend",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 1222,
+              "end": 1239
+            },
+            "reason": "component",
+            "hit": "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+          }
+        ],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/listutils.py:155:     def extend(self, iterable):",
+          "boltons/tableutils.py:275:     def extend(self, data):",
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 2,
+              "hits": 4,
+              "chars": 235
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 2,
+              "hits": 4,
+              "chars": 235
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 3,
+              "rr": 0.3333333333333333,
+              "unlabeled": 2,
+              "hits": 4,
+              "chars": 235
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            },
+            "25": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 2,
+              "hits": 2,
+              "chars": 111
+            }
+          }
+        },
+        "matched": [
+          "boltons/listutils.py:155:     def extend(self, iterable):",
+          "boltons/tableutils.py:275:     def extend(self, data):"
+        ],
+        "gained": [
+          [
+            "boltons/dictutils.py",
+            "OrderedMultiDict.update_extend"
+          ],
+          [
+            "boltons/urlutils.py",
+            "OrderedMultiDict.update_extend"
+          ]
+        ],
+        "lost": [],
+        "new_hits": [
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+        ],
+        "dropped": []
+      },
+      {
+        "step": 7,
+        "workspace": "232a717d8a70bdc3b3e49a6b0e471be5f3a2dcce65805b57e96d83ba819772c1",
+        "query": "def update",
+        "lexical": [
+          "boltons/cacheutils.py:300:     def update(self, E=(), **F):",
+          "boltons/cacheutils.py:797:     def update(self, iterable, **kwargs):",
+          "boltons/dictutils.py:287:     def update(self, E, **F):",
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/dictutils.py:885:     def update(self, dict_or_iterable, **kw):",
+          "boltons/dictutils.py:956:     def update(self, iterable):",
+          "boltons/dictutils.py:1085:     def updated(self, *a, **kw):",
+          "boltons/funcutils.py:499: def update_wrapper(wrapper, func, injected=None, expected=None, build_from=None, **kw):",
+          "boltons/setutils.py:370:     def update(self, *others):",
+          "boltons/setutils.py:754:     def update(self, items):",
+          "boltons/urlutils.py:1191:     def update(self, E, **F):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/cacheutils.py",
+              "version": "21724c8e4536f90831d0e6fb876319d72ffdc5a3f54f94709d45c94b24c37e80",
+              "name": "update",
+              "qualified": "LRI.update",
+              "scope": "LRI",
+              "kind": "method",
+              "start": 300,
+              "end": 313
+            },
+            "reason": "name",
+            "hit": "boltons/cacheutils.py:300:     def update(self, E=(), **F):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/cacheutils.py",
+              "version": "21724c8e4536f90831d0e6fb876319d72ffdc5a3f54f94709d45c94b24c37e80",
+              "name": "update",
+              "qualified": "ThresholdCounter.update",
+              "scope": "ThresholdCounter",
+              "kind": "method",
+              "start": 797,
+              "end": 813
+            },
+            "reason": "name",
+            "hit": "boltons/cacheutils.py:797:     def update(self, iterable, **kwargs):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "update",
+              "qualified": "OrderedMultiDict.update",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 287,
+              "end": 316
+            },
+            "reason": "name",
+            "hit": "boltons/dictutils.py:287:     def update(self, E, **F):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "update",
+              "qualified": "OneToOne.update",
+              "scope": "OneToOne",
+              "kind": "method",
+              "start": 885,
+              "end": 895
+            },
+            "reason": "name",
+            "hit": "boltons/dictutils.py:885:     def update(self, dict_or_iterable, **kw):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "update",
+              "qualified": "ManyToMany.update",
+              "scope": "ManyToMany",
+              "kind": "method",
+              "start": 956,
+              "end": 976
+            },
+            "reason": "name",
+            "hit": "boltons/dictutils.py:956:     def update(self, iterable):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+              "name": "update",
+              "qualified": "IndexedSet.update",
+              "scope": "IndexedSet",
+              "kind": "method",
+              "start": 370,
+              "end": 379
+            },
+            "reason": "name",
+            "hit": "boltons/setutils.py:370:     def update(self, *others):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+              "name": "update",
+              "qualified": "_ComplementSet.update",
+              "scope": "_ComplementSet",
+              "kind": "method",
+              "start": 754,
+              "end": 771
+            },
+            "reason": "name",
+            "hit": "boltons/setutils.py:754:     def update(self, items):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/urlutils.py",
+              "version": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a",
+              "name": "update",
+              "qualified": "OrderedMultiDict.update",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 1191,
+              "end": 1220
+            },
+            "reason": "name",
+            "hit": "boltons/urlutils.py:1191:     def update(self, E, **F):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "94215cdfbe640a32660d69d96f69afca71ea0d1d57ff8b9e93d535c80c4c2552",
+              "name": "update_extend",
+              "qualified": "OrderedMultiDict.update_extend",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 318,
+              "end": 335
+            },
+            "reason": "component",
+            "hit": "boltons/dictutils.py:318:     def update_extend(self, E, **F):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/fileutils.py",
+              "version": "4d06b1aef83af8178da79d44b358ce9fbeddb0a7cf4f413a46169281cb18796f",
+              "name": "_update_integer",
+              "qualified": "FilePerms._FilePermProperty._update_integer",
+              "scope": "FilePerms._FilePermProperty",
+              "kind": "method",
+              "start": 147,
+              "end": 154
+            },
+            "reason": "component",
+            "hit": "boltons/fileutils.py:147:         def _update_integer(self, fp_obj, value):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/funcutils.py",
+              "version": "c950203489b989be96dbe762aedea579f9269d8525521a93052dafdb3637b572",
+              "name": "update_wrapper",
+              "qualified": "update_wrapper",
+              "scope": "",
+              "kind": "function",
+              "start": 499,
+              "end": 623
+            },
+            "reason": "component",
+            "hit": "boltons/funcutils.py:499: def update_wrapper(wrapper, func, injected=None, expected=None, build_from=None, **kw):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+              "name": "intersection_update",
+              "qualified": "IndexedSet.intersection_update",
+              "scope": "IndexedSet",
+              "kind": "method",
+              "start": 381,
+              "end": 386
+            },
+            "reason": "component",
+            "hit": "boltons/setutils.py:381:     def intersection_update(self, *others):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+              "name": "difference_update",
+              "qualified": "IndexedSet.difference_update",
+              "scope": "IndexedSet",
+              "kind": "method",
+              "start": 388,
+              "end": 393
+            },
+            "reason": "component",
+            "hit": "boltons/setutils.py:388:     def difference_update(self, *others):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+              "name": "symmetric_difference_update",
+              "qualified": "IndexedSet.symmetric_difference_update",
+              "scope": "IndexedSet",
+              "kind": "method",
+              "start": 402,
+              "end": 411
+            },
+            "reason": "component",
+            "hit": "boltons/setutils.py:402:     def symmetric_difference_update(self, other):  # note singular 'other'"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+              "name": "symmetric_difference_update",
+              "qualified": "_ComplementSet.symmetric_difference_update",
+              "scope": "_ComplementSet",
+              "kind": "method",
+              "start": 816,
+              "end": 829
+            },
+            "reason": "component",
+            "hit": "boltons/setutils.py:816:     def symmetric_difference_update(self, other):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "4ef544f50e9e64858a9b4bf24fc72a8824f502f973eb1cea8467b3610b3eb4f4",
+              "name": "difference_update",
+              "qualified": "_ComplementSet.difference_update",
+              "scope": "_ComplementSet",
+              "kind": "method",
+              "start": 957,
+              "end": 961
+            },
+            "reason": "component",
+            "hit": "boltons/setutils.py:957:     def difference_update(self, other):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/urlutils.py",
+              "version": "3a3837a9be5d9d635afda2e9fdc95a0fc92c00c34007b46e90c2b6b51a0fe88a",
+              "name": "update_extend",
+              "qualified": "OrderedMultiDict.update_extend",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 1222,
+              "end": 1239
+            },
+            "reason": "component",
+            "hit": "boltons/urlutils.py:1222:     def update_extend(self, E, **F):"
+          }
+        ],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/cacheutils.py:300:     def update(self, E=(), **F):",
+          "boltons/cacheutils.py:797:     def update(self, iterable, **kwargs):",
+          "boltons/dictutils.py:287:     def update(self, E, **F):",
+          "boltons/dictutils.py:885:     def update(self, dict_or_iterable, **kw):",
+          "boltons/dictutils.py:956:     def update(self, iterable):",
+          "boltons/setutils.py:370:     def update(self, *others):",
+          "boltons/setutils.py:754:     def update(self, items):",
+          "boltons/urlutils.py:1191:     def update(self, E, **F):",
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/fileutils.py:147:         def _update_integer(self, fp_obj, value):",
+          "boltons/funcutils.py:499: def update_wrapper(wrapper, func, injected=None, expected=None, build_from=None, **kw):",
+          "boltons/setutils.py:381:     def intersection_update(self, *others):",
+          "boltons/setutils.py:388:     def difference_update(self, *others):",
+          "boltons/setutils.py:402:     def symmetric_difference_update(self, other):  # note singular 'other'",
+          "boltons/setutils.py:816:     def symmetric_difference_update(self, other):",
+          "boltons/setutils.py:957:     def difference_update(self, other):",
+          "boltons/urlutils.py:1222:     def update_extend(self, E, **F):",
+          "boltons/dictutils.py:1085:     def updated(self, *a, **kw):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 4,
+              "rr": 0.25,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 4,
+              "rr": 0.25,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 4,
+              "rr": 0.25,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 16,
+              "hits": 18,
+              "chars": 1215
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 16,
+              "hits": 18,
+              "chars": 1215
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 16,
+              "hits": 18,
+              "chars": 1215
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 10,
+              "hits": 11,
+              "chars": 723
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 10,
+              "hits": 11,
+              "chars": 723
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.5,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 10,
+              "hits": 11,
+              "chars": 723
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 4,
+              "rr": 0.25,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.5,
+              "first": 4,
+              "rr": 0.25,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 4,
+              "rr": 0.25,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            },
+            "5": {
+              "file_recall": 0.5,
+              "symbol_recall": 0.0,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 9,
+              "rr": 0.1111111111111111,
+              "unlabeled": 10,
+              "hits": 12,
+              "chars": 769
+            }
+          }
+        },
+        "matched": [
+          "boltons/cacheutils.py:300:     def update(self, E=(), **F):",
+          "boltons/cacheutils.py:797:     def update(self, iterable, **kwargs):",
+          "boltons/dictutils.py:287:     def update(self, E, **F):",
+          "boltons/dictutils.py:885:     def update(self, dict_or_iterable, **kw):",
+          "boltons/dictutils.py:956:     def update(self, iterable):",
+          "boltons/setutils.py:370:     def update(self, *others):",
+          "boltons/setutils.py:754:     def update(self, items):",
+          "boltons/urlutils.py:1191:     def update(self, E, **F):",
+          "boltons/dictutils.py:318:     def update_extend(self, E, **F):",
+          "boltons/fileutils.py:147:         def _update_integer(self, fp_obj, value):",
+          "boltons/funcutils.py:499: def update_wrapper(wrapper, func, injected=None, expected=None, build_from=None, **kw):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [
+          "boltons/fileutils.py:147:         def _update_integer(self, fp_obj, value):",
+          "boltons/setutils.py:381:     def intersection_update(self, *others):",
+          "boltons/setutils.py:388:     def difference_update(self, *others):",
+          "boltons/setutils.py:402:     def symmetric_difference_update(self, other):  # note singular 'other'",
+          "boltons/setutils.py:816:     def symmetric_difference_update(self, other):",
+          "boltons/setutils.py:957:     def difference_update(self, other):"
+        ],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "barrel-slice",
+    "arm": "phase3",
+    "trace": "runs/phase3-feedback/enhanced/barrel-slice/1b8ae120db2b4d41831a87efab5399b8/trace.jsonl",
+    "trace_sha256": "a96024928a2600155bfb357573d7de20cb3468e4c330edd21532e20dfa5cafbf",
+    "rows": [
+      {
+        "step": 1,
+        "workspace": "d6057cd7f1748512885d6e3721178728dfb3f15740d948d30a85875a09b4f5a8",
+        "query": "class BarrelList",
+        "lexical": [
+          "boltons/listutils.py:60: class BarrelList(list):"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/listutils.py",
+              "version": "13a9a7b530a9238e7f6f0860a46846be9887903beb1db8eb4197b3282042e4e0",
+              "name": "BarrelList",
+              "qualified": "BarrelList",
+              "scope": "",
+              "kind": "class",
+              "start": 60,
+              "end": 330
+            },
+            "reason": "name",
+            "hit": "boltons/listutils.py:60: class BarrelList(list):"
+          }
+        ],
+        "refreshed": {
+          "boltons/__init__.py": "57d162d009438f94f8bc71c8b527fc963eb951066f890c97730d4adc27f2c160",
+          "boltons/cacheutils.py": "cb22998f46013d91c96b28e141bfc75de274f793e384b3db9a9db59b0c820ea5",
+          "boltons/debugutils.py": "e701ab82126836aa661f7e9272a9a8b339814ae602977b47213f0aebacfda283",
+          "boltons/deprutils.py": "d8f2c0fdce9d8276466127f093771e1a0a8844bcd1bd92e6880f30d2782e0151",
+          "boltons/dictutils.py": "2c943d9ae5830a858a6aa3ce91a592f1c039ce2ef8512da6bbd1e64d598e0500",
+          "boltons/easterutils.py": "1bfc6e9e05606689ab4087b00585c183ff4fcc4eb4a423f9be153a0be6818d40",
+          "boltons/ecoutils.py": "38a6c2f045d28ac06c8d9b971185bd8bb9196cf84fa1b9f16cc1f6730b122d9f",
+          "boltons/excutils.py": "6a2eddd26f46dbdceeda125bd20379d52ffc98a941fe867e3434d17b93119957",
+          "boltons/fileutils.py": "0c2025cf1e649eabd511a84303b491c19ea59cdcac2f958f9a90b7e39e0a8b0e",
+          "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4",
+          "boltons/funcutils.py": "f290815c9dbe5c4d73ade849935dfb2814411a89aeff89c7afef60c7b3aaba72",
+          "boltons/gcutils.py": "e82a32093560c14bb8298532681a3338d2ec6f48d20ccf2f1a4496dd67a17f97",
+          "boltons/ioutils.py": "36727e503a7483d1f91efc7cd837e502dc4b560e1bff5f7f9e66cda09421b6bc",
+          "boltons/iterutils.py": "9e196584a6ec6cba8cf175b8a2d99567802d75ba23bac1234255d57beebbe35b",
+          "boltons/jsonutils.py": "df39d7d0bde25e1470719b7cdc5fdde043458c560a081ecc5cefce7e6303f9b1",
+          "boltons/listutils.py": "13a9a7b530a9238e7f6f0860a46846be9887903beb1db8eb4197b3282042e4e0",
+          "boltons/mathutils.py": "3d81dc8b44136299857373a8f53d50dbf0be7aabfa34e7bcfee7c6b41b3b3236",
+          "boltons/mboxutils.py": "426b5211f7b3ce6ee9d1c80d794b56d9544435865b48a016d1955cd0a1e0320d",
+          "boltons/namedutils.py": "13f1273386f5695c474099cf22fcc00dcfcccda3719e1ff30df8a138c3dcdf96",
+          "boltons/pathutils.py": "667a4bb46ed79f66af83b07fac419f3f91576c2e7ed404e11f28cd68b4645fbd",
+          "boltons/queueutils.py": "a60f04f5f27803429c7a79f3f51f9b286cba3bd997f122161f252c66ca0499bb",
+          "boltons/setutils.py": "e420972df0a995919e69c0fea60ab31eb5afa07e91088a96218c2a9ddbecbef8",
+          "boltons/socketutils.py": "b2d5da2d58dd3d05c14153a83f36da928fe6285a4a44850c2eab9877c1959adc",
+          "boltons/statsutils.py": "b1e494927c70cbe0737ea8ec86b137fee141e2bd11c74ae70cfe7b5a31aedb2f",
+          "boltons/strutils.py": "942cf2e33492fa6eb48508d74cd96cf2545dec50c26a2ab361bbf81507317943",
+          "boltons/tableutils.py": "0f01e27d91ab37d322db529f3e08873feefcea822fdbf760262093b3e01524ff",
+          "boltons/tbutils.py": "7cd7fb1b7ce1873c37ee3053bb59d8166b671cf667013bd27e2fdbc52ab03e29",
+          "boltons/timeutils.py": "e8578217075b8eaa94222a12eb272865bc96934f0e5907fe8c8d1ad76cba63dc",
+          "boltons/typeutils.py": "4da2b26d71386ee9010dfb52104e461ecba486ba5544a8cf50d9e26cd34e9c09",
+          "boltons/urlutils.py": "966346d1505036d76c200c9347f5007b9df065806605d4f31de8b3b61f1a9ca2"
+        },
+        "build_ns": 259313200,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/listutils.py:60: class BarrelList(list):"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 1,
+              "hits": 1,
+              "chars": 48
+            }
+          }
+        },
+        "matched": [
+          "boltons/listutils.py:60: class BarrelList(list):"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      },
+      {
+        "step": 3,
+        "workspace": "d6057cd7f1748512885d6e3721178728dfb3f15740d948d30a85875a09b4f5a8",
+        "query": "__getitem__",
+        "lexical": [
+          "boltons/cacheutils.py:169:         # KeyError, which is useful to __getitem__ and __setitem__",
+          "boltons/cacheutils.py:234:     def __getitem__(self, key):",
+          "boltons/cacheutils.py:366:     def __getitem__(self, key):",
+          "boltons/cacheutils.py:449:         elif not (callable(getattr(cache, '__getitem__', None))",
+          "boltons/cacheutils.py:490:         elif not (callable(getattr(cache, '__getitem__', None))",
+          "boltons/cacheutils.py:759:     def __getitem__(self, key):",
+          "boltons/dictutils.py:252:             return super().__getitem__(k)[:]",
+          "boltons/dictutils.py:339:     def __getitem__(self, k):",
+          "boltons/dictutils.py:340:         return super().__getitem__(k)[-1]",
+          "boltons/dictutils.py:427:         values = super().__getitem__(k)",
+          "boltons/dictutils.py:597:         super_getitem = super().__getitem__",
+          "boltons/dictutils.py:626:         get_values = super().__getitem__",
+          "boltons/dictutils.py:935:     def __getitem__(self, key):",
+          "boltons/iterutils.py:1351:           objects supporting ``__getitem__``.",
+          "boltons/listutils.py:238:     def __getitem__(self, index):",
+          "boltons/mathutils.py:169:     def __getitem__(self, k):",
+          "boltons/setutils.py:413:     def __getitem__(self, index):",
+          "boltons/tableutils.py:417:     def __getitem__(self, idx):",
+          "boltons/urlutils.py:1150:             return super().__getitem__(k)[:]",
+          "boltons/urlutils.py:1237:     def __getitem__(self, k):",
+          "boltons/urlutils.py:1238:         return super().__getitem__(k)[-1]",
+          "boltons/urlutils.py:1325:         values = super().__getitem__(k)",
+          "boltons/urlutils.py:1495:         super_getitem = super().__getitem__",
+          "boltons/urlutils.py:1524:         get_values = super().__getitem__"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/cacheutils.py",
+              "version": "cb22998f46013d91c96b28e141bfc75de274f793e384b3db9a9db59b0c820ea5",
+              "name": "__getitem__",
+              "qualified": "LRI.__getitem__",
+              "scope": "LRI",
+              "kind": "method",
+              "start": 234,
+              "end": 246
+            },
+            "reason": "name",
+            "hit": "boltons/cacheutils.py:234:     def __getitem__(self, key):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/cacheutils.py",
+              "version": "cb22998f46013d91c96b28e141bfc75de274f793e384b3db9a9db59b0c820ea5",
+              "name": "__getitem__",
+              "qualified": "LRU.__getitem__",
+              "scope": "LRU",
+              "kind": "method",
+              "start": 366,
+              "end": 378
+            },
+            "reason": "name",
+            "hit": "boltons/cacheutils.py:366:     def __getitem__(self, key):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/cacheutils.py",
+              "version": "cb22998f46013d91c96b28e141bfc75de274f793e384b3db9a9db59b0c820ea5",
+              "name": "__getitem__",
+              "qualified": "ThresholdCounter.__getitem__",
+              "scope": "ThresholdCounter",
+              "kind": "method",
+              "start": 759,
+              "end": 760
+            },
+            "reason": "name",
+            "hit": "boltons/cacheutils.py:759:     def __getitem__(self, key):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "2c943d9ae5830a858a6aa3ce91a592f1c039ce2ef8512da6bbd1e64d598e0500",
+              "name": "__getitem__",
+              "qualified": "OrderedMultiDict.__getitem__",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 339,
+              "end": 340
+            },
+            "reason": "name",
+            "hit": "boltons/dictutils.py:339:     def __getitem__(self, k):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/dictutils.py",
+              "version": "2c943d9ae5830a858a6aa3ce91a592f1c039ce2ef8512da6bbd1e64d598e0500",
+              "name": "__getitem__",
+              "qualified": "ManyToMany.__getitem__",
+              "scope": "ManyToMany",
+              "kind": "method",
+              "start": 935,
+              "end": 936
+            },
+            "reason": "name",
+            "hit": "boltons/dictutils.py:935:     def __getitem__(self, key):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/listutils.py",
+              "version": "13a9a7b530a9238e7f6f0860a46846be9887903beb1db8eb4197b3282042e4e0",
+              "name": "__getitem__",
+              "qualified": "BarrelList.__getitem__",
+              "scope": "BarrelList",
+              "kind": "method",
+              "start": 238,
+              "end": 250
+            },
+            "reason": "name",
+            "hit": "boltons/listutils.py:238:     def __getitem__(self, index):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/mathutils.py",
+              "version": "3d81dc8b44136299857373a8f53d50dbf0be7aabfa34e7bcfee7c6b41b3b3236",
+              "name": "__getitem__",
+              "qualified": "Bits.__getitem__",
+              "scope": "Bits",
+              "kind": "method",
+              "start": 169,
+              "end": 176
+            },
+            "reason": "name",
+            "hit": "boltons/mathutils.py:169:     def __getitem__(self, k):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "e420972df0a995919e69c0fea60ab31eb5afa07e91088a96218c2a9ddbecbef8",
+              "name": "__getitem__",
+              "qualified": "IndexedSet.__getitem__",
+              "scope": "IndexedSet",
+              "kind": "method",
+              "start": 413,
+              "end": 422
+            },
+            "reason": "name",
+            "hit": "boltons/setutils.py:413:     def __getitem__(self, index):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/tableutils.py",
+              "version": "0f01e27d91ab37d322db529f3e08873feefcea822fdbf760262093b3e01524ff",
+              "name": "__getitem__",
+              "qualified": "Table.__getitem__",
+              "scope": "Table",
+              "kind": "method",
+              "start": 417,
+              "end": 418
+            },
+            "reason": "name",
+            "hit": "boltons/tableutils.py:417:     def __getitem__(self, idx):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/urlutils.py",
+              "version": "966346d1505036d76c200c9347f5007b9df065806605d4f31de8b3b61f1a9ca2",
+              "name": "__getitem__",
+              "qualified": "OrderedMultiDict.__getitem__",
+              "scope": "OrderedMultiDict",
+              "kind": "method",
+              "start": 1237,
+              "end": 1238
+            },
+            "reason": "name",
+            "hit": "boltons/urlutils.py:1237:     def __getitem__(self, k):"
+          }
+        ],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/cacheutils.py:234:     def __getitem__(self, key):",
+          "boltons/cacheutils.py:366:     def __getitem__(self, key):",
+          "boltons/cacheutils.py:759:     def __getitem__(self, key):",
+          "boltons/dictutils.py:339:     def __getitem__(self, k):",
+          "boltons/dictutils.py:935:     def __getitem__(self, key):",
+          "boltons/listutils.py:238:     def __getitem__(self, index):",
+          "boltons/mathutils.py:169:     def __getitem__(self, k):",
+          "boltons/setutils.py:413:     def __getitem__(self, index):",
+          "boltons/tableutils.py:417:     def __getitem__(self, idx):",
+          "boltons/urlutils.py:1237:     def __getitem__(self, k):",
+          "boltons/cacheutils.py:169:         # KeyError, which is useful to __getitem__ and __setitem__",
+          "boltons/cacheutils.py:449:         elif not (callable(getattr(cache, '__getitem__', None))",
+          "boltons/cacheutils.py:490:         elif not (callable(getattr(cache, '__getitem__', None))",
+          "boltons/dictutils.py:252:             return super().__getitem__(k)[:]",
+          "boltons/dictutils.py:340:         return super().__getitem__(k)[-1]",
+          "boltons/dictutils.py:427:         values = super().__getitem__(k)",
+          "boltons/dictutils.py:597:         super_getitem = super().__getitem__",
+          "boltons/dictutils.py:626:         get_values = super().__getitem__",
+          "boltons/iterutils.py:1351:           objects supporting ``__getitem__``.",
+          "boltons/urlutils.py:1150:             return super().__getitem__(k)[:]",
+          "boltons/urlutils.py:1238:         return super().__getitem__(k)[-1]",
+          "boltons/urlutils.py:1325:         values = super().__getitem__(k)",
+          "boltons/urlutils.py:1495:         super_getitem = super().__getitem__",
+          "boltons/urlutils.py:1524:         get_values = super().__getitem__"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "5": {
+              "file_recall": 0.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 24,
+              "hits": 24,
+              "chars": 1590
+            }
+          }
+        },
+        "matched": [
+          "boltons/cacheutils.py:234:     def __getitem__(self, key):",
+          "boltons/cacheutils.py:366:     def __getitem__(self, key):",
+          "boltons/cacheutils.py:759:     def __getitem__(self, key):",
+          "boltons/dictutils.py:339:     def __getitem__(self, k):",
+          "boltons/dictutils.py:935:     def __getitem__(self, key):",
+          "boltons/listutils.py:238:     def __getitem__(self, index):",
+          "boltons/mathutils.py:169:     def __getitem__(self, k):",
+          "boltons/setutils.py:413:     def __getitem__(self, index):",
+          "boltons/tableutils.py:417:     def __getitem__(self, idx):",
+          "boltons/urlutils.py:1237:     def __getitem__(self, k):",
+          "boltons/cacheutils.py:169:         # KeyError, which is useful to __getitem__ and __setitem__",
+          "boltons/cacheutils.py:449:         elif not (callable(getattr(cache, '__getitem__', None))",
+          "boltons/cacheutils.py:490:         elif not (callable(getattr(cache, '__getitem__', None))",
+          "boltons/dictutils.py:252:             return super().__getitem__(k)[:]",
+          "boltons/dictutils.py:340:         return super().__getitem__(k)[-1]",
+          "boltons/dictutils.py:427:         values = super().__getitem__(k)",
+          "boltons/dictutils.py:597:         super_getitem = super().__getitem__",
+          "boltons/dictutils.py:626:         get_values = super().__getitem__",
+          "boltons/iterutils.py:1351:           objects supporting ``__getitem__``.",
+          "boltons/urlutils.py:1150:             return super().__getitem__(k)[:]",
+          "boltons/urlutils.py:1238:         return super().__getitem__(k)[-1]",
+          "boltons/urlutils.py:1325:         values = super().__getitem__(k)",
+          "boltons/urlutils.py:1495:         super_getitem = super().__getitem__",
+          "boltons/urlutils.py:1524:         get_values = super().__getitem__"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      },
+      {
+        "step": 7,
+        "workspace": "d6057cd7f1748512885d6e3721178728dfb3f15740d948d30a85875a09b4f5a8",
+        "query": "iter_slice",
+        "lexical": [
+          "boltons/listutils.py:170:     def iter_slice(self, start, stop, step=None):",
+          "boltons/listutils.py:191:             new_list = chain(self.iter_slice(0, start, step),",
+          "boltons/listutils.py:192:                              self.iter_slice(stop, None, step))",
+          "boltons/listutils.py:244:             iter_slice = self.iter_slice(start, stop, step)",
+          "boltons/listutils.py:245:             ret = self.from_iterable(iter_slice)",
+          "boltons/listutils.py:285:         iter_slice = self.iter_slice(start, stop, 1)",
+          "boltons/listutils.py:286:         return self.from_iterable(iter_slice)",
+          "boltons/setutils.py:394:     def iter_slice(self, start, stop, step=None):",
+          "boltons/setutils.py:419:             iter_slice = self.iter_slice(start, stop, step)",
+          "boltons/setutils.py:420:             return self.from_iterable(iter_slice)"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/listutils.py",
+              "version": "13a9a7b530a9238e7f6f0860a46846be9887903beb1db8eb4197b3282042e4e0",
+              "name": "iter_slice",
+              "qualified": "BarrelList.iter_slice",
+              "scope": "BarrelList",
+              "kind": "method",
+              "start": 170,
+              "end": 187
+            },
+            "reason": "name",
+            "hit": "boltons/listutils.py:170:     def iter_slice(self, start, stop, step=None):"
+          },
+          {
+            "symbol": {
+              "path": "boltons/setutils.py",
+              "version": "e420972df0a995919e69c0fea60ab31eb5afa07e91088a96218c2a9ddbecbef8",
+              "name": "iter_slice",
+              "qualified": "IndexedSet.iter_slice",
+              "scope": "IndexedSet",
+              "kind": "method",
+              "start": 394,
+              "end": 410
+            },
+            "reason": "name",
+            "hit": "boltons/setutils.py:394:     def iter_slice(self, start, stop, step=None):"
+          }
+        ],
+        "refreshed": {},
+        "build_ns": 0,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/listutils.py:170:     def iter_slice(self, start, stop, step=None):",
+          "boltons/setutils.py:394:     def iter_slice(self, start, stop, step=None):",
+          "boltons/listutils.py:191:             new_list = chain(self.iter_slice(0, start, step),",
+          "boltons/listutils.py:192:                              self.iter_slice(stop, None, step))",
+          "boltons/listutils.py:244:             iter_slice = self.iter_slice(start, stop, step)",
+          "boltons/listutils.py:245:             ret = self.from_iterable(iter_slice)",
+          "boltons/listutils.py:285:         iter_slice = self.iter_slice(start, stop, 1)",
+          "boltons/listutils.py:286:         return self.from_iterable(iter_slice)",
+          "boltons/setutils.py:419:             iter_slice = self.iter_slice(start, stop, step)",
+          "boltons/setutils.py:420:             return self.from_iterable(iter_slice)"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 1.0,
+              "first": 1,
+              "rr": 1.0,
+              "unlabeled": 9,
+              "hits": 10,
+              "chars": 791
+            }
+          }
+        },
+        "matched": [
+          "boltons/listutils.py:170:     def iter_slice(self, start, stop, step=None):",
+          "boltons/setutils.py:394:     def iter_slice(self, start, stop, step=None):",
+          "boltons/listutils.py:191:             new_list = chain(self.iter_slice(0, start, step),",
+          "boltons/listutils.py:192:                              self.iter_slice(stop, None, step))",
+          "boltons/listutils.py:244:             iter_slice = self.iter_slice(start, stop, step)",
+          "boltons/listutils.py:245:             ret = self.from_iterable(iter_slice)",
+          "boltons/listutils.py:285:         iter_slice = self.iter_slice(start, stop, 1)",
+          "boltons/listutils.py:286:         return self.from_iterable(iter_slice)",
+          "boltons/setutils.py:419:             iter_slice = self.iter_slice(start, stop, step)",
+          "boltons/setutils.py:420:             return self.from_iterable(iter_slice)"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  },
+  {
+    "task": "barrel-slice",
+    "arm": "phase4",
+    "trace": "runs/phase4-budget/control/barrel-slice/c994614077234b96bb86a7c39e66ae03/trace.jsonl",
+    "trace_sha256": "a331b68a684a996f40a2d4b0a829e54a2d8bc5bce0b7a9b3c0697be446bbd636",
+    "rows": [
+      {
+        "step": 2,
+        "workspace": "d6057cd7f1748512885d6e3721178728dfb3f15740d948d30a85875a09b4f5a8",
+        "query": "BarrelList",
+        "lexical": [
+          "boltons/listutils.py:53: __all__ = ['BList', 'BarrelList']",
+          "boltons/listutils.py:60: class BarrelList(list):",
+          "boltons/listutils.py:61:     \"\"\"The ``BarrelList`` is a :class:`list` subtype backed by many",
+          "boltons/listutils.py:85:     BarrelList([11637, 11638])",
+          "boltons/listutils.py:88:     returning another instance of the BarrelList.",
+          "boltons/listutils.py:333: BList = BarrelList",
+          "boltons/queueutils.py:78:     # see BarrelList docstring for notes"
+        ],
+        "definitions": [
+          {
+            "symbol": {
+              "path": "boltons/listutils.py",
+              "version": "13a9a7b530a9238e7f6f0860a46846be9887903beb1db8eb4197b3282042e4e0",
+              "name": "BarrelList",
+              "qualified": "BarrelList",
+              "scope": "",
+              "kind": "class",
+              "start": 60,
+              "end": 330
+            },
+            "reason": "name",
+            "hit": "boltons/listutils.py:60: class BarrelList(list):"
+          }
+        ],
+        "refreshed": {
+          "boltons/__init__.py": "57d162d009438f94f8bc71c8b527fc963eb951066f890c97730d4adc27f2c160",
+          "boltons/cacheutils.py": "cb22998f46013d91c96b28e141bfc75de274f793e384b3db9a9db59b0c820ea5",
+          "boltons/debugutils.py": "e701ab82126836aa661f7e9272a9a8b339814ae602977b47213f0aebacfda283",
+          "boltons/deprutils.py": "d8f2c0fdce9d8276466127f093771e1a0a8844bcd1bd92e6880f30d2782e0151",
+          "boltons/dictutils.py": "2c943d9ae5830a858a6aa3ce91a592f1c039ce2ef8512da6bbd1e64d598e0500",
+          "boltons/easterutils.py": "1bfc6e9e05606689ab4087b00585c183ff4fcc4eb4a423f9be153a0be6818d40",
+          "boltons/ecoutils.py": "38a6c2f045d28ac06c8d9b971185bd8bb9196cf84fa1b9f16cc1f6730b122d9f",
+          "boltons/excutils.py": "6a2eddd26f46dbdceeda125bd20379d52ffc98a941fe867e3434d17b93119957",
+          "boltons/fileutils.py": "0c2025cf1e649eabd511a84303b491c19ea59cdcac2f958f9a90b7e39e0a8b0e",
+          "boltons/formatutils.py": "15c7963d5c97b11ec7a419e9e4aec7c20ca765bcf701306510c9c57c7eaeb1a4",
+          "boltons/funcutils.py": "f290815c9dbe5c4d73ade849935dfb2814411a89aeff89c7afef60c7b3aaba72",
+          "boltons/gcutils.py": "e82a32093560c14bb8298532681a3338d2ec6f48d20ccf2f1a4496dd67a17f97",
+          "boltons/ioutils.py": "36727e503a7483d1f91efc7cd837e502dc4b560e1bff5f7f9e66cda09421b6bc",
+          "boltons/iterutils.py": "9e196584a6ec6cba8cf175b8a2d99567802d75ba23bac1234255d57beebbe35b",
+          "boltons/jsonutils.py": "df39d7d0bde25e1470719b7cdc5fdde043458c560a081ecc5cefce7e6303f9b1",
+          "boltons/listutils.py": "13a9a7b530a9238e7f6f0860a46846be9887903beb1db8eb4197b3282042e4e0",
+          "boltons/mathutils.py": "3d81dc8b44136299857373a8f53d50dbf0be7aabfa34e7bcfee7c6b41b3b3236",
+          "boltons/mboxutils.py": "426b5211f7b3ce6ee9d1c80d794b56d9544435865b48a016d1955cd0a1e0320d",
+          "boltons/namedutils.py": "13f1273386f5695c474099cf22fcc00dcfcccda3719e1ff30df8a138c3dcdf96",
+          "boltons/pathutils.py": "667a4bb46ed79f66af83b07fac419f3f91576c2e7ed404e11f28cd68b4645fbd",
+          "boltons/queueutils.py": "a60f04f5f27803429c7a79f3f51f9b286cba3bd997f122161f252c66ca0499bb",
+          "boltons/setutils.py": "e420972df0a995919e69c0fea60ab31eb5afa07e91088a96218c2a9ddbecbef8",
+          "boltons/socketutils.py": "b2d5da2d58dd3d05c14153a83f36da928fe6285a4a44850c2eab9877c1959adc",
+          "boltons/statsutils.py": "b1e494927c70cbe0737ea8ec86b137fee141e2bd11c74ae70cfe7b5a31aedb2f",
+          "boltons/strutils.py": "942cf2e33492fa6eb48508d74cd96cf2545dec50c26a2ab361bbf81507317943",
+          "boltons/tableutils.py": "0f01e27d91ab37d322db529f3e08873feefcea822fdbf760262093b3e01524ff",
+          "boltons/tbutils.py": "7cd7fb1b7ce1873c37ee3053bb59d8166b671cf667013bd27e2fdbc52ab03e29",
+          "boltons/timeutils.py": "e8578217075b8eaa94222a12eb272865bc96934f0e5907fe8c8d1ad76cba63dc",
+          "boltons/typeutils.py": "4da2b26d71386ee9010dfb52104e461ecba486ba5544a8cf50d9e26cd34e9c09",
+          "boltons/urlutils.py": "966346d1505036d76c200c9347f5007b9df065806605d4f31de8b3b61f1a9ca2"
+        },
+        "build_ns": 297185700,
+        "parse_errors": {},
+        "fallback": "lexical_tail",
+        "returned": [
+          "boltons/listutils.py:60: class BarrelList(list):",
+          "boltons/listutils.py:53: __all__ = ['BList', 'BarrelList']",
+          "boltons/listutils.py:61:     \"\"\"The ``BarrelList`` is a :class:`list` subtype backed by many",
+          "boltons/listutils.py:85:     BarrelList([11637, 11638])",
+          "boltons/listutils.py:88:     returning another instance of the BarrelList.",
+          "boltons/listutils.py:333: BList = BarrelList",
+          "boltons/queueutils.py:78:     # see BarrelList docstring for notes"
+        ],
+        "scores": {
+          "control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            }
+          },
+          "ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            }
+          },
+          "matched": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            }
+          },
+          "shared_control": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            }
+          },
+          "shared_ast": {
+            "1": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "5": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            },
+            "25": {
+              "file_recall": 1.0,
+              "symbol_recall": 0.0,
+              "first": null,
+              "rr": 0,
+              "unlabeled": 7,
+              "hits": 7,
+              "chars": 437
+            }
+          }
+        },
+        "matched": [
+          "boltons/listutils.py:60: class BarrelList(list):",
+          "boltons/listutils.py:53: __all__ = ['BList', 'BarrelList']",
+          "boltons/listutils.py:61:     \"\"\"The ``BarrelList`` is a :class:`list` subtype backed by many",
+          "boltons/listutils.py:85:     BarrelList([11637, 11638])",
+          "boltons/listutils.py:88:     returning another instance of the BarrelList.",
+          "boltons/listutils.py:333: BList = BarrelList",
+          "boltons/queueutils.py:78:     # see BarrelList docstring for notes"
+        ],
+        "gained": [],
+        "lost": [],
+        "new_hits": [],
+        "dropped": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "all-unique": {
+    "more_itertools/more.py": [
+      "all_unique"
+    ]
+  },
+  "huge-range": {
+    "more_itertools/more.py": [
+      "numeric_range.__eq__",
+      "numeric_range.__hash__"
+    ]
+  },
+  "lazy-slice": {
+    "more_itertools/more.py": [
+      "peekable._get_slice"
+    ]
+  },
+  "zero-readline": {
+    "boltons/ioutils.py": [
+      "SpooledStringIO.readline"
+    ]
+  },
+  "multi-self": {
+    "boltons/dictutils.py": [
+      "OrderedMultiDict.update_extend"
+    ],
+    "boltons/urlutils.py": [
+      "OrderedMultiDict.update_extend"
+    ]
+  },
+  "barrel-slice": {
+    "boltons/listutils.py": [
+      "BarrelList.iter_slice"
+    ]
+  }
+}

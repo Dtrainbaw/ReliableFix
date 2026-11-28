@@ -12,7 +12,7 @@ from .sandbox import Docker, IMAGE
 from .verifier import verify
 
 
-def run(path, model, steps, root, sandbox, before_request=None):
+def run(path, model, steps, root, sandbox, before_request=None, search_order=None):
     run_id = uuid.uuid4().hex
     directory = (root / run_id).resolve()
     directory.mkdir(parents=True)
@@ -83,6 +83,13 @@ def run(path, model, steps, root, sandbox, before_request=None):
                     observation = {"tool_error": "expected nonempty action object"}
             except (KeyError, TypeError, ValueError) as error:
                 observation = {"tool_error": str(error)}
+            if search_order is not None and action.get("tool") == "search" and isinstance(observation,list):
+                ranking = search_order(task.issue, observation)
+                indices = [row["index"] for row in ranking]
+                if sorted(indices) != list(range(len(observation))):
+                    raise ValueError("search ranking must permute existing hits")
+                event("search.order", step=step, query=action["query"], candidates=observation, ranking=ranking)
+                observation = [observation[i] for i in indices]
             changed = (action.get("tool") == "replace" and observation == "edited"
                        and old_text != workspace.files[target])
             if changed and first_edit is None:

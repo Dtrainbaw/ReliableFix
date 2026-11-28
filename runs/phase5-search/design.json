@@ -1,0 +1,121 @@
+{
+  "qualified": {
+    "commit": "eaedbf3cf1b70f1a951d22eab8e1bceba42efef7",
+    "manifests": {
+      "all-unique.json": "6e1343052ff9cc7189b2e5ee72b4ef635cfa8f3a07e0e705ea6ae2541d9c6376",
+      "huge-range.json": "a0f5d1e4e45a166013f06b1a39e0ed7083b6db265ccdb58e9c25eb860047751b",
+      "lazy-slice.json": "78530e41fb5d8e8d10647f96890549c0b54fbfe32d990506cfba52e7ed232a32",
+      "zero-readline.json": "38b5a0b669ba7038b04f976cf5849f2c384ea21fcbcaeefa246078302a3af46c",
+      "multi-self.json": "b0f880a9121499efc49569b7349eaf8887cf80cb9f94fecf7684e866ac18df87",
+      "barrel-slice.json": "a4c0b9d271feb88ba86773e2da7488d4ebae72ac613e7243301a351723965ef9"
+    },
+    "suite": "151a1a646c02bb6faa26abffb18716303196929df0dfc55e2157d5dbff6080dd",
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": "disabled",
+    "steps": 10,
+    "max_output_tokens": 2048,
+    "image": "python@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b",
+    "tools": [
+      "search",
+      "read",
+      "replace",
+      "submit"
+    ],
+    "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "pytest": "9.0.3"
+  },
+  "parent_commit": "97af849f8e8321308daf87373d3be5625eaaac8e",
+  "order": [
+    [
+      "all-unique",
+      "control"
+    ],
+    [
+      "all-unique",
+      "treatment"
+    ],
+    [
+      "huge-range",
+      "treatment"
+    ],
+    [
+      "huge-range",
+      "control"
+    ],
+    [
+      "lazy-slice",
+      "control"
+    ],
+    [
+      "lazy-slice",
+      "treatment"
+    ],
+    [
+      "zero-readline",
+      "treatment"
+    ],
+    [
+      "zero-readline",
+      "control"
+    ],
+    [
+      "multi-self",
+      "control"
+    ],
+    [
+      "multi-self",
+      "treatment"
+    ],
+    [
+      "barrel-slice",
+      "treatment"
+    ],
+    [
+      "barrel-slice",
+      "control"
+    ]
+  ],
+  "checks": {
+    "network": true,
+    "memory": true,
+    "cpu": true,
+    "pids": true,
+    "nonroot": true,
+    "readonly": true,
+    "no_caps": true,
+    "no_new_privs": true,
+    "secrets": true,
+    "verifier_private": true
+  },
+  "factor": "search_order",
+  "docker": {
+    "Version": "28.4.0",
+    "Os": "linux",
+    "Arch": "amd64"
+  },
+  "remaining_threshold": null,
+  "max_requests": 120,
+  "code": {
+    "benchmark/budget_trial.py": "8804db980d56fb8021acaa4dcec002406253ed4c638853bf158bdab33b8e631e",
+    "benchmark/check_feedback.py": "a18291d06e259e9ffd59d957759ab02be3ea8253d82643b9c39e717cd963ce77",
+    "benchmark/feedback.py": "667e7dd215ddca3d8101e2dc4487422b76adfe9cf5d586e35d791c04c13108c0",
+    "benchmark/feedback_trial.py": "ac8ed4fa14dc614108bfe64deb00e122161e84301613f51ab72def803923c76d",
+    "benchmark/location_eval.py": "e27ef842c0218227d961f72987a14a47c37c1d3d4292cfc4130971cb04fe11f3",
+    "benchmark/replay_budget.py": "208111e65795aad1ab7e01b5b9fd07480c686f31e0d3d7654f5aeeafaddb033a",
+    "benchmark/replay_stagnation.py": "691b14599398c480cb12e4662fa7305ea22711a485b5b06c22bb5cea60f3156a",
+    "benchmark/stagnation.py": "b06e21fca2b5a406c6a2060566db87c77f1db059a57ed1d3c42f0a565daea7a1",
+    "benchmark/task_budget.py": "5407fcff4d7a1d52665494f743b45374f373414f8d42088466e32ece64e20b98",
+    "benchmark/__init__.py": "78b97ec788222f8176b14af9afe67d02933f6cbecbeaacca70e4fb9ee4131651",
+    "benchmark/__main__.py": "d7efc829d35f7d65dd5bab89b50725f0ad416aff655ec0b2b77a1c11d0b1b601",
+    "reliablefix/core.py": "9f665c4b2ec85266dc2bcc960a9fdd4fa69c18feea7e463656504158095c2e1e",
+    "reliablefix/model.py": "fd7a88da2f88655fb43f92e2139084ace394aa34b1f163244107c3a7b3a4ac7d",
+    "reliablefix/oracle.py": "160ac28bf7507763f714f02c8c5925db70c09df97f5dc6c00af8b62e9b9dfc14",
+    "reliablefix/retrieval.py": "e7696608c3dfdb44996e760a5fb03c1cf3eae961c60c0ee3b469d19182bb8ef3",
+    "reliablefix/sandbox.py": "6c25eb55023602e94a8c9f32c4c0d747e0ba94145ac5c97945b31098f4c973cf",
+    "reliablefix/verifier.py": "ec64c1295ca89747305823ab3018933dde54d9c770d9d5b790361095b4811896",
+    "reliablefix/__init__.py": "48a706199e0d36376f941e190ecbfa8337c48f332010e2d67bb3c5b5f58ce5fa",
+    "reliablefix/__main__.py": "4b87361b307e36d2641cd96a5003b6e583cf498308a3f72f81969c477f6a7fd2"
+  }
+}

@@ -1,0 +1,11 @@
+--- a/boltons/ioutils.py
++++ b/boltons/ioutils.py
+@@ -461,6 +461,8 @@
+ 
+     def readline(self, length=None):
+         self._checkClosed()
++        if length == 0:
++            return ''
+         ret = self.buffer.readline(length).decode('utf-8')
+         self._tell = self.tell() + len(ret)
+         return ret

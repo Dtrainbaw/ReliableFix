@@ -1,0 +1,58 @@
+--- a/boltons/listutils.py
++++ b/boltons/listutils.py
+@@ -186,6 +186,47 @@
+             # stop_list_idx, stop_rel_idx = self._translate_index(stop)
+         return islice(iterable, start, stop, step)
+ 
++    def _normalize_slice(self, start, stop, step):
++        # Normalize slice bounds to match builtin list semantics
++        length = len(self)
++        if step is None:
++            step = 1
++        if step > 0:
++            if start is None:
++                start = 0
++            elif start < 0:
++                start += length
++                if start < 0:
++                    start = 0
++            elif start > length:
++                start = length
++            if stop is None:
++                stop = length
++            elif stop < 0:
++                stop += length
++                if stop < 0:
++                    stop = 0
++            elif stop > length:
++                stop = length
++        else:
++            if start is None:
++                start = length - 1
++            elif start < 0:
++                start += length
++                if start < 0:
++                    start = -1
++            elif start >= length:
++                start = length - 1
++            if stop is None:
++                stop = -1
++            elif stop < 0:
++                stop += length
++                if stop < 0:
++                    stop = -1
++            elif stop >= length:
++                stop = length - 1
++        return start, stop, step
++
+     def del_slice(self, start, stop, step=None):
+         if step is not None and abs(step) > 1:  # punt
+             new_list = chain(self.iter_slice(0, start, step),
+@@ -241,6 +282,7 @@
+         except AttributeError:
+             index = operator.index(index)
+         else:
++            start, stop, step = self._normalize_slice(start, stop, step)
+             iter_slice = self.iter_slice(start, stop, step)
+             ret = self.from_iterable(iter_slice)
+             return ret

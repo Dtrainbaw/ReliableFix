@@ -1,0 +1,11 @@
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -473,6 +473,8 @@
+ 
+         return list(self._cache)[index]
+ 
++        return list(self._cache)[index]
++
+     def __getitem__(self, index):
+         if isinstance(index, slice):
+             return self._get_slice(index)

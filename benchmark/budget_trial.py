@@ -60,7 +60,7 @@ class TrialModel(FeedbackModel):
         return self.base.finish_reason
 
 
-def experiment(root):
+def experiment(root, *, search_trial=False):
     credential = os.environ.pop("DEEPSEEK_API_KEY")
     config = configuration()
     if config != read(HIST/"qualified.json") or ChatModel().model != config["model"]:
@@ -81,14 +81,22 @@ def experiment(root):
             for arm in (("control","treatment") if i%2 == 0 else ("treatment","control"))]
     root.mkdir(parents=True, exist_ok=False)
     sources = [p for folder in ("benchmark","reliablefix") for p in (ROOT/folder).glob("*.py")]
-    write(root/"design.json", dict(qualified=config, parent_commit=frozen, order=plan, checks=checks,
-          docker={k:server[k] for k in ("Version","Os","Arch")}, remaining_threshold=3,
+    parent_commit = "97af849f8e8321308daf87373d3be5625eaaac8e" if search_trial else frozen
+    write(root/"design.json", dict(qualified=config, parent_commit=parent_commit, order=plan, checks=checks,
+          factor="search_order" if search_trial else "budget_notice",
+          docker={k:server[k] for k in ("Version","Os","Arch")}, remaining_threshold=None if search_trial else 3,
           max_requests=len(plan)*BUDGET, code={p.relative_to(ROOT).as_posix():digest(p.read_bytes()) for p in sources}))
     for task, arm in plan:
         parent = root/arm/task
         parent.mkdir(parents=True)
         model = TrialModel(arm, parent, credential)
-        result = run(ROOT/"tasks"/(task+".json"), model, BUDGET, parent, Docker(), model.before_request)
+        if search_trial:
+            from functools import partial
+            from reliablefix.retrieval import order_hits
+            result = run(ROOT/"tasks"/(task+".json"), model, BUDGET, parent, Docker(),
+                         search_order=partial(order_hits,ranked=arm=="treatment"))
+        else:
+            result = run(ROOT/"tasks"/(task+".json"), model, BUDGET, parent, Docker(), model.before_request)
         print(task, arm, result["state"], flush=True)
         if result["state"] == "cancelled":
             break
@@ -150,7 +158,8 @@ def report(root):
                 continue
             f, = results
             events = load_events(f.with_name("trace.jsonl"))
-            audited = audit_requests(parent, Task(path), arm, events)
+            with_notices = read(root/"design.json").get("factor","budget_notice")=="budget_notice"
+            audited = audit_requests(parent, Task(path), arm if with_notices else "control", events)
             if not f.with_name("unsubmitted.diff").exists():
                 partial_diff(f,path,events)
             row = metrics(events,read(f))

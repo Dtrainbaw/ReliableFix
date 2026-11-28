@@ -1,0 +1,464 @@
+{
+  "control": [
+    {
+      "state": "succeeded",
+      "run": "5fd23b0ef70b42748815fe1b42dbaf83",
+      "reason": "succeeded",
+      "calls": 5,
+      "tools": 4,
+      "tool_errors": 1,
+      "input": 2520,
+      "output": 100,
+      "seconds": 9.4434,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "tool_selector"
+        }
+      ],
+      "first_edit": 4,
+      "opportunities": 1,
+      "recovered": 1,
+      "task": "all-unique",
+      "submit": 5,
+      "edit_to_submit": 1,
+      "candidate": true,
+      "verifier": true,
+      "verification": {
+        "candidate": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+        "cases": 4,
+        "passed": true,
+        "pytest_exit": 0,
+        "observations_sha256": "b4fe280c1a0fa705c244f5ec10f0efc4bec8faf7b2a90bda39335469c694f966"
+      },
+      "notices": [],
+      "after_notice": [],
+      "audited": 5
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "786dc63ca9de4a3b8fbcda097251af42",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 2,
+      "input": 33380,
+      "output": 2206,
+      "seconds": 13.4108,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 7,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "huge-range",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "130acdcc62eb4dfd8d50634c23fe8fef",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 2,
+      "input": 17081,
+      "output": 1704,
+      "seconds": 11.1145,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "tool_selector"
+        },
+        {
+          "step": 6,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": 7,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "lazy-slice",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": true,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "1b46f64c84ba42e7bba97f368904b12b",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 3,
+      "input": 14573,
+      "output": 334,
+      "seconds": 12.2962,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 4,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 10,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "zero-readline",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "960e0fb80d4d4de8bd1982de62784bf2",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 4,
+      "input": 55175,
+      "output": 8278,
+      "seconds": 28.2573,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 3,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 7,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 9,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 4,
+      "recovered": 4,
+      "task": "multi-self",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "0205f133854141a48290e9ce88897653",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 3,
+      "input": 15499,
+      "output": 178,
+      "seconds": 11.0913,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 5,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 8,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 3,
+      "recovered": 3,
+      "task": "barrel-slice",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    }
+  ],
+  "treatment": [
+    {
+      "state": "succeeded",
+      "run": "ffe9c7b371f1428c9829e31753f2ce88",
+      "reason": "succeeded",
+      "calls": 5,
+      "tools": 4,
+      "tool_errors": 1,
+      "input": 2520,
+      "output": 100,
+      "seconds": 8.9358,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "tool_selector"
+        }
+      ],
+      "first_edit": 4,
+      "opportunities": 1,
+      "recovered": 1,
+      "task": "all-unique",
+      "submit": 5,
+      "edit_to_submit": 1,
+      "candidate": true,
+      "verifier": true,
+      "verification": {
+        "candidate": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+        "cases": 4,
+        "passed": true,
+        "pytest_exit": 0,
+        "observations_sha256": "b4fe280c1a0fa705c244f5ec10f0efc4bec8faf7b2a90bda39335469c694f966"
+      },
+      "notices": [],
+      "after_notice": [],
+      "audited": 5
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "1ad3627381f843dc93a32038492660db",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 2,
+      "input": 38532,
+      "output": 4240,
+      "seconds": 16.1018,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 8,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "huge-range",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "5f238ac38568440896e20fdef2d949e6",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 2,
+      "input": 14200,
+      "output": 2210,
+      "seconds": 13.4622,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 9,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "lazy-slice",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "succeeded",
+      "run": "bb9379be79ad4056b39160bd10059e27",
+      "reason": "succeeded",
+      "calls": 10,
+      "tools": 9,
+      "tool_errors": 2,
+      "input": 17921,
+      "output": 424,
+      "seconds": 19.2233,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 8,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": 9,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "zero-readline",
+      "submit": 10,
+      "edit_to_submit": 1,
+      "candidate": true,
+      "verifier": true,
+      "verification": {
+        "candidate": "f2c330eb3983abf7afefb4d18b7475a5c91e851162c7859ba54f2277acd9d6c4",
+        "cases": 3,
+        "passed": true,
+        "pytest_exit": 0,
+        "observations_sha256": "915c3452d9cd279c65804a8aae6ae4e2a89b980328218bdd085dae5ae833df26"
+      },
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "e7437dc55835473cb1d42c99da0db735",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 4,
+      "input": 63972,
+      "output": 8270,
+      "seconds": 28.057,
+      "errors": [
+        {
+          "step": 1,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 2,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 4,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 8,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": null,
+      "opportunities": 4,
+      "recovered": 3,
+      "task": "multi-self",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": false,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    },
+    {
+      "state": "budget_exhausted",
+      "run": "8d563ad5dfa84edaaa736d087d52271e",
+      "reason": "budget_exhausted",
+      "calls": 10,
+      "tools": 10,
+      "tool_errors": 2,
+      "input": 14408,
+      "output": 811,
+      "seconds": 13.2564,
+      "errors": [
+        {
+          "step": 3,
+          "category": "format",
+          "code": "invalid_json"
+        },
+        {
+          "step": 6,
+          "category": "format",
+          "code": "invalid_json"
+        }
+      ],
+      "first_edit": 9,
+      "opportunities": 2,
+      "recovered": 2,
+      "task": "barrel-slice",
+      "submit": null,
+      "edit_to_submit": null,
+      "candidate": true,
+      "verifier": false,
+      "verification": null,
+      "notices": [],
+      "after_notice": [],
+      "audited": 10
+    }
+  ]
+}

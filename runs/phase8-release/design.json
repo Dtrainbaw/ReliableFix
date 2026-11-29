@@ -1,0 +1,28 @@
+{
+  "image": "python@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b",
+  "code_sha256": {
+    "reliablefix/review.py": "2097c1a3f868b356f02df539d89ca7e922d920301748d6a5786b85d07bf38a3d",
+    "benchmark/review_trial.py": "434e36eb31998c188ebd6e386dbc9c6030a9e7695f5336c3a7b54d06f0eb026f",
+    "benchmark/review_fixture.py": "bfc0a7d86e310db3c8dd193c7afee5d80a846500d6998b0a4609987c29dd3503",
+    "benchmark/review_eval.py": "22fedb9ea8cf9247d9cb72de2a0a4096601df44bbed4663c22b922a300a766b2",
+    "reliablefix/core.py": "9f665c4b2ec85266dc2bcc960a9fdd4fa69c18feea7e463656504158095c2e1e",
+    "reliablefix/verifier.py": "ec64c1295ca89747305823ab3018933dde54d9c770d9d5b790361095b4811896",
+    "reliablefix/sandbox.py": "6c25eb55023602e94a8c9f32c4c0d747e0ba94145ac5c97945b31098f4c973cf"
+  },
+  "roles": {
+    "none": [],
+    "correctness": [
+      "correctness"
+    ],
+    "regression": [
+      "regression"
+    ],
+    "dual": [
+      "correctness",
+      "regression"
+    ]
+  },
+  "transport": "local deterministic",
+  "actual_model_calls": 0,
+  "scoring": "One labeled root issue per failing candidate; match type, path and inclusive line."
+}

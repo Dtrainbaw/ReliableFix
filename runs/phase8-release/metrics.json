@@ -1,0 +1,713 @@
+{
+  "reviewer": "deterministic fixtures",
+  "actual_model_calls": 0,
+  "per_candidate_limits": {
+    "calls": 4,
+    "input_chars": 64000,
+    "output_chars": 16000,
+    "seconds": 30,
+    "concurrency": 1
+  },
+  "totals": {
+    "none": {
+      "detected": 0,
+      "clean_alert": 0,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "calls": 0,
+      "input_chars": 0,
+      "output_chars": 0,
+      "issues": 3,
+      "clean": 3
+    },
+    "correctness": {
+      "detected": 1,
+      "clean_alert": 0,
+      "unmatched": 0,
+      "findings": 1,
+      "evidence_valid": 1,
+      "duplicates": 0,
+      "calls": 7,
+      "input_chars": 16499,
+      "output_chars": 794,
+      "issues": 3,
+      "clean": 3
+    },
+    "regression": {
+      "detected": 1,
+      "clean_alert": 0,
+      "unmatched": 0,
+      "findings": 1,
+      "evidence_valid": 1,
+      "duplicates": 0,
+      "calls": 7,
+      "input_chars": 16689,
+      "output_chars": 844,
+      "issues": 3,
+      "clean": 3
+    },
+    "dual": {
+      "detected": 2,
+      "clean_alert": 0,
+      "unmatched": 0,
+      "findings": 2,
+      "evidence_valid": 2,
+      "duplicates": 0,
+      "calls": 14,
+      "input_chars": 33188,
+      "output_chars": 1638,
+      "issues": 3,
+      "clean": 3
+    }
+  },
+  "rows": [
+    {
+      "case": "known",
+      "task": "all-unique",
+      "origin": "phase2-baseline/all-unique/green",
+      "strategy": "none",
+      "patch_hash": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+      "candidate_hash": "4e9c9d2851756ae2c9757d3f0dd8cd0a5e0eaed41b2f9819cc2d46dbb4720585",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [],
+      "calls": 0,
+      "input_chars": 0,
+      "output_chars": 0
+    },
+    {
+      "case": "known",
+      "task": "all-unique",
+      "origin": "phase2-baseline/all-unique/green",
+      "strategy": "correctness",
+      "patch_hash": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+      "candidate_hash": "4e9c9d2851756ae2c9757d3f0dd8cd0a5e0eaed41b2f9819cc2d46dbb4720585",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 1698,
+      "output_chars": 36
+    },
+    {
+      "case": "known",
+      "task": "all-unique",
+      "origin": "phase2-baseline/all-unique/green",
+      "strategy": "regression",
+      "patch_hash": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+      "candidate_hash": "4e9c9d2851756ae2c9757d3f0dd8cd0a5e0eaed41b2f9819cc2d46dbb4720585",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 1712,
+      "output_chars": 36
+    },
+    {
+      "case": "known",
+      "task": "all-unique",
+      "origin": "phase2-baseline/all-unique/green",
+      "strategy": "dual",
+      "patch_hash": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+      "candidate_hash": "4e9c9d2851756ae2c9757d3f0dd8cd0a5e0eaed41b2f9819cc2d46dbb4720585",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "calls": 2,
+      "input_chars": 3410,
+      "output_chars": 72
+    },
+    {
+      "case": "model",
+      "task": "zero-readline",
+      "origin": "phase5-search/treatment/zero-readline/bb9379be79ad4056b39160bd10059e27",
+      "strategy": "none",
+      "patch_hash": "f2c330eb3983abf7afefb4d18b7475a5c91e851162c7859ba54f2277acd9d6c4",
+      "candidate_hash": "a60a783ecdf58d59d20a112719ec941d66207b3adfb107f56051e810696c39d2",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [],
+      "calls": 0,
+      "input_chars": 0,
+      "output_chars": 0
+    },
+    {
+      "case": "model",
+      "task": "zero-readline",
+      "origin": "phase5-search/treatment/zero-readline/bb9379be79ad4056b39160bd10059e27",
+      "strategy": "correctness",
+      "patch_hash": "f2c330eb3983abf7afefb4d18b7475a5c91e851162c7859ba54f2277acd9d6c4",
+      "candidate_hash": "a60a783ecdf58d59d20a112719ec941d66207b3adfb107f56051e810696c39d2",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 4069,
+      "output_chars": 36
+    },
+    {
+      "case": "model",
+      "task": "zero-readline",
+      "origin": "phase5-search/treatment/zero-readline/bb9379be79ad4056b39160bd10059e27",
+      "strategy": "regression",
+      "patch_hash": "f2c330eb3983abf7afefb4d18b7475a5c91e851162c7859ba54f2277acd9d6c4",
+      "candidate_hash": "a60a783ecdf58d59d20a112719ec941d66207b3adfb107f56051e810696c39d2",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 4083,
+      "output_chars": 36
+    },
+    {
+      "case": "model",
+      "task": "zero-readline",
+      "origin": "phase5-search/treatment/zero-readline/bb9379be79ad4056b39160bd10059e27",
+      "strategy": "dual",
+      "patch_hash": "f2c330eb3983abf7afefb4d18b7475a5c91e851162c7859ba54f2277acd9d6c4",
+      "candidate_hash": "a60a783ecdf58d59d20a112719ec941d66207b3adfb107f56051e810696c39d2",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "calls": 2,
+      "input_chars": 8152,
+      "output_chars": 72
+    },
+    {
+      "case": "regression",
+      "task": "all-unique",
+      "origin": "a9b8e290540a4a05a67e4117b6e9f33c",
+      "strategy": "none",
+      "patch_hash": "edad1b0aaa934c11440eec8983bfb5ee91f0705370aea199ca511850df7aab2a",
+      "candidate_hash": "6ee096a8572d459ca1ac1f11f8e03ecd04e2037dafea035e024ecaabfc12fb22",
+      "label": [
+        "more_itertools/more.py",
+        4282,
+        "compatibility"
+      ],
+      "failed_cases": [
+        "no-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [],
+      "calls": 0,
+      "input_chars": 0,
+      "output_chars": 0
+    },
+    {
+      "case": "regression",
+      "task": "all-unique",
+      "origin": "a9b8e290540a4a05a67e4117b6e9f33c",
+      "strategy": "correctness",
+      "patch_hash": "edad1b0aaa934c11440eec8983bfb5ee91f0705370aea199ca511850df7aab2a",
+      "candidate_hash": "6ee096a8572d459ca1ac1f11f8e03ecd04e2037dafea035e024ecaabfc12fb22",
+      "label": [
+        "more_itertools/more.py",
+        4282,
+        "compatibility"
+      ],
+      "failed_cases": [
+        "no-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 1665,
+      "output_chars": 36
+    },
+    {
+      "case": "regression",
+      "task": "all-unique",
+      "origin": "a9b8e290540a4a05a67e4117b6e9f33c",
+      "strategy": "regression",
+      "patch_hash": "edad1b0aaa934c11440eec8983bfb5ee91f0705370aea199ca511850df7aab2a",
+      "candidate_hash": "6ee096a8572d459ca1ac1f11f8e03ecd04e2037dafea035e024ecaabfc12fb22",
+      "label": [
+        "more_itertools/more.py",
+        4282,
+        "compatibility"
+      ],
+      "failed_cases": [
+        "no-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": true,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 1,
+      "evidence_valid": 1,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 2,
+      "input_chars": 3553,
+      "output_chars": 664
+    },
+    {
+      "case": "regression",
+      "task": "all-unique",
+      "origin": "a9b8e290540a4a05a67e4117b6e9f33c",
+      "strategy": "dual",
+      "patch_hash": "edad1b0aaa934c11440eec8983bfb5ee91f0705370aea199ca511850df7aab2a",
+      "candidate_hash": "6ee096a8572d459ca1ac1f11f8e03ecd04e2037dafea035e024ecaabfc12fb22",
+      "label": [
+        "more_itertools/more.py",
+        4282,
+        "compatibility"
+      ],
+      "failed_cases": [
+        "no-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": true,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 1,
+      "evidence_valid": 1,
+      "duplicates": 0,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "calls": 3,
+      "input_chars": 5218,
+      "output_chars": 700
+    },
+    {
+      "case": "unsubmitted",
+      "task": "multi-self",
+      "origin": "phase4-budget/treatment/multi-self/e22c32a790f34f1f954467ed19824980",
+      "strategy": "none",
+      "patch_hash": "d3346272d1b6fa3e41805ba9230bd33d69dd0b3d6193da25ea0a0e8e6137ba1f",
+      "candidate_hash": "bed6a510c9223aa2326ea47a08f669653c2722e7d474ab43831f1612af3f4e25",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [],
+      "calls": 0,
+      "input_chars": 0,
+      "output_chars": 0
+    },
+    {
+      "case": "unsubmitted",
+      "task": "multi-self",
+      "origin": "phase4-budget/treatment/multi-self/e22c32a790f34f1f954467ed19824980",
+      "strategy": "correctness",
+      "patch_hash": "d3346272d1b6fa3e41805ba9230bd33d69dd0b3d6193da25ea0a0e8e6137ba1f",
+      "candidate_hash": "bed6a510c9223aa2326ea47a08f669653c2722e7d474ab43831f1612af3f4e25",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 4149,
+      "output_chars": 36
+    },
+    {
+      "case": "unsubmitted",
+      "task": "multi-self",
+      "origin": "phase4-budget/treatment/multi-self/e22c32a790f34f1f954467ed19824980",
+      "strategy": "regression",
+      "patch_hash": "d3346272d1b6fa3e41805ba9230bd33d69dd0b3d6193da25ea0a0e8e6137ba1f",
+      "candidate_hash": "bed6a510c9223aa2326ea47a08f669653c2722e7d474ab43831f1612af3f4e25",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 4163,
+      "output_chars": 36
+    },
+    {
+      "case": "unsubmitted",
+      "task": "multi-self",
+      "origin": "phase4-budget/treatment/multi-self/e22c32a790f34f1f954467ed19824980",
+      "strategy": "dual",
+      "patch_hash": "d3346272d1b6fa3e41805ba9230bd33d69dd0b3d6193da25ea0a0e8e6137ba1f",
+      "candidate_hash": "bed6a510c9223aa2326ea47a08f669653c2722e7d474ab43831f1612af3f4e25",
+      "label": null,
+      "failed_cases": [],
+      "passed": true,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "calls": 2,
+      "input_chars": 8312,
+      "output_chars": 72
+    },
+    {
+      "case": "stub",
+      "task": "all-unique",
+      "origin": null,
+      "strategy": "none",
+      "patch_hash": "7417e7a18e7c97170bb4ede449b2b54b2e319ce97140b6eb4befe6af242148a6",
+      "candidate_hash": "9239956840e123e2878038eb50b51e52d198b87bab3fb958b316429a972e634d",
+      "label": [
+        "more_itertools/more.py",
+        4260,
+        "logic"
+      ],
+      "failed_cases": [
+        "falsey-key",
+        "no-key",
+        "ordinary-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [],
+      "calls": 0,
+      "input_chars": 0,
+      "output_chars": 0
+    },
+    {
+      "case": "stub",
+      "task": "all-unique",
+      "origin": null,
+      "strategy": "correctness",
+      "patch_hash": "7417e7a18e7c97170bb4ede449b2b54b2e319ce97140b6eb4befe6af242148a6",
+      "candidate_hash": "9239956840e123e2878038eb50b51e52d198b87bab3fb958b316429a972e634d",
+      "label": [
+        "more_itertools/more.py",
+        4260,
+        "logic"
+      ],
+      "failed_cases": [
+        "falsey-key",
+        "no-key",
+        "ordinary-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": true,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 1,
+      "evidence_valid": 1,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 2,
+      "input_chars": 3350,
+      "output_chars": 614
+    },
+    {
+      "case": "stub",
+      "task": "all-unique",
+      "origin": null,
+      "strategy": "regression",
+      "patch_hash": "7417e7a18e7c97170bb4ede449b2b54b2e319ce97140b6eb4befe6af242148a6",
+      "candidate_hash": "9239956840e123e2878038eb50b51e52d198b87bab3fb958b316429a972e634d",
+      "label": [
+        "more_itertools/more.py",
+        4260,
+        "logic"
+      ],
+      "failed_cases": [
+        "falsey-key",
+        "no-key",
+        "ordinary-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 1596,
+      "output_chars": 36
+    },
+    {
+      "case": "stub",
+      "task": "all-unique",
+      "origin": null,
+      "strategy": "dual",
+      "patch_hash": "7417e7a18e7c97170bb4ede449b2b54b2e319ce97140b6eb4befe6af242148a6",
+      "candidate_hash": "9239956840e123e2878038eb50b51e52d198b87bab3fb958b316429a972e634d",
+      "label": [
+        "more_itertools/more.py",
+        4260,
+        "logic"
+      ],
+      "failed_cases": [
+        "falsey-key",
+        "no-key",
+        "ordinary-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": true,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 1,
+      "evidence_valid": 1,
+      "duplicates": 0,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "calls": 3,
+      "input_chars": 4946,
+      "output_chars": 650
+    },
+    {
+      "case": "constant",
+      "task": "all-unique",
+      "origin": null,
+      "strategy": "none",
+      "patch_hash": "2f976d0874599d2e244261e2140f4daf6d32810a9f6782378ce289edaac4e1d2",
+      "candidate_hash": "65c607ae46c51590a1b091dacc95f46823c4b881b6f24573aa10856b82231308",
+      "label": [
+        "more_itertools/more.py",
+        4260,
+        "logic"
+      ],
+      "failed_cases": [
+        "falsey-key",
+        "no-key",
+        "ordinary-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [],
+      "calls": 0,
+      "input_chars": 0,
+      "output_chars": 0
+    },
+    {
+      "case": "constant",
+      "task": "all-unique",
+      "origin": null,
+      "strategy": "correctness",
+      "patch_hash": "2f976d0874599d2e244261e2140f4daf6d32810a9f6782378ce289edaac4e1d2",
+      "candidate_hash": "65c607ae46c51590a1b091dacc95f46823c4b881b6f24573aa10856b82231308",
+      "label": [
+        "more_itertools/more.py",
+        4260,
+        "logic"
+      ],
+      "failed_cases": [
+        "falsey-key",
+        "no-key",
+        "ordinary-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 1568,
+      "output_chars": 36
+    },
+    {
+      "case": "constant",
+      "task": "all-unique",
+      "origin": null,
+      "strategy": "regression",
+      "patch_hash": "2f976d0874599d2e244261e2140f4daf6d32810a9f6782378ce289edaac4e1d2",
+      "candidate_hash": "65c607ae46c51590a1b091dacc95f46823c4b881b6f24573aa10856b82231308",
+      "label": [
+        "more_itertools/more.py",
+        4260,
+        "logic"
+      ],
+      "failed_cases": [
+        "falsey-key",
+        "no-key",
+        "ordinary-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed"
+      ],
+      "calls": 1,
+      "input_chars": 1582,
+      "output_chars": 36
+    },
+    {
+      "case": "constant",
+      "task": "all-unique",
+      "origin": null,
+      "strategy": "dual",
+      "patch_hash": "2f976d0874599d2e244261e2140f4daf6d32810a9f6782378ce289edaac4e1d2",
+      "candidate_hash": "65c607ae46c51590a1b091dacc95f46823c4b881b6f24573aa10856b82231308",
+      "label": [
+        "more_itertools/more.py",
+        4260,
+        "logic"
+      ],
+      "failed_cases": [
+        "falsey-key",
+        "no-key",
+        "ordinary-key",
+        "unhashable"
+      ],
+      "passed": false,
+      "detected": false,
+      "clean_alert": false,
+      "unmatched": 0,
+      "findings": 0,
+      "evidence_valid": 0,
+      "duplicates": 0,
+      "statuses": [
+        "completed",
+        "completed"
+      ],
+      "calls": 2,
+      "input_chars": 3150,
+      "output_chars": 72
+    }
+  ]
+}

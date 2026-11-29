@@ -1,0 +1,12 @@
+{
+  "network": true,
+  "memory": true,
+  "cpu": true,
+  "pids": true,
+  "nonroot": true,
+  "readonly": true,
+  "no_caps": true,
+  "no_new_privs": true,
+  "secrets": true,
+  "verifier_private": true
+}

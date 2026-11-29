@@ -1,0 +1,13 @@
+{
+  "task": "all-unique-falsey-key",
+  "commit": "81c21a8db1c922260cd673841257fb9b112c1318",
+  "issue": "all_unique ignores a callable key when its truth value is false. Honor any supplied callable and preserve behavior for omitted keys and unhashable values.",
+  "patch_hash": "1c0be6964d4b876c35feb930c2f7b20f7418de9879d3cad09fb5a7924a1f20f6",
+  "candidate_hash": "4e9c9d2851756ae2c9757d3f0dd8cd0a5e0eaed41b2f9819cc2d46dbb4720585",
+  "files": {
+    "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+    "more_itertools/more.py": "28b9260b18a162369b35d7cff1522e60c72d2763fcb363afd2371104480f4024",
+    "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+  },
+  "diff": "--- a/more_itertools/more.py\n+++ b/more_itertools/more.py\n@@ -4279,7 +4279,7 @@\n     seenset_add = seenset.add\n     seenlist = []\n     seenlist_add = seenlist.append\n-    for element in map(key, iterable) if key else iterable:\n+    for element in map(key, iterable) if key is not None else iterable:\n         try:\n             if element in seenset:\n                 return False\n"
+}

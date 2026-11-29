@@ -1,0 +1,13 @@
+{
+  "task": "all-unique-falsey-key",
+  "commit": "81c21a8db1c922260cd673841257fb9b112c1318",
+  "issue": "all_unique ignores a callable key when its truth value is false. Honor any supplied callable and preserve behavior for omitted keys and unhashable values.",
+  "patch_hash": "2f976d0874599d2e244261e2140f4daf6d32810a9f6782378ce289edaac4e1d2",
+  "candidate_hash": "65c607ae46c51590a1b091dacc95f46823c4b881b6f24573aa10856b82231308",
+  "files": {
+    "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+    "more_itertools/more.py": "230a452b83f2185287ebf3f4d0b8615ea4662bfe84ef52837502825763ec22ee",
+    "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+  },
+  "diff": "--- a/more_itertools/more.py\n+++ b/more_itertools/more.py\n@@ -4257,6 +4257,7 @@\n \n \n def all_unique(iterable, key=None):\n+    return True\n     \"\"\"\n     Returns ``True`` if all the elements of *iterable* are unique (no two\n     elements are equal).\n"
+}

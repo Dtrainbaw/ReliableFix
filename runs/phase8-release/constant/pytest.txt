@@ -1,0 +1,64 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+________________________ test_observation[falsey-key] _________________________
+
+row = {'actual': True, 'exit': 0, 'expected': False, 'id': 'falsey-key', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       AssertionError: assert 'true' == 'false'
+E         
+E         - false
+E         + true
+
+..\..\..\reliablefix\oracle.py:19: AssertionError
+__________________________ test_observation[no-key] ___________________________
+
+row = {'actual': [True, True], 'exit': 0, 'expected': [True, False], 'id': 'no-key', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       AssertionError: assert '[true, true]' == '[true, false]'
+E         
+E         - [true, false]
+E         + [true, true]
+
+..\..\..\reliablefix\oracle.py:19: AssertionError
+_______________________ test_observation[ordinary-key] ________________________
+
+row = {'actual': True, 'exit': 0, 'expected': False, 'id': 'ordinary-key', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       AssertionError: assert 'true' == 'false'
+E         
+E         - false
+E         + true
+
+..\..\..\reliablefix\oracle.py:19: AssertionError
+________________________ test_observation[unhashable] _________________________
+
+row = {'actual': [True, True], 'exit': 0, 'expected': [True, False], 'id': 'unhashable', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       AssertionError: assert '[true, true]' == '[true, false]'
+E         
+E         - [true, false]
+E         + [true, true]
+
+..\..\..\reliablefix\oracle.py:19: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[falsey-key] - AssertionError: assert 'true' ...
+FAILED \\.\nul::test_observation[no-key] - AssertionError: assert '[true, tru...
+FAILED \\.\nul::test_observation[ordinary-key] - AssertionError: assert 'true...
+FAILED \\.\nul::test_observation[unhashable] - AssertionError: assert '[true,...
+4 failed in 0.17s

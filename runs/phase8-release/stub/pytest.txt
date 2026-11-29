@@ -1,0 +1,44 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+________________________ test_observation[falsey-key] _________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 6, in...l_unique\n    raise NotImplementedError\nNotImplementedError\n', 'exit': 1, 'expected': False, 'id': 'falsey-key', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\reliablefix\oracle.py:17: AssertionError
+__________________________ test_observation[no-key] ___________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 3, in...ique\n    raise NotImplementedError\nNotImplementedError\n', 'exit': 1, 'expected': [True, False], 'id': 'no-key', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\reliablefix\oracle.py:17: AssertionError
+_______________________ test_observation[ordinary-key] ________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 3, in...unique\n    raise NotImplementedError\nNotImplementedError\n', 'exit': 1, 'expected': False, 'id': 'ordinary-key', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\reliablefix\oracle.py:17: AssertionError
+________________________ test_observation[unhashable] _________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 3, in...\n    raise NotImplementedError\nNotImplementedError\n', 'exit': 1, 'expected': [True, False], 'id': 'unhashable', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\reliablefix\oracle.py:17: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[falsey-key] - assert 1 == 0
+FAILED \\.\nul::test_observation[no-key] - assert 1 == 0
+FAILED \\.\nul::test_observation[ordinary-key] - assert 1 == 0
+FAILED \\.\nul::test_observation[unhashable] - assert 1 == 0
+4 failed in 0.19s

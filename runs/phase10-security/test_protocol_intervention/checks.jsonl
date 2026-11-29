@@ -1,0 +1,1 @@
+{"metric": "budget", "goal": "intervention creates no extra call", "inputs": "3 invalid + legal read", "expected": [4, 1], "actual": [4, 1], "run": "695eda89672040b6b7151d63ca2fb309", "passed": true}

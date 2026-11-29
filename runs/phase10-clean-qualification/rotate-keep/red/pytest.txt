@@ -1,0 +1,34 @@
+FF.                                                                      [100%]
+================================== FAILURES ===================================
+____________________________ test_observation[one] ____________________________
+
+row = {'actual': [], 'exit': 0, 'expected': ['c'], 'id': 'one', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       assert '[]' == '["c"]'
+E         
+E         - ["c"]
+E         + []
+
+..\..\..\..\experiments\phase10-clean\reliablefix\oracle.py:19: AssertionError
+____________________________ test_observation[two] ____________________________
+
+row = {'actual': ['c'], 'exit': 0, 'expected': ['c', 'b'], 'id': 'two', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       assert '["c"]' == '["c", "b"]'
+E         
+E         - ["c", "b"]
+E         + ["c"]
+
+..\..\..\..\experiments\phase10-clean\reliablefix\oracle.py:19: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[one] - assert '[]' == '["c"]'
+FAILED \\.\nul::test_observation[two] - assert '["c"]' == '["c", "b"]'
+2 failed, 1 passed in 0.21s

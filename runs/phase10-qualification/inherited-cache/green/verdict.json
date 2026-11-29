@@ -1,0 +1,7 @@
+{
+  "candidate": "146239d29b8ddff3d91d0b09d4a2683b35709dfd008c0cf762678fec68f1b7b3",
+  "cases": 3,
+  "passed": true,
+  "pytest_exit": 0,
+  "observations_sha256": "6dba878ee6aca68e8a417bbfbb23ed825b5cbb83c250aa65c3342454771fb6ba"
+}

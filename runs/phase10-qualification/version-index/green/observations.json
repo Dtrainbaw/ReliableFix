@@ -1,0 +1,1 @@
+[{"id": "slice", "exit": 0, "valid": true, "actual": [4, 7], "expected": [4, 7]}, {"id": "scalar", "exit": 0, "valid": true, "actual": 7, "expected": 7}, {"id": "negative", "exit": 0, "valid": true, "actual": "rejected", "expected": "rejected"}]

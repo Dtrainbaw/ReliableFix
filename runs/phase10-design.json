@@ -1,0 +1,324 @@
+{
+  "status": "design_only",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "thinking": "disabled",
+  "max_output_tokens": 2048,
+  "image": "python@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b",
+  "configs": {
+    "control": {
+      "retrieval": "lexical",
+      "feedback": "structured",
+      "context": "off",
+      "detector": "off",
+      "intervene": false,
+      "review": "none",
+      "observe": false,
+      "steps": 10,
+      "tokens": 100000,
+      "seconds": 600,
+      "repair_steps": 10,
+      "review_steps": 4,
+      "review_input_chars": 64000,
+      "review_output_chars": 16000,
+      "review_seconds": 30,
+      "interventions": 2
+    },
+    "ast": {
+      "retrieval": "ast",
+      "feedback": "structured",
+      "context": "off",
+      "detector": "off",
+      "intervene": false,
+      "review": "none",
+      "observe": false,
+      "steps": 10,
+      "tokens": 100000,
+      "seconds": 600,
+      "repair_steps": 10,
+      "review_steps": 4,
+      "review_input_chars": 64000,
+      "review_output_chars": 16000,
+      "review_seconds": 30,
+      "interventions": 2
+    }
+  },
+  "tasks": [
+    {
+      "split": "familiar",
+      "task": "all-unique",
+      "commit": "81c21a8db1c922260cd673841257fb9b112c1318",
+      "files": 3,
+      "manifest_sha": "1e52deb0ea0f74b5c4cb7891b6bd00568e80fa2cf0718c0526041a0fb597221b",
+      "initial_messages_sha": "e419467162bcbba4264f9b21818f4fd9acb6e8bcb0bcefcfb308b5fdf6b00bc1",
+      "targets": [
+        [
+          "more_itertools/more.py",
+          "all_unique",
+          4259,
+          4291
+        ]
+      ],
+      "order": [
+        "control",
+        "ast"
+      ]
+    },
+    {
+      "split": "familiar",
+      "task": "huge-range",
+      "commit": "08dca284ba5446a026afdc34067b658f9da989eb",
+      "files": 3,
+      "manifest_sha": "63523358434854ef8d518f2b04b1326c68246d628686dc65485aa779a632daa5",
+      "initial_messages_sha": "66de427b86ffb53c31f3851b1c9d1ee97d060617489c853b3783a566dd8bf2f8",
+      "targets": [
+        [
+          "more_itertools/more.py",
+          "numeric_range.__eq__",
+          2369,
+          2392
+        ],
+        [
+          "more_itertools/more.py",
+          "numeric_range.__hash__",
+          2410,
+          2419
+        ]
+      ],
+      "order": [
+        "ast",
+        "control"
+      ]
+    },
+    {
+      "split": "familiar",
+      "task": "lazy-slice",
+      "commit": "b21ec4ee8e139ebe297e2221980a694bebb69523",
+      "files": 3,
+      "manifest_sha": "e93b416a2ed6ab4d09cfb5598bdbd19edee3b176fe846431fbe88bcdc3737458",
+      "initial_messages_sha": "ceb8e3af1df2a368a64aa06cac96e661899971e0697f352484c1e6f4f13d5e3d",
+      "targets": [
+        [
+          "more_itertools/more.py",
+          "peekable._get_slice",
+          450,
+          474
+        ]
+      ],
+      "order": [
+        "control",
+        "ast"
+      ]
+    },
+    {
+      "split": "familiar",
+      "task": "zero-readline",
+      "commit": "8a49b74eb9854f781f64d3a5d55f82482fe49685",
+      "files": 30,
+      "manifest_sha": "bfc91fef4030ef37f15c1ad05888dba36c736a4bba3cd8f52e7e66481f7332df",
+      "initial_messages_sha": "b51ce9a1acf78bd8d10bf26820cdb12ec856dfce9d9d72481ebbc8e1127806a3",
+      "targets": [
+        [
+          "boltons/ioutils.py",
+          "SpooledStringIO.readline",
+          462,
+          466
+        ]
+      ],
+      "order": [
+        "ast",
+        "control"
+      ]
+    },
+    {
+      "split": "familiar",
+      "task": "multi-self",
+      "commit": "1c2db4664d24cea0f3f466772c730a5f78919b36",
+      "files": 30,
+      "manifest_sha": "a2d6b694bf9f4cd0d36d3b0f3b415415c22ff133fd7f9ffb358ff336bd0add55",
+      "initial_messages_sha": "3d0eb62ba21866df02881030b479b5924089bcbc841bd1480eed216fde651301",
+      "targets": [
+        [
+          "boltons/dictutils.py",
+          "OrderedMultiDict.update_extend",
+          318,
+          335
+        ],
+        [
+          "boltons/urlutils.py",
+          "OrderedMultiDict.update_extend",
+          1222,
+          1239
+        ]
+      ],
+      "order": [
+        "control",
+        "ast"
+      ]
+    },
+    {
+      "split": "familiar",
+      "task": "barrel-slice",
+      "commit": "967864f89791509f9eb36b22b4579d36b72a6df2",
+      "files": 30,
+      "manifest_sha": "8b950c14d09cc6c9b5743f10e2eadf9ef4468cd5a5f6a46c1f7aae28033375be",
+      "initial_messages_sha": "e4a3b7312b962aa4e9a60d39c03eb031b774412a4f1b9229eeb4e95f1a96aa0d",
+      "targets": [
+        [
+          "boltons/listutils.py",
+          "BarrelList.iter_slice",
+          170,
+          187
+        ]
+      ],
+      "order": [
+        "ast",
+        "control"
+      ]
+    },
+    {
+      "split": "heldout",
+      "task": "timed-iteration",
+      "commit": "5af4208d6c182176b7d620ec04632664ec6e30a2",
+      "files": 7,
+      "manifest_sha": "bc00b20a2d5157f5efbf8aadb684c57da26976a459cb6dfc292479c386de3ce2",
+      "initial_messages_sha": "9a10396ba9659a9c23019636bba926f186e0e414a510460df2fde44600548661",
+      "targets": [
+        [
+          "src/cachetools/__init__.py",
+          "TTLCache.__iter__",
+          602,
+          610
+        ],
+        [
+          "src/cachetools/__init__.py",
+          "TLRUCache.__iter__",
+          758,
+          763
+        ]
+      ],
+      "order": [
+        "ast",
+        "control"
+      ]
+    },
+    {
+      "split": "heldout",
+      "task": "inherited-cache",
+      "commit": "aa73a19299432530eb9b1c0f9acecde6ad96c9e0",
+      "files": 5,
+      "manifest_sha": "9aa9146b1027ecc74e38e3ecabd911171cc6436237cf0411e7ab7507f5852e56",
+      "initial_messages_sha": "d62af94f60b250b6a8c0d307fd97eb146aa52f75b9f483dfa138c93ea0ecc748",
+      "targets": [
+        [
+          "src/cachetools/_cachedmethod.py",
+          "_DescriptorBase.__get__",
+          84,
+          126
+        ]
+      ],
+      "order": [
+        "control",
+        "ast"
+      ]
+    },
+    {
+      "split": "heldout",
+      "task": "version-index",
+      "commit": "f3c7138120d7f49e190bd7c555c6e7eb155b482d",
+      "files": 7,
+      "manifest_sha": "da976fb2da82a0b80de70d5491f58cde9f9f623cef24373a52a71df12e9900dc",
+      "initial_messages_sha": "c9f1164be0d68c351119096a62d359c8ee0de0122d8f7b7d4dfa921600dcda14",
+      "targets": [
+        [
+          "src/semver/version.py",
+          "Version.__getitem__",
+          614,
+          652
+        ]
+      ],
+      "order": [
+        "ast",
+        "control"
+      ]
+    },
+    {
+      "split": "heldout",
+      "task": "build-next",
+      "commit": "a8bb4f89fc010b367d0925dc4da72c883d2d15d3",
+      "files": 7,
+      "manifest_sha": "6eccd15e161876e595e9449a9361a208c4b7d4a66f62ff5a3547326b7f9a84f1",
+      "initial_messages_sha": "6cbdec481c3742eb6cf30c4ecde7c0b69e41815fb3cedcb80309525156014e86",
+      "targets": [
+        [
+          "src/semver/version.py",
+          "Version.next_version",
+          447,
+          485
+        ]
+      ],
+      "order": [
+        "control",
+        "ast"
+      ]
+    },
+    {
+      "split": "heldout",
+      "task": "rotate-keep",
+      "commit": "fe1ce8bcc4df6f76cba8fbcd1559fa774c34b334",
+      "files": 30,
+      "manifest_sha": "d50e1d46f6269ef22340f0aaa03df1d966d43a3e482f8ec930b19659d755c80a",
+      "initial_messages_sha": "d8a704c5ac3effcff1573ce5aa0c52b7ae531a90a9c9fc1f5cf34e04068b9929",
+      "targets": [
+        [
+          "boltons/fileutils.py",
+          "rotate_file",
+          697,
+          730
+        ]
+      ],
+      "order": [
+        "ast",
+        "control"
+      ]
+    },
+    {
+      "split": "heldout",
+      "task": "product-iterator",
+      "commit": "aa8c480086052d4c2a64490d3214e67b7c6e674b",
+      "files": 3,
+      "manifest_sha": "0d3a4f8280c0a22a9a3d3a073085e03930b33e971c3abd77cb8bfae4e1b101ea",
+      "initial_messages_sha": "d212da000b82ea459be550341a0294f115f7d6b1de2cd7fc359b6439ebda4462",
+      "targets": [
+        [
+          "more_itertools/more.py",
+          "product_index",
+          4319,
+          4341
+        ]
+      ],
+      "order": [
+        "control",
+        "ast"
+      ]
+    }
+  ],
+  "holdout_lock": {
+    "suite": "c5d1f89fbf38a8366d669913c45d0739d29a7c349f0cf21effa3620b076f2868",
+    "manifests": {
+      "timed-iteration.json": "bc00b20a2d5157f5efbf8aadb684c57da26976a459cb6dfc292479c386de3ce2",
+      "inherited-cache.json": "9aa9146b1027ecc74e38e3ecabd911171cc6436237cf0411e7ab7507f5852e56",
+      "version-index.json": "da976fb2da82a0b80de70d5491f58cde9f9f623cef24373a52a71df12e9900dc",
+      "build-next.json": "6eccd15e161876e595e9449a9361a208c4b7d4a66f62ff5a3547326b7f9a84f1",
+      "rotate-keep.json": "d50e1d46f6269ef22340f0aaa03df1d966d43a3e482f8ec930b19659d755c80a",
+      "product-iterator.json": "0d3a4f8280c0a22a9a3d3a073085e03930b33e971c3abd77cb8bfae4e1b101ea"
+    }
+  },
+  "full_max_calls": 240,
+  "pilot_tasks": [
+    "inherited-cache",
+    "version-index",
+    "rotate-keep"
+  ],
+  "pilot_max_calls": 60
+}

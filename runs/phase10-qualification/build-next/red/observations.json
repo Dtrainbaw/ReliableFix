@@ -1,0 +1,1 @@
+[{"id": "build-only", "exit": 0, "valid": true, "actual": ["2.3.4", "3.1.0", "4.0.0"], "expected": ["2.3.5", "3.2.0", "5.0.0"]}, {"id": "prerelease", "exit": 0, "valid": true, "actual": "2.3.4", "expected": "2.3.4"}, {"id": "release", "exit": 0, "valid": true, "actual": "2.3.5", "expected": "2.3.5"}]

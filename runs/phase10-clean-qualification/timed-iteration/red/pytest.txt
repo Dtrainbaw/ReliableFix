@@ -1,0 +1,36 @@
+FF.                                                                      [100%]
+================================== FAILURES ===================================
+__________________________ test_observation[ttl-add] __________________________
+
+row = {'actual': [1, 2, 3, 9], 'exit': 0, 'expected': [1, 2, 3], 'id': 'ttl-add', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       AssertionError: assert '[1, 2, 3, 9]' == '[1, 2, 3]'
+E         
+E         - [1, 2, 3]
+E         + [1, 2, 3, 9]
+E         ?         +++
+
+..\..\..\..\experiments\phase10-clean\reliablefix\oracle.py:19: AssertionError
+_________________________ test_observation[tlru-add] __________________________
+
+row = {'actual': [1, 2, 3, 9], 'exit': 0, 'expected': [1, 2, 3], 'id': 'tlru-add', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       AssertionError: assert '[1, 2, 3, 9]' == '[1, 2, 3]'
+E         
+E         - [1, 2, 3]
+E         + [1, 2, 3, 9]
+E         ?         +++
+
+..\..\..\..\experiments\phase10-clean\reliablefix\oracle.py:19: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[ttl-add] - AssertionError: assert '[1, 2, 3,...
+FAILED \\.\nul::test_observation[tlru-add] - AssertionError: assert '[1, 2, 3...
+2 failed, 1 passed in 0.25s

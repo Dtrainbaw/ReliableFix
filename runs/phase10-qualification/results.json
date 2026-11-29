@@ -1,0 +1,142 @@
+[
+  {
+    "task": "timed-iteration",
+    "arm": "red",
+    "failed": [
+      "ttl-add",
+      "tlru-add"
+    ],
+    "expected": [
+      "ttl-add",
+      "tlru-add"
+    ],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "08988ac23cb68e11b0d8d942f68674e82c84270534b461993d04b3bb01cd703a"
+  },
+  {
+    "task": "timed-iteration",
+    "arm": "green",
+    "failed": [],
+    "expected": [],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "89423ba92ffd67b5a9192bfb4775ad2f9015269d8ab6e78ab51bac350b561033"
+  },
+  {
+    "task": "inherited-cache",
+    "arm": "red",
+    "failed": [
+      "second-call",
+      "parent-first"
+    ],
+    "expected": [
+      "second-call",
+      "parent-first"
+    ],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "eeb3d6ce8d0fd21ff979a64f39e492699ff33734fe7fd963e0f1ca7224561072"
+  },
+  {
+    "task": "inherited-cache",
+    "arm": "green",
+    "failed": [],
+    "expected": [],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "146239d29b8ddff3d91d0b09d4a2683b35709dfd008c0cf762678fec68f1b7b3"
+  },
+  {
+    "task": "version-index",
+    "arm": "red",
+    "failed": [
+      "slice",
+      "scalar"
+    ],
+    "expected": [
+      "slice",
+      "scalar"
+    ],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "399d71559a64059df9335ff74ac772e15cade4170966821db3a0fc417cf78ea9"
+  },
+  {
+    "task": "version-index",
+    "arm": "green",
+    "failed": [],
+    "expected": [],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "8234c8b0482b8d9f098fb7f86563df853aac4a9db7707a409d0e15047749319b"
+  },
+  {
+    "task": "build-next",
+    "arm": "red",
+    "failed": [
+      "build-only"
+    ],
+    "expected": [
+      "build-only"
+    ],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "c9c2175b52c197262032ed333bb59faaefd375480553bc615ea9df734bbdf3bd"
+  },
+  {
+    "task": "build-next",
+    "arm": "green",
+    "failed": [],
+    "expected": [],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "a3a8d1bdbe0b7ea2002b5b43fcfbdefd4da00eab7511341ce4c5f500c7b549ef"
+  },
+  {
+    "task": "rotate-keep",
+    "arm": "red",
+    "failed": [
+      "one",
+      "two"
+    ],
+    "expected": [
+      "one",
+      "two"
+    ],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "ec8394313d62254c3bf0e99666955c21ba2892d9eff90aa39f0100cf362fc105"
+  },
+  {
+    "task": "rotate-keep",
+    "arm": "green",
+    "failed": [],
+    "expected": [],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "561983b072d76627e64ebe3619b30bd1686af681b09022fe99a42504bad57a6a"
+  },
+  {
+    "task": "product-iterator",
+    "arm": "red",
+    "failed": [
+      "one-shot"
+    ],
+    "expected": [
+      "one-shot"
+    ],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "3a4311f535eaa213024934a967f67dcadaecc99b21170fcab4ddd73319f7dad8"
+  },
+  {
+    "task": "product-iterator",
+    "arm": "green",
+    "failed": [],
+    "expected": [],
+    "cases": 3,
+    "qualified": true,
+    "candidate": "bb78871e9bb6978412ac22eeca78b6fb66335bfaa3ff32516d4ed9ffc86b0d7f"
+  }
+]

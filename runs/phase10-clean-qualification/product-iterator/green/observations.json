@@ -1,0 +1,1 @@
+[{"id": "one-shot", "exit": 0, "valid": true, "actual": 4, "expected": 4}, {"id": "tuple", "exit": 0, "valid": true, "actual": 2, "expected": 2}, {"id": "arity", "exit": 0, "valid": true, "actual": "rejected", "expected": "rejected"}]

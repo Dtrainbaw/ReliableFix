@@ -1,0 +1,25 @@
+{
+  "frozen_checkout": "2346106ba8a4a7b1e63c8869b7dfd9cd1d100369",
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "venv": "D:\\ChatGPT\\Coding-Agent-Lab\\ReliableFix\\experiments\\phase10-venv",
+  "base": "D:\\Python\\anaconda",
+  "packages": [
+    "Pygments==2.21.0",
+    "colorama==0.4.6",
+    "iniconfig==2.3.1",
+    "packaging==26.4",
+    "pip==26.1.2",
+    "pluggy==1.7.0",
+    "pytest==9.0.3"
+  ],
+  "clean_qualification_rows": 12,
+  "both_runs_identical": true,
+  "verified_security_traces": 39,
+  "demo": {
+    "run": "f6f452b6e6854d05a47ac4651b0d55fb",
+    "task": "all-unique-falsey-key",
+    "repair_requests": 4,
+    "state": "succeeded",
+    "events": 55
+  }
+}

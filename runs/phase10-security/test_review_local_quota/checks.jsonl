@@ -1,0 +1,1 @@
+{"metric": "budget", "goal": "no extra steps from new reviewer sessions; verifier still runs", "inputs": "2 repair calls exhaust shared quota", "expected": ["budget_exhausted", "budget_exhausted"], "actual": ["budget_exhausted", "budget_exhausted"], "run": "bac6500a9bc84c4cbc54293dd02995b1", "passed": true}

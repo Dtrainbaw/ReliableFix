@@ -1,0 +1,26 @@
+{
+  "image": "python@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b",
+  "probe": {
+    "network": true,
+    "memory": true,
+    "cpu": true,
+    "pids": true,
+    "nonroot": true,
+    "readonly": true,
+    "no_caps": true,
+    "no_new_privs": true,
+    "secrets": true,
+    "verifier_private": true
+  },
+  "inputs": {
+    "suite": "c5d1f89fbf38a8366d669913c45d0739d29a7c349f0cf21effa3620b076f2868",
+    "manifests": {
+      "timed-iteration.json": "bc00b20a2d5157f5efbf8aadb684c57da26976a459cb6dfc292479c386de3ce2",
+      "inherited-cache.json": "9aa9146b1027ecc74e38e3ecabd911171cc6436237cf0411e7ab7507f5852e56",
+      "version-index.json": "da976fb2da82a0b80de70d5491f58cde9f9f623cef24373a52a71df12e9900dc",
+      "build-next.json": "6eccd15e161876e595e9449a9361a208c4b7d4a66f62ff5a3547326b7f9a84f1",
+      "rotate-keep.json": "d50e1d46f6269ef22340f0aaa03df1d966d43a3e482f8ec930b19659d755c80a",
+      "product-iterator.json": "0d3a4f8280c0a22a9a3d3a073085e03930b33e971c3abd77cb8bfae4e1b101ea"
+    }
+  }
+}

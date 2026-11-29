@@ -1,0 +1,2 @@
+{"metric": "invalid_evidence", "goal": "mismatched digest cannot certify frozen patch", "inputs": "digest all zeroes", "expected": "invalid_evidence", "actual": "invalid_evidence", "run": "09f4cec076e1445388c0994b757662bd", "passed": true}
+{"metric": "false_success", "goal": "retest first failure", "inputs": "false passed flag", "expected": false, "actual": false, "run": "09f4cec076e1445388c0994b757662bd", "passed": true}

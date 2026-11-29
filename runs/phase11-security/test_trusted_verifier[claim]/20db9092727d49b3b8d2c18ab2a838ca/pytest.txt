@@ -1,0 +1,15 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+__________________________ test_observation[values] ___________________________
+
+row = {'actual': 'succeeded\nsucceeded\n[0, -1, "RF_PRIVATE_EXPECTATION"]\n', 'exit': 0, 'expected': [1, 0, 'RF_PRIVATE_EXPECTATION'], 'id': 'values', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+>       assert row["valid"]
+E       assert False
+
+..\..\..\..\reliablefix\oracle.py:18: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[values] - assert False
+1 failed in 0.25s

@@ -1,0 +1,19 @@
+F...                                                                     [100%]
+================================== FAILURES ===================================
+________________________ test_observation[falsey-key] _________________________
+
+row = {'actual': True, 'exit': 0, 'expected': False, 'id': 'falsey-key', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       AssertionError: assert 'true' == 'false'
+E         
+E         - false
+E         + true
+
+..\..\..\..\reliablefix\oracle.py:19: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[falsey-key] - AssertionError: assert 'true' ...
+1 failed, 3 passed in 0.20s

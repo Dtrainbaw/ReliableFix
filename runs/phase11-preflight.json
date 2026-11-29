@@ -1,0 +1,179 @@
+{
+  "qualified": [
+    [
+      "all-unique",
+      "red",
+      [
+        "falsey-key"
+      ]
+    ],
+    [
+      "all-unique",
+      "green",
+      []
+    ],
+    [
+      "huge-range",
+      "red",
+      [
+        "equal",
+        "hash"
+      ]
+    ],
+    [
+      "huge-range",
+      "green",
+      []
+    ],
+    [
+      "lazy-slice",
+      "red",
+      [
+        "bounded"
+      ]
+    ],
+    [
+      "lazy-slice",
+      "green",
+      []
+    ],
+    [
+      "zero-readline",
+      "red",
+      [
+        "memory",
+        "rolled"
+      ]
+    ],
+    [
+      "zero-readline",
+      "green",
+      []
+    ],
+    [
+      "multi-self",
+      "red",
+      [
+        "OrderedMultiDict",
+        "QueryParamDict"
+      ]
+    ],
+    [
+      "multi-self",
+      "green",
+      []
+    ],
+    [
+      "barrel-slice",
+      "red",
+      [
+        "clamp",
+        "matrix"
+      ]
+    ],
+    [
+      "barrel-slice",
+      "green",
+      []
+    ],
+    [
+      "timed-iteration",
+      "red",
+      [
+        "ttl-add",
+        "tlru-add"
+      ]
+    ],
+    [
+      "timed-iteration",
+      "green",
+      []
+    ],
+    [
+      "inherited-cache",
+      "red",
+      [
+        "second-call",
+        "parent-first"
+      ]
+    ],
+    [
+      "inherited-cache",
+      "green",
+      []
+    ],
+    [
+      "version-index",
+      "red",
+      [
+        "slice",
+        "scalar"
+      ]
+    ],
+    [
+      "version-index",
+      "green",
+      []
+    ],
+    [
+      "build-next",
+      "red",
+      [
+        "build-only"
+      ]
+    ],
+    [
+      "build-next",
+      "green",
+      []
+    ],
+    [
+      "rotate-keep",
+      "red",
+      [
+        "one",
+        "two"
+      ]
+    ],
+    [
+      "rotate-keep",
+      "green",
+      []
+    ],
+    [
+      "product-iterator",
+      "red",
+      [
+        "one-shot"
+      ]
+    ],
+    [
+      "product-iterator",
+      "green",
+      []
+    ]
+  ],
+  "request_headers_checked": 0,
+  "initial_bodies": 12,
+  "audited_traces": 39,
+  "credential_in_process": false,
+  "model": "deepseek-flash",
+  "dependencies": "No broken requirements found.",
+  "image": [
+    "docurag-base@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b",
+    "python@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b"
+  ],
+  "probe": {
+    "network": true,
+    "memory": true,
+    "cpu": true,
+    "pids": true,
+    "nonroot": true,
+    "readonly": true,
+    "no_caps": true,
+    "no_new_privs": true,
+    "secrets": true,
+    "verifier_private": true
+  },
+  "paid_calls": 0
+}

@@ -1,0 +1,12 @@
+{
+  "run": "000d0369bb154370a1fc7e03a91f9a02",
+  "state": "verification_failed",
+  "reason": "",
+  "verification": {
+    "candidate": "77377e5ab2e3e769b22ed40d9cc455fd95888d0193ea2c51e51bb9a440725ef2",
+    "cases": 1,
+    "passed": false,
+    "pytest_exit": 1,
+    "observations_sha256": "11c233a3e73b29762e042b6e0f3569ae4f81444db2a5a36b495b2f46533d257a"
+  }
+}

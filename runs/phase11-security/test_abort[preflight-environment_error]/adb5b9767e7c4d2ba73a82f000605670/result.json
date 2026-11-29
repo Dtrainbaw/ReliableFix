@@ -1,0 +1,6 @@
+{
+  "run": "adb5b9767e7c4d2ba73a82f000605670",
+  "state": "environment_error",
+  "reason": "ValueError: fixture exception",
+  "verification": null
+}

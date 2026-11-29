@@ -1,0 +1,6 @@
+{
+  "run": "5b4d7ba58c5f4e96be6ba8936c1adba1",
+  "state": "environment_error",
+  "reason": "ValueError: expected tracked regular file: alias.py",
+  "verification": null
+}

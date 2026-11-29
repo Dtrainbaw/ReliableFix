@@ -1,0 +1,28 @@
+{
+  "id": "product-iterator",
+  "repo": "../../experiments/python-upstream.git",
+  "commit": "aa8c480086052d4c2a64490d3214e67b7c6e674b",
+  "issue": "product_index should accept a one-shot iterator for the product element, as it does for the input pools. Preserve product ordering and validation of element arity.",
+  "files": [
+    "more_itertools/__init__.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "cases": [
+    {
+      "id": "one-shot",
+      "program": "import json\nfrom more_itertools import product_index\nprint(json.dumps(product_index(iter('by'),iter('ab'),iter('xyz'))))",
+      "expected": 4
+    },
+    {
+      "id": "tuple",
+      "program": "import json\nfrom more_itertools import product_index\nprint(json.dumps(product_index(('a','z'),'ab','xyz')))",
+      "expected": 2
+    },
+    {
+      "id": "arity",
+      "program": "import json\nfrom more_itertools import product_index\ntry: product_index(('a',),'ab','xyz')\nexcept ValueError: print(json.dumps('rejected'))",
+      "expected": "rejected"
+    }
+  ]
+}

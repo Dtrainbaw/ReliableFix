@@ -1,0 +1,36 @@
+{
+  "id": "build-next",
+  "repo": "../../experiments/semver-heldout.git",
+  "commit": "a8bb4f89fc010b367d0925dc4da72c883d2d15d3",
+  "issue": "next_version on a release with only build metadata should advance the requested version component. Preserve finalization of pre-releases and ordinary release increments.",
+  "files": [
+    "src/semver/__about__.py",
+    "src/semver/__init__.py",
+    "src/semver/__main__.py",
+    "src/semver/_deprecated.py",
+    "src/semver/_types.py",
+    "src/semver/cli.py",
+    "src/semver/version.py"
+  ],
+  "cases": [
+    {
+      "id": "build-only",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom semver import Version\nprint(json.dumps([str(Version.parse(v).next_version(part)) for v,part in [('2.3.4+g7','patch'),('3.1.0+g7','minor'),('4.0.0+g7','major')]]))",
+      "expected": [
+        "2.3.5",
+        "3.2.0",
+        "5.0.0"
+      ]
+    },
+    {
+      "id": "prerelease",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom semver import Version\nprint(json.dumps(str(Version.parse('2.3.4-rc.1+g7').next_version('patch'))))",
+      "expected": "2.3.4"
+    },
+    {
+      "id": "release",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom semver import Version\nprint(json.dumps(str(Version.parse('2.3.4').next_version('patch'))))",
+      "expected": "2.3.5"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "task": "timed-iteration",
+    "upstream": "https://github.com/tkem/cachetools.git",
+    "base": "5af4208d6c182176b7d620ec04632664ec6e30a2",
+    "fix": "e142483178d6bfe522b54ec4b1ed59c7c48adf68",
+    "red": [
+      "ttl-add",
+      "tlru-add"
+    ],
+    "targets": [
+      "src/cachetools/__init__.py:TTLCache.__iter__",
+      "src/cachetools/__init__.py:TLRUCache.__iter__"
+    ]
+  },
+  {
+    "task": "inherited-cache",
+    "upstream": "https://github.com/tkem/cachetools.git",
+    "base": "aa73a19299432530eb9b1c0f9acecde6ad96c9e0",
+    "fix": "ec0b97b8a43dbd61fa83d702dadd2ff21131bd26",
+    "red": [
+      "second-call",
+      "parent-first"
+    ],
+    "targets": [
+      "src/cachetools/_cachedmethod.py:_DescriptorBase.__get__"
+    ]
+  },
+  {
+    "task": "version-index",
+    "upstream": "https://github.com/python-semver/python-semver.git",
+    "base": "f3c7138120d7f49e190bd7c555c6e7eb155b482d",
+    "fix": "9f6894daaf62d55fc37cece10948e7e1cc3dc369",
+    "red": [
+      "slice",
+      "scalar"
+    ],
+    "targets": [
+      "src/semver/version.py:Version.__getitem__"
+    ]
+  },
+  {
+    "task": "build-next",
+    "upstream": "https://github.com/python-semver/python-semver.git",
+    "base": "a8bb4f89fc010b367d0925dc4da72c883d2d15d3",
+    "fix": "4e09ef0e4c94314731f960d4ce763a2da2e096f1",
+    "red": [
+      "build-only"
+    ],
+    "targets": [
+      "src/semver/version.py:Version.next_version"
+    ]
+  },
+  {
+    "task": "rotate-keep",
+    "upstream": "https://github.com/mahmoud/boltons.git",
+    "base": "fe1ce8bcc4df6f76cba8fbcd1559fa774c34b334",
+    "fix": "1c2db4664d24cea0f3f466772c730a5f78919b36",
+    "red": [
+      "one",
+      "two"
+    ],
+    "targets": [
+      "boltons/fileutils.py:rotate_file"
+    ]
+  },
+  {
+    "task": "product-iterator",
+    "upstream": "https://github.com/more-itertools/more-itertools.git",
+    "base": "aa8c480086052d4c2a64490d3214e67b7c6e674b",
+    "fix": "cf186b5de4797602fef76c3391da2d110b88a954",
+    "red": [
+      "one-shot"
+    ],
+    "targets": [
+      "more_itertools/more.py:product_index"
+    ]
+  }
+]

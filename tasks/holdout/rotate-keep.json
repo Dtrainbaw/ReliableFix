@@ -1,0 +1,60 @@
+{
+  "id": "rotate-keep",
+  "repo": "../../experiments/boltons.git",
+  "commit": "fe1ce8bcc4df6f76cba8fbcd1559fa774c34b334",
+  "issue": "rotate_file loses the oldest requested backup, including the only backup when keep is one. Preserve generation order and existing behavior for missing files.",
+  "files": [
+    "boltons/__init__.py",
+    "boltons/cacheutils.py",
+    "boltons/debugutils.py",
+    "boltons/deprutils.py",
+    "boltons/dictutils.py",
+    "boltons/easterutils.py",
+    "boltons/ecoutils.py",
+    "boltons/excutils.py",
+    "boltons/fileutils.py",
+    "boltons/formatutils.py",
+    "boltons/funcutils.py",
+    "boltons/gcutils.py",
+    "boltons/ioutils.py",
+    "boltons/iterutils.py",
+    "boltons/jsonutils.py",
+    "boltons/listutils.py",
+    "boltons/mathutils.py",
+    "boltons/mboxutils.py",
+    "boltons/namedutils.py",
+    "boltons/pathutils.py",
+    "boltons/queueutils.py",
+    "boltons/setutils.py",
+    "boltons/socketutils.py",
+    "boltons/statsutils.py",
+    "boltons/strutils.py",
+    "boltons/tableutils.py",
+    "boltons/tbutils.py",
+    "boltons/timeutils.py",
+    "boltons/typeutils.py",
+    "boltons/urlutils.py"
+  ],
+  "cases": [
+    {
+      "id": "one",
+      "program": "import json\nfrom pathlib import Path\nfrom boltons.fileutils import rotate_file\np=Path('item.log')\nfor msg in ['a','b','c']:\n    p.write_text(msg); rotate_file(str(p),keep=1)\nprint(json.dumps([f.read_text() for f in sorted(Path('.').glob('item.*.log'))]))",
+      "expected": [
+        "c"
+      ]
+    },
+    {
+      "id": "two",
+      "program": "import json\nfrom pathlib import Path\nfrom boltons.fileutils import rotate_file\np=Path('item.log')\nfor msg in ['a','b','c']:\n    p.write_text(msg); rotate_file(str(p),keep=2)\nprint(json.dumps([f.read_text() for f in sorted(Path('.').glob('item.*.log'))]))",
+      "expected": [
+        "c",
+        "b"
+      ]
+    },
+    {
+      "id": "missing",
+      "program": "import json\nfrom pathlib import Path\nfrom boltons.fileutils import rotate_file\nrotate_file('missing.log',keep=2)\nprint(json.dumps(Path('missing.1.log').exists()))",
+      "expected": false
+    }
+  ]
+}

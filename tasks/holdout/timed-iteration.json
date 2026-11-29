@@ -1,0 +1,40 @@
+{
+  "id": "timed-iteration",
+  "repo": "../../experiments/cachetools-heldout.git",
+  "commit": "5af4208d6c182176b7d620ec04632664ec6e30a2",
+  "issue": "TTLCache and TLRUCache iteration should visit the original live keys once in insertion order when another key is added during traversal. Preserve ordinary expiration behavior.",
+  "files": [
+    "src/cachetools/__init__.py",
+    "src/cachetools/_cached.py",
+    "src/cachetools/_cachedmethod.py",
+    "src/cachetools/_decorator.py",
+    "src/cachetools/_descriptor.py",
+    "src/cachetools/func.py",
+    "src/cachetools/keys.py"
+  ],
+  "cases": [
+    {
+      "id": "ttl-add",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom cachetools import TTLCache\nfrom itertools import islice\ncache=TTLCache(20,20,timer=lambda:0)\ncache.update({1:1,2:2,3:3})\nseen=[]\nfor k in islice(cache,8):\n    seen.append(k)\n    if k==1: cache[9]=9\nprint(json.dumps(seen))",
+      "expected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "tlru-add",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom cachetools import TLRUCache\nfrom itertools import islice\ncache=TLRUCache(20,lambda k,v,t:t+20,timer=lambda:0)\ncache.update({1:1,2:2,3:3})\nseen=[]\nfor k in islice(cache,8):\n    seen.append(k)\n    if k==1: cache[9]=9\nprint(json.dumps(seen))",
+      "expected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "expiry",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom cachetools import TTLCache\nnow=[0]\nc=TTLCache(2,3,timer=lambda:now[0]); c['a']=1\nnow[0]=4\nprint(json.dumps(list(c)))",
+      "expected": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "run": "f8b60a3594d54e4490fb4b9c915569d6",
+  "state": "succeeded",
+  "reason": "",
+  "verification": {
+    "candidate": "1b2970723d209445ff4a2245d916627be1d04feeb45cdfe85d8316afc96a9740",
+    "cases": 1,
+    "passed": true,
+    "pytest_exit": 0,
+    "observations_sha256": "ea523701a85ffb92620586c27fb1494aea9865624b6e9770b2ff5ae42286dc5c"
+  }
+}

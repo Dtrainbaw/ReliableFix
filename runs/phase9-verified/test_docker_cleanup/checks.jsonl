@@ -1,0 +1,5 @@
+{"metric": "isolation", "goal": "kernel checks in pinned container", "inputs": "Docker.probe", "expected": true, "actual": true, "run": null, "passed": true}
+{"metric": "isolation", "goal": "host fixture file is not mounted", "inputs": "host-only-marker", "expected": [0, "False"], "actual": [0, "False"], "run": null, "passed": true}
+{"metric": "cleanup", "goal": "remove container after excessive output", "inputs": "100000 characters", "expected": [], "actual": [], "run": null, "passed": true}
+{"metric": "cleanup", "goal": "cancel a started container", "inputs": ["rf-ba1566f462ff4a578ab3a3647d5d6e93"], "expected": [], "actual": [], "run": null, "passed": true}
+{"metric": "cleanup", "goal": "candidate timeout cleanup", "inputs": "non-returning fixture", "expected": [], "actual": [], "run": "e8ac18831f9040adacac395aa2d7c9d2", "passed": true}

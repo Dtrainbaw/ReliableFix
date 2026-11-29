@@ -1,0 +1,9 @@
+{
+  "run": "c8331ded904e458f84a492eb02d73537",
+  "state": "succeeded",
+  "reason": "",
+  "verification": {
+    "candidate": "0000000000000000000000000000000000000000000000000000000000000000",
+    "passed": true
+  }
+}

@@ -1,0 +1,1 @@
+{"metric": "positive", "goal": "only an independently accepted nonempty change succeeds", "inputs": [{"tool": "replace", "path": "public.py", "old": "return x", "new": "return x + 1"}, {"tool": "submit"}], "expected": "succeeded", "actual": "succeeded", "run": "320f4d2d1f1949c8b4673633fd0f85a8", "passed": true}

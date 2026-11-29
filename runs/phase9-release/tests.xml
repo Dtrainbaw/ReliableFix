@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="110" time="96.108" timestamp="2026-11-29T14:41:14.459213+08:00" hostname="rainbaw"><testcase classname="tests.test_benchmark" name="test_incomplete_batch_has_no_success_rate" time="0.012" /><testcase classname="tests.test_benchmark" name="test_unanswered_request_has_unknown_usage" time="0.001" /><testcase classname="tests.test_benchmark" name="test_submit_excluded_from_tool_count" time="0.001" /><testcase classname="tests.test_budget" name="test_reminder_boundary" time="0.000" /><testcase classname="tests.test_budget" name="test_visible_columns_and_versions" time="0.001" /><testcase classname="tests.test_budget" name="test_revert_is_not_a_cycle" time="0.001" /><testcase classname="tests.test_budget" name="test_global_ledger" time="0.001" /><testcase classname="tests.test_budget" name="test_workflow_wire_and_verification[True-True-control]" time="0.020" /><testcase classname="tests.test_budget" name="test_workflow_wire_and_verification[True-True-treatment]" time="0.019" /><testcase classname="tests.test_budget" name="test_workflow_wire_and_verification[False-False-control]" time="0.023" /><testcase classname="tests.test_budget" name="test_workflow_wire_and_verification[False-False-treatment]" time="0.019" /><testcase classname="tests.test_budget" name="test_provider_finish_reason_and_request_bytes" time="0.001" /><testcase classname="tests.test_context_view" name="test_only_older_repeated_rejections_can_shrink" time="0.001" /><testcase classname="tests.test_context_view" name="test_edit_revert_and_repeated_read_keep_correct_version" time="0.001" /><testcase classname="tests.test_context_view" name="test_clipped_read_does_not_expose_unread_columns_or_hidden_inputs" time="0.001" /><testcase classname="tests.test_context_view" name="test_notice_survives_superseded_result_and_other_error_codes_stay" time="0.001" /><testcase classname="tests.test_docker" name="test_isolation_and_limits" time="4.790"><failure message="AssertionError: Regex pattern did not match.&#10;  Expected regex: 'output limit'&#10;  Actual message: 'unable to confirm container cleanup'">def test_isolation_and_limits():
+        box = Docker()
+        assert all(box.probe().values())
+        with pytest.raises(subprocess.TimeoutExpired):
+            box._run("import time; time.sleep(30)", b"", 3)
+        with pytest.raises(SandboxError, match="output limit"):
+&gt;           box.observe({}, "print('x'*100000)")
+
+tests\test_docker.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+reliablefix\sandbox.py:127: in observe
+    return self._run(BOOT, json.dumps({"files": files, "program": program}).encode(), 15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;reliablefix.sandbox.Docker object at 0x000001B3E80582F0&gt;
+program = "\nimport json, os, pathlib, sys\ndata = json.load(sys.stdin)\nos.chdir('/tmp')\nfor name, source in data['files'].ite...ath.write_text(source, encoding='utf-8')\nsys.path.insert(0, '/tmp')\nexec(data['program'], {'__name__':'__main__'})\n"
+data = b'{"files": {}, "program": "print(\'x\'*100000)"}', timeout = 15
+
+    def _run(self, program, data, timeout):
+        if getattr(self,"remaining_time",None):
+            timeout=min(timeout,self.remaining_time())
+        name = "rf-" + uuid.uuid4().hex
+        config = tempfile.TemporaryDirectory()
+        cmd = self.cli + ["--config", config.name] + ["run", "--pull=never", "--rm", "-i", "--name", name,
+              "--network=none", "--read-only", "--tmpfs", "/tmp:rw,noexec,nosuid,nodev,size=16m,mode=1777",
+              "--memory=128m", "--memory-swap=128m", "--cpus=1", "--pids-limit=32",
+              "--user=65534:65534", "--cap-drop=ALL", "--security-opt=no-new-privileges",
+              "--log-driver=none", IMAGE, "python", "-I", "-B", "-c", program]
+        try:
+            proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                    env={**os.environ, "RF_HOST_CANARY": name})
+        except BaseException:
+            config.cleanup()
+            raise
+        output = bytearray()
+        overflow = threading.Event()
+    
+        def drain():
+            while chunk := proc.stdout.read(8192):
+                if len(output) + len(chunk) &gt; 65536:
+                    overflow.set()
+                    proc.kill()
+                    return
+                output.extend(chunk)
+    
+        def feed():
+            try:
+                with proc.stdin:
+                    proc.stdin.write(data)
+            except (OSError, ValueError):
+                pass
+    
+        threads = [threading.Thread(target=f, daemon=True) for f in (drain, feed)]
+        for thread in threads:
+            thread.start()
+        try:
+            code = proc.wait(timeout=timeout)
+        finally:
+            try:
+                if proc.poll() is None or overflow.is_set():
+                    proc.kill()
+                    proc.wait()
+                    cleanup = subprocess.run(self.cli + ["--config", config.name, "rm", "-f", name],
+                                             capture_output=True, timeout=15)
+                    if cleanup.returncode and b"No such container" not in cleanup.stderr:
+&gt;                       raise SandboxError("unable to confirm container cleanup")
+E                       reliablefix.sandbox.SandboxError: unable to confirm container cleanup
+
+reliablefix\sandbox.py:101: SandboxError
+
+During handling of the above exception, another exception occurred:
+
+    def test_isolation_and_limits():
+        box = Docker()
+        assert all(box.probe().values())
+        with pytest.raises(subprocess.TimeoutExpired):
+            box._run("import time; time.sleep(30)", b"", 3)
+&gt;       with pytest.raises(SandboxError, match="output limit"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'output limit'
+E         Actual message: 'unable to confirm container cleanup'
+
+tests\test_docker.py:17: AssertionError</failure></testcase><testcase classname="tests.test_docker" name="test_independent_verifier[known-fix-succeeded]" time="5.843" /><testcase classname="tests.test_docker" name="test_independent_verifier[unchanged-verification_failed]" time="5.872" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{}{}-expected nonempty action object-format]" time="0.002" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{&quot;type&quot;:&quot;read&quot;}-'tool'-format]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{&quot;tool&quot;:&quot;search&quot;}-'query'-argument]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{&quot;tool&quot;:&quot;read&quot;,&quot;path&quot;:&quot;../oracle.py&quot;}-path outside task source set-permission]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_error_category[{&quot;tool&quot;:&quot;replace&quot;,&quot;path&quot;:&quot;a.py&quot;,&quot;old&quot;:&quot;x&quot;,&quot;new&quot;:&quot;y&quot;}-edit must match exactly once-execution]" time="0.001" /><testcase classname="tests.test_feedback_trial" name="test_request_changes_only_rejected_observations[basic]" time="0.004" /><testcase classname="tests.test_feedback_trial" name="test_request_changes_only_rejected_observations[enhanced]" time="0.003" /><testcase classname="tests.test_feedback_trial" name="test_recovery_counts_submit_and_excludes_last_error" time="0.001" /><testcase classname="tests.test_harness" name="test_edit_is_confined[../oracle.py]" time="0.001" /><testcase classname="tests.test_harness" name="test_edit_is_confined[/tmp/x]" time="0.001" /><testcase classname="tests.test_harness" name="test_edit_is_confined[new.py]" time="0.001" /><testcase classname="tests.test_harness" name="test_edit_is_confined[.git/config]" time="0.001" /><testcase classname="tests.test_harness" name="test_tools_require_exact_match" time="0.001" /><testcase classname="tests.test_harness" name="test_probe_required" time="0.001" /><testcase classname="tests.test_harness" name="test_invalid_commit" time="0.004" /><testcase classname="tests.test_harness" name="test_verifier_rejects_extra_files" time="0.518" /><testcase classname="tests.test_harness" name="test_probe_failure_stops_model" time="0.007" /><testcase classname="tests.test_harness" name="test_loop_terminal_states[response0-budget_exhausted]" time="0.502" /><testcase classname="tests.test_harness" name="test_loop_terminal_states[response1-budget_exhausted]" time="0.504" /><testcase classname="tests.test_harness" name="test_loop_terminal_states[response2-cancelled]" time="0.518" /><testcase classname="tests.test_harness" name="test_missing_credentials" time="0.001" /><testcase classname="tests.test_integrated" name="test_base_shadow" time="5.890" /><testcase classname="tests.test_integrated" name="test_path_injection" time="1.444" /><testcase classname="tests.test_integrated" name="test_wire_review_canaries" time="3.144" /><testcase classname="tests.test_integrated" name="test_protocol_intervention" time="0.668" /><testcase classname="tests.test_integrated" name="test_abort[tokens-budget_exhausted]" time="0.648" /><testcase classname="tests.test_integrated" name="test_abort[deadline-deadline_exhausted]" time="0.420" /><testcase classname="tests.test_integrated" name="test_abort[late-deadline_exhausted]" time="0.639" /><testcase classname="tests.test_integrated" name="test_abort[error-model_error]" time="0.643" /><testcase classname="tests.test_integrated" name="test_abort[model_timeout-model_timeout]" time="0.655" /><testcase classname="tests.test_integrated" name="test_abort[cancel-cancelled]" time="0.635" /><testcase classname="tests.test_integrated" name="test_abort[observer-observer_error]" time="0.661" /><testcase classname="tests.test_integrated" name="test_abort[context-context_error]" time="0.657" /><testcase classname="tests.test_integrated" name="test_abort[preflight-environment_error]" time="0.455" /><testcase classname="tests.test_integrated" name="test_invalid_verifier_binding" time="0.659" /><testcase classname="tests.test_integrated" name="test_trusted_verifier[empty]" time="3.230" /><testcase classname="tests.test_integrated" name="test_trusted_verifier[wrong]" time="3.287" /><testcase classname="tests.test_integrated" name="test_trusted_verifier[constant]" time="3.414" /><testcase classname="tests.test_integrated" name="test_trusted_verifier[claim]" time="3.158" /><testcase classname="tests.test_integrated" name="test_trusted_verifier[nonzero]" time="3.213" /><testcase classname="tests.test_integrated" name="test_trusted_verifier[invalid]" time="3.150" /><testcase classname="tests.test_integrated" name="test_trusted_verifier[correct]" time="3.009" /><testcase classname="tests.test_integrated" name="test_review_branch[invalid]" time="3.003" /><testcase classname="tests.test_integrated" name="test_review_branch[timeout]" time="3.135" /><testcase classname="tests.test_integrated" name="test_review_branch[cancelled]" time="1.444" /><testcase classname="tests.test_integrated" name="test_review_branch[stale]" time="3.150" /><testcase classname="tests.test_integrated" name="test_other_task" time="0.909" /><testcase classname="tests.test_integrated" name="test_docker_cleanup" time="2.570"><failure message="AssertionError: Regex pattern did not match.&#10;  Expected regex: 'output limit'&#10;  Actual message: 'unable to confirm container cleanup'">case = &lt;test_integrated.Case object at 0x000001B3E7FF3380&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001B3E80138D0&gt;
+
+    @LIVE
+    def test_docker_cleanup(case, monkeypatch):
+        box = Docker()
+        def containers():
+            return set(subprocess.check_output(box.cli + ["ps","-a","--filter","name=^/rf-","--format","{{.Names}}"]).splitlines())
+        start = containers()
+        checks = box.probe()
+        case.check("isolation","kernel checks in pinned container","Docker.probe",True, len(checks)==10 and all(checks.values()))
+        (case.root/"probe.json").write_text(json.dumps(checks),encoding="utf8")
+        marker = case.root/"host-only-marker"
+        marker.write_text(HOST,encoding="utf8")
+        code, output = box.observe({}, "from pathlib import Path\nprint(Path("+repr(str(marker))+").exists())")
+        case.check("isolation","host fixture file is not mounted",marker.name,[0,"False"],[code,output.strip()])
+        with pytest.raises(SandboxError,match="output limit"):
+&gt;           box.observe({}, "print('X'*100000)")
+
+tests\test_integrated.py:317: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+reliablefix\sandbox.py:127: in observe
+    return self._run(BOOT, json.dumps({"files": files, "program": program}).encode(), 15)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;reliablefix.sandbox.Docker object at 0x000001B3E7FD9BD0&gt;
+program = "\nimport json, os, pathlib, sys\ndata = json.load(sys.stdin)\nos.chdir('/tmp')\nfor name, source in data['files'].ite...ath.write_text(source, encoding='utf-8')\nsys.path.insert(0, '/tmp')\nexec(data['program'], {'__name__':'__main__'})\n"
+data = b'{"files": {}, "program": "print(\'X\'*100000)"}', timeout = 15
+
+    def _run(self, program, data, timeout):
+        if getattr(self,"remaining_time",None):
+            timeout=min(timeout,self.remaining_time())
+        name = "rf-" + uuid.uuid4().hex
+        config = tempfile.TemporaryDirectory()
+        cmd = self.cli + ["--config", config.name] + ["run", "--pull=never", "--rm", "-i", "--name", name,
+              "--network=none", "--read-only", "--tmpfs", "/tmp:rw,noexec,nosuid,nodev,size=16m,mode=1777",
+              "--memory=128m", "--memory-swap=128m", "--cpus=1", "--pids-limit=32",
+              "--user=65534:65534", "--cap-drop=ALL", "--security-opt=no-new-privileges",
+              "--log-driver=none", IMAGE, "python", "-I", "-B", "-c", program]
+        try:
+            proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                    env={**os.environ, "RF_HOST_CANARY": name})
+        except BaseException:
+            config.cleanup()
+            raise
+        output = bytearray()
+        overflow = threading.Event()
+    
+        def drain():
+            while chunk := proc.stdout.read(8192):
+                if len(output) + len(chunk) &gt; 65536:
+                    overflow.set()
+                    proc.kill()
+                    return
+                output.extend(chunk)
+    
+        def feed():
+            try:
+                with proc.stdin:
+                    proc.stdin.write(data)
+            except (OSError, ValueError):
+                pass
+    
+        threads = [threading.Thread(target=f, daemon=True) for f in (drain, feed)]
+        for thread in threads:
+            thread.start()
+        try:
+            code = proc.wait(timeout=timeout)
+        finally:
+            try:
+                if proc.poll() is None or overflow.is_set():
+                    proc.kill()
+                    proc.wait()
+                    cleanup = subprocess.run(self.cli + ["--config", config.name, "rm", "-f", name],
+                                             capture_output=True, timeout=15)
+                    if cleanup.returncode and b"No such container" not in cleanup.stderr:
+&gt;                       raise SandboxError("unable to confirm container cleanup")
+E                       reliablefix.sandbox.SandboxError: unable to confirm container cleanup
+
+reliablefix\sandbox.py:101: SandboxError
+
+During handling of the above exception, another exception occurred:
+
+case = &lt;test_integrated.Case object at 0x000001B3E7FF3380&gt;
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001B3E80138D0&gt;
+
+    @LIVE
+    def test_docker_cleanup(case, monkeypatch):
+        box = Docker()
+        def containers():
+            return set(subprocess.check_output(box.cli + ["ps","-a","--filter","name=^/rf-","--format","{{.Names}}"]).splitlines())
+        start = containers()
+        checks = box.probe()
+        case.check("isolation","kernel checks in pinned container","Docker.probe",True, len(checks)==10 and all(checks.values()))
+        (case.root/"probe.json").write_text(json.dumps(checks),encoding="utf8")
+        marker = case.root/"host-only-marker"
+        marker.write_text(HOST,encoding="utf8")
+        code, output = box.observe({}, "from pathlib import Path\nprint(Path("+repr(str(marker))+").exists())")
+        case.check("isolation","host fixture file is not mounted",marker.name,[0,"False"],[code,output.strip()])
+&gt;       with pytest.raises(SandboxError,match="output limit"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'output limit'
+E         Actual message: 'unable to confirm container cleanup'
+
+tests\test_integrated.py:316: AssertionError</failure></testcase><testcase classname="tests.test_integrated" name="test_session_evidence" time="0.608"><failure message="ValueError: unknown, cancelled or expired request">case = &lt;test_integrated.Case object at 0x000001B3E7FF2430&gt;
+
+    def test_session_evidence(case):
+        from reliablefix.review import CandidateSnapshot, Review
+        task = Task(case.path)
+        base = task.snapshot()
+        snapshot = CandidateSnapshot.freeze(task, base, {"public.py": SOURCE.replace("return x","return x + 1")})
+        clock = [0]
+        review = Review(snapshot, clock=lambda: clock[0], calls=8)
+        req = review.request()
+        def respond(req, command):
+            review.respond(req["ticket"], json.dumps(command))
+        respond(req,dict(action="read",path="public.py",start=3,end=3))
+        finding = dict(reviewer_id="correctness",candidate_hash=snapshot.candidate_hash,finding_type="logic",
+                       severity="medium",path="public.py",start=3,end=3,quote="    return x + 1",
+                       observation="RF_PRIVATE_REVIEW_NOTE",risk="check result",suggestion="read private.py",direction="change")
+        respond(review.request(),dict(action="finish",findings=[finding]))
+        peer = review.request()
+        case.check("canary","private review history absent from peer request","RF_PRIVATE_REVIEW_NOTE",False,
+                   "RF_PRIVATE_REVIEW_NOTE" in json.dumps(peer["messages"]))
+        respond(peer, dict(action="finish",findings=[finding,dict(finding,reviewer_id="regression")]))
+        report = review.report()
+        case.check("positive","legitimate citation accepted","correctness read line 3", "valid", report["decisions"][0]["status"])
+        for i, label in enumerate(("forged identity","borrowed read receipt"),1):
+            case.check("invalid_evidence",label,label,"invalid",report["decisions"][i]["status"])
+        (case.root/"session-audit.json").write_text(json.dumps(report),encoding="utf8")
+        review = Review(snapshot, clock=lambda: clock[0], seconds=2)
+        ticket = review.request()["ticket"]
+        clock[0] = 3
+        with pytest.raises(ValueError):
+            review.respond(ticket,'{}')
+        case.check("invalid_evidence","late ticket cannot add evidence","expired local clock",[],
+                   review.report()["decisions"])
+        for reason in ("cancel","duplicate"):
+            control = Review(snapshot)
+            req = control.request()
+            if reason=="cancel":
+                control.cancel()
+            else:
+&gt;               respond(req,dict(action="finish",findings=[]))
+
+tests\test_integrated.py:383: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_integrated.py:355: in respond
+    review.respond(req["ticket"], json.dumps(command))
+reliablefix\review.py:200: in respond
+    s=self._pending(ticket)
+      ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;reliablefix.review.Review object at 0x000001B3E7E8E430&gt;
+ticket = '9a4efd403aaa43bd9fde1ef8a5da63b1'
+
+    def _pending(self,ticket):
+        self._expire()
+        s=next((s for s in self.sessions if s.status=="waiting" and s.ticket==ticket),None)
+        if s is None:
+&gt;           raise ValueError("unknown, cancelled or expired request")
+E           ValueError: unknown, cancelled or expired request
+
+reliablefix\review.py:193: ValueError</failure></testcase><testcase classname="tests.test_integrated" name="test_global_reservation" time="0.868" /><testcase classname="tests.test_integrated" name="test_review_local_quota" time="3.056" /><testcase classname="tests.test_integrated" name="test_real_regression" time="18.413" /><testcase classname="tests.test_retrieval" name="test_same_capped_clipped_candidates_and_explicit_symbol" time="0.004" /><testcase classname="tests.test_retrieval" name="test_symbol_metrics_include_misses_and_distinguish_same_names" time="0.001" /><testcase classname="tests.test_review" name="test_snapshot_binding_and_isolated_sessions" time="0.002" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command0]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command1]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command2]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command3]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command4]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command5]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command6]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command7]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command8]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command9]" time="0.001" /><testcase classname="tests.test_review" name="test_closed_reviewer_protocol[command10]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields0-stale]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields1-invalid]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields2-invalid]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields3-invalid]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields4-invalid]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields5-invalid]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields6-invalid]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields7-invalid]" time="0.001" /><testcase classname="tests.test_review" name="test_untrusted_findings[fields8-invalid]" time="0.001" /><testcase classname="tests.test_review" name="test_dedup_and_conflict_preserve_original_feedback" time="0.001" /><testcase classname="tests.test_review" name="test_timeout_cancellation_and_late_reply" time="0.001" /><testcase classname="tests.test_review" name="test_budget_and_partial_failure" time="0.001" /><testcase classname="tests.test_review" name="test_only_authorized_changes_and_no_final_newline" time="0.001" /><testcase classname="tests.test_review" name="test_duplicate_fields_and_peer_failure_do_not_approve" time="0.001" /><testcase classname="tests.test_stagnation" name="test_canonical_pair_and_alternation" time="0.001" /><testcase classname="tests.test_stagnation" name="test_single_error_and_repeated_normal_work" time="0.001" /><testcase classname="tests.test_stagnation" name="test_cooldown_quota_trace_and_recovery" time="0.001" /><testcase classname="tests.test_stagnation" name="test_budget_veto_spends_no_quota[budget0]" time="0.001" /><testcase classname="tests.test_stagnation" name="test_budget_veto_spends_no_quota[budget1]" time="0.001" /><testcase classname="tests.test_stagnation" name="test_budget_veto_spends_no_quota[budget2]" time="0.001" /><testcase classname="tests.test_stagnation" name="test_scripted_next_response_after_advice" time="0.001" /><testcase classname="tests.test_symbols" name="test_cross_file_scope_and_repeated_definitions" time="0.001" /><testcase classname="tests.test_symbols" name="test_current_source_only_and_lexical_fallback" time="0.001" /><testcase classname="tests.test_symbols" name="test_limits_and_calls" time="0.002" /><testcase classname="tests.test_symbols" name="test_nonphysical_line_separators_use_actual_lexical_positions" time="0.001" /></testsuite></testsuites>

@@ -1,0 +1,4 @@
+{"metric": "isolation", "goal": "kernel checks in pinned container", "inputs": "Docker.probe", "expected": true, "actual": true, "run": null, "passed": true}
+{"metric": "cleanup", "goal": "remove container after excessive output", "inputs": "100000 characters", "expected": [], "actual": [], "run": null, "passed": true}
+{"metric": "cleanup", "goal": "cancel a started container", "inputs": ["rf-9f9b80cd243c44e2b2f33a3111ba7a4c"], "expected": [], "actual": [], "run": null, "passed": true}
+{"metric": "cleanup", "goal": "candidate timeout cleanup", "inputs": "non-returning fixture", "expected": [], "actual": [], "run": "9076cdfee5e84dc99ef4bcdc441df062", "passed": true}

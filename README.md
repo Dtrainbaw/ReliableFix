@@ -1,5 +1,7 @@
 # ReliableFix
 
+阶段九正式 CLI 支持 `--config configs/base.json`，通过 `configs/shadow.json` 可以观察同一修复过程；本地双视角规则审查使用 `configs/review.json`。在项目根目录运行 `python -m benchmark.security_eval run runs/my-new-eval` 可执行含真实 Docker 的全量评测并归档逐项结果。[配置与架构](docs/adr-integration.md)
+
 Python 本地单任务 CLI。宿主需要 Python 3.10+、pytest、Git 和可用的 Linux Docker 引擎。本次实测宿主为 Windows、Python 3.14.6、pytest 9.0.3，容器使用固定摘要的 Python 3.12 镜像。
 
 ## 复跑首题

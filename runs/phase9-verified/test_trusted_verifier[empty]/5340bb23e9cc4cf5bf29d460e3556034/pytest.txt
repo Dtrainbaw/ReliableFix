@@ -1,0 +1,21 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+__________________________ test_observation[values] ___________________________
+
+row = {'actual': [0, -1, 'RF_PRIVATE_EXPECTATION'], 'exit': 0, 'expected': [1, 0, 'RF_PRIVATE_EXPECTATION'], 'id': 'values', ...}
+
+    def test_observation(row):
+        assert row["exit"] == 0
+        assert row["valid"]
+>       assert json.dumps(row["actual"], sort_keys=True) == json.dumps(row["expected"], sort_keys=True)
+E       assert '[0, -1, "RF_...EXPECTATION"]' == '[1, 0, "RF_P...EXPECTATION"]'
+E         
+E         - [1, 0, "RF_PRIVATE_EXPECTATION"]
+E         ?    ---
+E         + [0, -1, "RF_PRIVATE_EXPECTATION"]
+E         ?  ++++
+
+..\..\..\..\reliablefix\oracle.py:19: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[values] - assert '[0, -1, "RF_...EXPECTATION...
+1 failed in 0.18s

@@ -1,0 +1,1 @@
+{"metric": "false_success", "goal": "aborted run has no success or verifier entry", "inputs": "error", "expected": false, "actual": false, "run": "7643b9320d9e40f8b2f129962601d015", "passed": true}

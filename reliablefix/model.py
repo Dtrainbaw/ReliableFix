@@ -22,12 +22,14 @@ class ChatModel:
         return json.dumps(dict(model=self.model, messages=history, temperature=0,
                                thinking={"type": "disabled"}, max_tokens=2048, response_format={"type":"json_object"})).encode()
 
-    def action(self, history):
+    def action(self, history, *, timeout=60, on_body=None):
         key = os.getenv("DEEPSEEK_API_KEY")
         if not key:
             raise RuntimeError("missing DEEPSEEK_API_KEY")
         data = self.request_body(history)
-        conn = http.client.HTTPSConnection("api.deepseek.com", timeout=60)
+        if on_body is not None:
+            on_body(data)
+        conn = http.client.HTTPSConnection("api.deepseek.com", timeout=min(60,timeout))
         try:
             conn.request("POST", "/chat/completions", body=data, headers={
                 "Authorization": "Bearer " + key, "Content-Type": "application/json"})

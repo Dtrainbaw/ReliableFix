@@ -1,0 +1,24 @@
+.F.F                                                                     [100%]
+================================== FAILURES ===================================
+__________________________ test_observation[no-key] ___________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 3, in...^^^^^^^^\nTypeError: \'NoneType\' object is not callable\n', 'exit': 1, 'expected': [True, False], 'id': 'no-key', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\..\reliablefix\oracle.py:17: AssertionError
+________________________ test_observation[unhashable] _________________________
+
+row = {'actual': 'Traceback (most recent call last):\n  File "<string>", line 10, in <module>\n  File "<string>", line 3, in...^^^^\nTypeError: \'NoneType\' object is not callable\n', 'exit': 1, 'expected': [True, False], 'id': 'unhashable', ...}
+
+    def test_observation(row):
+>       assert row["exit"] == 0
+E       assert 1 == 0
+
+..\..\..\..\reliablefix\oracle.py:17: AssertionError
+=========================== short test summary info ===========================
+FAILED \\.\nul::test_observation[no-key] - assert 1 == 0
+FAILED \\.\nul::test_observation[unhashable] - assert 1 == 0
+2 failed, 2 passed in 0.19s

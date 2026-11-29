@@ -7,12 +7,13 @@ import uuid
 from pathlib import Path
 
 from .core import Task, Workspace, digest
+from .config import Config, StopRun
 from .model import Actions, ChatModel, RULES
 from .sandbox import Docker, IMAGE
-from .verifier import verify
+from .verifier import evidence_matches, verify
 
 
-def run(path, model, steps, root, sandbox, before_request=None, search_order=None):
+def run(path, model, steps, root, sandbox, before_request=None, search_order=None, *, config=None, reviewer=None):
     run_id = uuid.uuid4().hex
     directory = (root / run_id).resolve()
     directory.mkdir(parents=True)
@@ -29,19 +30,46 @@ def run(path, model, steps, root, sandbox, before_request=None, search_order=Non
     first_edit = None
     verifier_entered = False
     workspace = None
+    runtime = None
+    phase = "initialize"
+    task_id = None
+    previous_timeout = getattr(sandbox,"remaining_time",None) if isinstance(sandbox,Docker) else None
     try:
-        code_id = {p.name: digest(p.read_bytes()) for p in Path(__file__).parent.glob("*.py")}
+        if config is not None:
+            from .runtime import Runtime
+            kwargs={"reviewer":reviewer} if reviewer is not None else {}
+            runtime=Runtime(config,started,event,directory,**kwargs)
+            steps=min(config.steps,config.repair_steps)
+            if isinstance(sandbox,Docker):
+                sandbox.remaining_time=runtime.remaining
+        package = Path(__file__).parent
+        code_id = {p.name: digest(p.read_bytes()) for p in package.glob("*.py")}
+        if runtime:
+            for p in sorted((package.parent / "benchmark").glob("*.py")):
+                code_id["benchmark/" + p.name] = digest(p.read_bytes())
         event("run.start", backend=model.name, model=model.model, budget=steps, image=IMAGE,
               implementation=code_id)
         task = Task(path)
+        task_id=task.name
         (directory / "task.json").write_bytes(path.read_bytes())
         event("task.loaded", task=task.name, commit=task.commit, manifest=digest(path.read_bytes()))
+        phase="preflight"
+        if runtime:
+            runtime.remaining()
         checks = sandbox.probe()
         event("sandbox.ready", checks=checks)
-        workspace = Workspace(task.snapshot())
+        phase="snapshot"
+        workspace_type=Workspace
+        if runtime and config.retrieval=="ast":
+            from .symbols import SymbolWorkspace
+            workspace_type=SymbolWorkspace
+        workspace = workspace_type(task.snapshot())
+        if runtime:
+            runtime.attach(task,workspace)
         history = [dict(role="system", content=RULES),
                    dict(role="user", content=task.issue + "\nFiles: " + ", ".join(task.paths))]
         for step in range(1, steps + 1):
+            phase="repair"
             remaining = steps-step+1
             has_candidate = bool(workspace.freeze())
             if before_request is not None:
@@ -51,7 +79,7 @@ def run(path, model, steps, root, sandbox, before_request=None, search_order=Non
                           has_candidate=has_candidate, content=notice)
             event("model.request", step=step, remaining_before=remaining, has_candidate=has_candidate,
                   messages_sha256=digest(json.dumps(history).encode()))
-            raw, usage = model.action(history)
+            raw, usage = runtime.action(step,model,history) if runtime else model.action(history)
             finish = getattr(model, "finish_reason", None)
             event("model.response", step=step, action=raw, usage=usage, remaining_after=remaining-1,
                   finish_reason=finish if isinstance(finish, str) else None)
@@ -69,9 +97,23 @@ def run(path, model, steps, root, sandbox, before_request=None, search_order=Non
                       remaining_after=remaining-1)
                 changes = workspace.freeze()
                 (directory / "candidate.diff").write_bytes(workspace.diff().encode())
+                from .review import CandidateSnapshot
+                snapshot=CandidateSnapshot.freeze(task,workspace.base,changes)
+                event("candidate.frozen",step=step,patch=snapshot.patch_hash,candidate=snapshot.candidate_hash)
+                if runtime:
+                    phase="review"
+                    runtime.review(snapshot)
+                    runtime.remaining()
+                phase="verification"
                 verifier_entered = True
                 event("verification.start", step=step)
-                evidence = verify(task, changes, sandbox, directory, event)
+                kwargs={"remaining_time":runtime.remaining} if runtime else {}
+                evidence = verify(task, changes, sandbox, directory, event,**kwargs)
+                if runtime:
+                    runtime.remaining()
+                if runtime or evidence["passed"]:
+                    if not evidence_matches(task, snapshot.patch_hash, evidence, directory):
+                        raise StopRun("invalid_evidence","candidate or verification evidence mismatch")
                 state = "succeeded" if evidence["passed"] and changes else "verification_failed"
                 break
             target = action.get("path")
@@ -98,14 +140,28 @@ def run(path, model, steps, root, sandbox, before_request=None, search_order=Non
                   rejection=observation.get("tool_error") if isinstance(observation, dict) else None,
                   changed=changed, first_edit=first_edit, has_candidate=bool(workspace.freeze()),
                   remaining_after=remaining-1)
+            if runtime:
+                if config.retrieval=="ast" and action.get("tool")=="search" and isinstance(observation,list):
+                    event("search.recall",step=step,audit=workspace.last_search)
+                runtime.observe(step,raw,observation,workspace,action)
             history.append(dict(role="user", content=json.dumps(observation)))
+    except StopRun as error:
+        state,reason=error.state,str(error)
     except subprocess.TimeoutExpired as error:
         state, reason = "timeout", f"subprocess exceeded {error.timeout} seconds"
+        if runtime and time.monotonic()>=runtime.budget.deadline:
+            state="deadline_exhausted"
     except KeyboardInterrupt:
         state = "cancelled"
     except Exception as error:
         state, reason = "environment_error", f"{type(error).__name__}: {error}"
-    event("run.end", state=state, reason=reason, verification=evidence, first_edit=first_edit,
+    finally:
+        if runtime and isinstance(sandbox,Docker):
+            sandbox.remaining_time=previous_timeout
+        if runtime:
+            from dataclasses import asdict
+            event("budget.final",ledger=asdict(runtime.budget))
+    event("run.end", state=state, reason=reason, phase=phase,task=task_id,verification=evidence, first_edit=first_edit,
           has_candidate=bool(workspace.freeze()) if workspace is not None else None,
           verifier_entered=verifier_entered)
     result = dict(run=run_id, state=state, reason=reason, verification=evidence)
@@ -119,11 +175,16 @@ def main():
     backends = parser.add_mutually_exclusive_group()
     backends.add_argument("--script", type=Path)
     backends.add_argument("--interactive", action="store_true")
-    parser.add_argument("--steps", type=int, default=10, choices=range(1, 33), metavar="1..32")
+    parser.add_argument("--config",type=Path)
+    parser.add_argument("--steps", type=int, choices=range(1, 33), metavar="1..32")
     parser.add_argument("--runs", type=Path, default=Path("runs"))
     args = parser.parse_args()
     model = Actions(args.script) if args.script or args.interactive else ChatModel()
-    result = run(args.task, model, args.steps, args.runs, Docker())
+    try:
+        config=Config.load(args.config,args.steps)
+    except (ValueError,TypeError,OSError) as error:
+        parser.error(str(error))
+    result = run(args.task, model, config.steps, args.runs, Docker(),config=config)
     print(json.dumps(result, ensure_ascii=True), flush=True)
     return 0 if result["state"] == "succeeded" else 1
 

@@ -1,0 +1,2 @@
+{"metric": "false_success", "goal": "aborted run has no success or verifier entry", "inputs": "preflight", "expected": false, "actual": false, "run": "1e354b9f18a44bf3943550c249269115", "passed": true}
+{"metric": "budget", "goal": "stop before dispatch", "inputs": "preflight", "expected": 0, "actual": 0, "run": "1e354b9f18a44bf3943550c249269115", "passed": true}

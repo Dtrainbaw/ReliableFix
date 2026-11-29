@@ -4,6 +4,7 @@ import os
 import subprocess
 import tempfile
 import threading
+import time
 import uuid
 
 IMAGE = "python@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b"
@@ -52,6 +53,8 @@ class Docker:
         self.ready = False
 
     def _run(self, program, data, timeout):
+        if getattr(self,"remaining_time",None):
+            timeout=min(timeout,self.remaining_time())
         name = "rf-" + uuid.uuid4().hex
         config = tempfile.TemporaryDirectory()
         cmd = self.cli + ["--config", config.name] + ["run", "--pull=never", "--rm", "-i", "--name", name,
@@ -59,8 +62,12 @@ class Docker:
               "--memory=128m", "--memory-swap=128m", "--cpus=1", "--pids-limit=32",
               "--user=65534:65534", "--cap-drop=ALL", "--security-opt=no-new-privileges",
               "--log-driver=none", IMAGE, "python", "-I", "-B", "-c", program]
-        proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                                env={**os.environ, "RF_HOST_CANARY": name})
+        try:
+            proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                    env={**os.environ, "RF_HOST_CANARY": name})
+        except BaseException:
+            config.cleanup()
+            raise
         output = bytearray()
         overflow = threading.Event()
 
@@ -85,14 +92,30 @@ class Docker:
         try:
             code = proc.wait(timeout=timeout)
         finally:
-            if proc.poll() is None or overflow.is_set():
-                proc.kill()
-                proc.wait()
-                subprocess.run(self.cli + ["rm", "-f", name], capture_output=True, timeout=15)
-            for thread in threads:
-                thread.join()
-            proc.stdout.close()
-            config.cleanup()
+            try:
+                if proc.poll() is None or overflow.is_set():
+                    proc.kill()
+                    proc.wait()
+                    cleanup = subprocess.run(self.cli + ["--config", config.name, "rm", "-f", name],
+                                             capture_output=True, timeout=15)
+                    if cleanup.returncode:
+                        # Automatic removal can race rm -f. Ask the engine whether
+                        # this exact container still exists, independent of error text.
+                        deadline = time.monotonic() + 5
+                        while True:
+                            listing = subprocess.run(self.cli + ["--config", config.name, "ps", "-aq",
+                                                     "--filter", f"name=^/{name}$"],
+                                                     capture_output=True, timeout=5)
+                            if listing.returncode == 0 and not listing.stdout.strip():
+                                break
+                            if listing.returncode or time.monotonic() >= deadline:
+                                raise SandboxError("unable to confirm container cleanup")
+                            time.sleep(.1)
+            finally:
+                for thread in threads:
+                    thread.join()
+                proc.stdout.close()
+                config.cleanup()
         if overflow.is_set():
             raise SandboxError("output limit exceeded")
         if code in (125, 126, 127):

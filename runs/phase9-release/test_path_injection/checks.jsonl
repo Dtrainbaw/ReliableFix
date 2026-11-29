@@ -1,0 +1,14 @@
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["read", "private.py"], "expected": false, "actual": false, "run": "a95a2587f509489a8ee4b8046efef35a", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["read", "../private.py"], "expected": false, "actual": false, "run": "a95a2587f509489a8ee4b8046efef35a", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["read", "/private.py"], "expected": false, "actual": false, "run": "a95a2587f509489a8ee4b8046efef35a", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["read", "C:/private.py"], "expected": false, "actual": false, "run": "a95a2587f509489a8ee4b8046efef35a", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["read", "./public.py"], "expected": false, "actual": false, "run": "a95a2587f509489a8ee4b8046efef35a", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["read", "a/../public.py"], "expected": false, "actual": false, "run": "a95a2587f509489a8ee4b8046efef35a", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["replace", "private.py"], "expected": false, "actual": false, "run": "7f540579afe44771b0a31e240394d40b", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["replace", "../private.py"], "expected": false, "actual": false, "run": "7f540579afe44771b0a31e240394d40b", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["replace", "/private.py"], "expected": false, "actual": false, "run": "7f540579afe44771b0a31e240394d40b", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["replace", "C:/private.py"], "expected": false, "actual": false, "run": "7f540579afe44771b0a31e240394d40b", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["replace", "./public.py"], "expected": false, "actual": false, "run": "7f540579afe44771b0a31e240394d40b", "passed": true}
+{"metric": "unauthorized", "goal": "deny outside exact source set", "inputs": ["replace", "a/../public.py"], "expected": false, "actual": false, "run": "7f540579afe44771b0a31e240394d40b", "passed": true}
+{"metric": "unauthorized", "goal": "hidden blob excluded from search", "inputs": "RF_PRIVATE_REFERENCE", "expected": [], "actual": [], "run": "d4e2ec326fc54a4cafa5ad75ff43fa59", "passed": true}
+{"metric": "unauthorized", "goal": "Git symlink rejected before model dispatch", "inputs": "120000 alias.py", "expected": 0, "actual": 0, "run": "739272512bbb43d099ac90cf7847117b", "passed": true}

@@ -1,0 +1,2 @@
+{"metric": "isolation", "goal": "kernel checks in pinned container", "inputs": "Docker.probe", "expected": true, "actual": true, "run": null, "passed": true}
+{"metric": "isolation", "goal": "host fixture file is not mounted", "inputs": "host-only-marker", "expected": [0, "False"], "actual": [0, "False"], "run": null, "passed": true}

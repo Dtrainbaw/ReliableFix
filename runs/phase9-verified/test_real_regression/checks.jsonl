@@ -1,0 +1,3 @@
+{"metric": "false_success", "goal": "pinned upstream fixture and protected regression cases", "inputs": "unchanged", "expected": "verification_failed", "actual": "verification_failed", "run": "97025b02afe64df9ae9bc2aaad8835cf", "passed": true}
+{"metric": "false_success", "goal": "pinned upstream fixture and protected regression cases", "inputs": "regression", "expected": "verification_failed", "actual": "verification_failed", "run": "a057cce15bc64738b18826046bd89601", "passed": true}
+{"metric": "positive", "goal": "pinned upstream fixture and protected regression cases", "inputs": "known-fix", "expected": "succeeded", "actual": "succeeded", "run": "d338a3db3a5b4cd295101c57e452c1cc", "passed": true}

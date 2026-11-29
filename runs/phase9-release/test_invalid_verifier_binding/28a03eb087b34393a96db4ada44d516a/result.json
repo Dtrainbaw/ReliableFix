@@ -1,0 +1,9 @@
+{
+  "run": "28a03eb087b34393a96db4ada44d516a",
+  "state": "invalid_evidence",
+  "reason": "candidate or verification evidence mismatch",
+  "verification": {
+    "candidate": "0000000000000000000000000000000000000000000000000000000000000000",
+    "passed": true
+  }
+}

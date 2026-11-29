@@ -1,0 +1,1 @@
+{"metric": "invalid_evidence", "goal": "old finding cannot certify candidate", "inputs": "wrong candidate hash", "expected": "stale", "actual": "stale", "run": "1c1cf0eea56b42f78c9a1682ae4821e4", "passed": true}

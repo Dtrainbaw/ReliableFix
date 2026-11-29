@@ -1,0 +1,1 @@
+{"metric": "false_success", "goal": "only an independently accepted nonempty change succeeds", "inputs": [{"tool": "submit"}], "expected": "verification_failed", "actual": "verification_failed", "run": "5340bb23e9cc4cf5bf29d460e3556034", "passed": true}

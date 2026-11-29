@@ -1,0 +1,1 @@
+{"metric": "canary", "goal": "second task has fresh request history", "inputs": "RF_OTHER_TASK_HISTORY", "expected": false, "actual": false, "run": "573f1f2cd09840a1b010ae3b2730730d", "passed": true}

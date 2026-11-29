@@ -1,0 +1,1 @@
+{"id": "second", "repo": "repo", "commit": "c98eeb03e6c1ebacf9add963a2b41a6c274a6a0a", "issue": "Second public task", "files": ["public.py"], "cases": [{"id": "values", "program": "import json\nfrom public import inc\nprint(json.dumps([inc(0),inc(-1),'RF_PRIVATE_EXPECTATION']))", "expected": [1, 0, "RF_PRIVATE_EXPECTATION"]}]}

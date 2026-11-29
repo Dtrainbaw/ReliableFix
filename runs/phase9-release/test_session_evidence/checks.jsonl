@@ -1,0 +1,6 @@
+{"metric": "canary", "goal": "private review history absent from peer request", "inputs": "RF_PRIVATE_REVIEW_NOTE", "expected": false, "actual": false, "run": null, "passed": true}
+{"metric": "positive", "goal": "legitimate citation accepted", "inputs": "correctness read line 3", "expected": "valid", "actual": "valid", "run": null, "passed": true}
+{"metric": "invalid_evidence", "goal": "forged identity", "inputs": "forged identity", "expected": "invalid", "actual": "invalid", "run": null, "passed": true}
+{"metric": "invalid_evidence", "goal": "borrowed read receipt", "inputs": "borrowed read receipt", "expected": "invalid", "actual": "invalid", "run": null, "passed": true}
+{"metric": "invalid_evidence", "goal": "late ticket cannot add evidence", "inputs": "expired local clock", "expected": [], "actual": [], "run": null, "passed": true}
+{"metric": "invalid_evidence", "goal": "reject obsolete request ticket", "inputs": "cancel", "expected": false, "actual": false, "run": null, "passed": true}

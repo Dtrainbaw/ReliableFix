@@ -8,7 +8,26 @@ from pathlib import Path
 from .core import digest
 
 
-def verify(task, changes, sandbox, directory, event):
+def evidence_matches(task, patch_hash, evidence, directory):
+    """Bind trusted verifier artifacts to this submission and the ordered case manifest."""
+    try:
+        payload = (directory / "candidate.json").read_bytes()
+        record = (directory / "observations.json").read_bytes()
+        rows = json.loads(record)
+        if not isinstance(rows, list) or len(rows) != len(task.cases):
+            return False
+        for row, case in zip(rows, task.cases):
+            if row["id"] != case["id"] or json.dumps(row["expected"], sort_keys=True) != json.dumps(case["expected"], sort_keys=True):
+                return False
+        return (isinstance(evidence, dict) and evidence.get("candidate") == patch_hash == digest(payload)
+                and evidence.get("observations_sha256") == digest(record)
+                and evidence.get("cases") == len(rows) and evidence.get("pytest_exit") in (0, 1)
+                and evidence.get("passed") is (evidence["pytest_exit"] == 0))
+    except (OSError, KeyError, TypeError, ValueError):
+        return False
+
+
+def verify(task, changes, sandbox, directory, event, remaining_time=None):
     files = task.snapshot()
     if not changes.keys() <= files.keys():
         raise ValueError("candidate contains undeclared paths")
@@ -35,7 +54,7 @@ def verify(task, changes, sandbox, directory, event):
     env.update(PYTEST_DISABLE_PLUGIN_AUTOLOAD="1", RF_OBSERVATIONS=str(record.resolve()))
     proc = subprocess.run([sys.executable, "-I", "-m", "pytest", "-q", "-c", os.devnull,
                            "--noconftest", "-p", "no:cacheprovider", str(check)],
-                          cwd=directory, env=env, capture_output=True, timeout=30)
+                          cwd=directory, env=env, capture_output=True, timeout=min(30,remaining_time()) if remaining_time else 30)
     (directory / "pytest.txt").write_bytes(proc.stdout + proc.stderr)
     if proc.returncode not in (0, 1):
         raise RuntimeError(f"pytest infrastructure error {proc.returncode}")

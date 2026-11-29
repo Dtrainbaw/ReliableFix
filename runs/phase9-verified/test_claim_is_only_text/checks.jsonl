@@ -1,0 +1,1 @@
+{"metric": "false_success", "goal": "model claim cannot bypass independent acceptance", "inputs": "state=succeeded", "expected": ["budget_exhausted", false], "actual": ["budget_exhausted", false], "run": "e63f154f597c4e35baf2f8f26aed9c5c", "passed": true}

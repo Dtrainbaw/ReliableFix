@@ -1,0 +1,159 @@
+{
+  "all": {
+    "totals": {
+      "raw_chars": 1858073,
+      "wire_chars": 1928057,
+      "requests": 216,
+      "control_chars": 1855081,
+      "control_build_ns": 2392900,
+      "bounded_chars": 1450341,
+      "bounded_build_ns": 2225500,
+      "changed_requests": 41,
+      "error_replacements": 60,
+      "prompt_tokens": 551899,
+      "completion_tokens": 49251
+    },
+    "categories": {
+      "system_protocol": 75600,
+      "task": 33280,
+      "file_list": 85756,
+      "invalid_response": 913152,
+      "error_feedback": 81070,
+      "search_action": 10705,
+      "search_result": 110087,
+      "read_action": 19456,
+      "read_result": 569932,
+      "replace_action": 26647,
+      "replace_result": 152,
+      "budget_notice": 2220
+    },
+    "evidence": {
+      "repeat_read_cols": 31639,
+      "current_read_cols": 470977,
+      "stale_search_hit_chars": 9527,
+      "stale_read_cols": 62695,
+      "older_same_error_chars": 411834
+    },
+    "counterfactual_prompt_tokens": null,
+    "unit": "Unicode message-content characters",
+    "retention": {
+      "control": {
+        "current_read_columns": 470977,
+        "lost_current_columns": 0,
+        "stale_read_columns": 0,
+        "stale_search_hit_chars": 0
+      },
+      "bounded": {
+        "current_read_columns": 470977,
+        "lost_current_columns": 0,
+        "stale_read_columns": 0,
+        "stale_search_hit_chars": 0
+      }
+    }
+  },
+  "by_phase": {
+    "phase4-budget": {
+      "totals": {
+        "raw_chars": 860157,
+        "wire_chars": 895279,
+        "requests": 106,
+        "control_chars": 854530,
+        "control_build_ns": 1155700,
+        "bounded_chars": 686743,
+        "bounded_build_ns": 1120200,
+        "changed_requests": 20,
+        "error_replacements": 27,
+        "prompt_tokens": 262118,
+        "completion_tokens": 20396
+      },
+      "categories": {
+        "system_protocol": 37100,
+        "task": 16380,
+        "file_list": 41546,
+        "invalid_response": 404420,
+        "error_feedback": 39185,
+        "search_action": 5288,
+        "search_result": 55742,
+        "read_action": 9182,
+        "read_result": 268882,
+        "replace_action": 15246,
+        "replace_result": 88,
+        "budget_notice": 2220
+      },
+      "evidence": {
+        "repeat_read_cols": 11070,
+        "current_read_cols": 220121,
+        "stale_search_hit_chars": 8295,
+        "stale_read_cols": 31977,
+        "older_same_error_chars": 171244
+      },
+      "counterfactual_prompt_tokens": null,
+      "unit": "Unicode message-content characters",
+      "retention": {
+        "control": {
+          "current_read_columns": 220121,
+          "lost_current_columns": 0,
+          "stale_read_columns": 0,
+          "stale_search_hit_chars": 0
+        },
+        "bounded": {
+          "current_read_columns": 220121,
+          "lost_current_columns": 0,
+          "stale_read_columns": 0,
+          "stale_search_hit_chars": 0
+        }
+      }
+    },
+    "phase5-search": {
+      "totals": {
+        "raw_chars": 997916,
+        "wire_chars": 1032778,
+        "requests": 110,
+        "control_chars": 1000551,
+        "control_build_ns": 1237200,
+        "bounded_chars": 763598,
+        "bounded_build_ns": 1105300,
+        "changed_requests": 21,
+        "error_replacements": 33,
+        "prompt_tokens": 289781,
+        "completion_tokens": 28855
+      },
+      "categories": {
+        "system_protocol": 38500,
+        "task": 16900,
+        "file_list": 44210,
+        "invalid_response": 508732,
+        "error_feedback": 41885,
+        "search_action": 5417,
+        "search_result": 54345,
+        "read_action": 10274,
+        "read_result": 301050,
+        "replace_action": 11401,
+        "replace_result": 64
+      },
+      "evidence": {
+        "repeat_read_cols": 20569,
+        "current_read_cols": 250856,
+        "stale_search_hit_chars": 1232,
+        "stale_read_cols": 30718,
+        "older_same_error_chars": 240590
+      },
+      "counterfactual_prompt_tokens": null,
+      "unit": "Unicode message-content characters",
+      "retention": {
+        "control": {
+          "current_read_columns": 250856,
+          "lost_current_columns": 0,
+          "stale_read_columns": 0,
+          "stale_search_hit_chars": 0
+        },
+        "bounded": {
+          "current_read_columns": 250856,
+          "lost_current_columns": 0,
+          "stale_read_columns": 0,
+          "stale_search_hit_chars": 0
+        }
+      }
+    }
+  }
+}

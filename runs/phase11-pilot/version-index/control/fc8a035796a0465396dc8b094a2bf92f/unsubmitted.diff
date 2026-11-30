@@ -1,0 +1,10 @@
+--- a/src/semver/version.py
++++ b/src/semver/version.py
+@@ -10,6 +10,7 @@
+     Optional,
+     Pattern,
+     SupportsInt,
++    SupportsIndex,
+     Tuple,
+     Union,
+     cast,

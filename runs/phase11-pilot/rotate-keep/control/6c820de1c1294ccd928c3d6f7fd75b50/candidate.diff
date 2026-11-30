@@ -1,0 +1,14 @@
+--- a/boltons/fileutils.py
++++ b/boltons/fileutils.py
+@@ -722,9 +722,8 @@
+     for orig_name, kept_name in reversed(list(zip(fns, fns[1:]))):
+         if not os.path.exists(orig_name):
+             continue
++        if os.path.exists(kept_name):
++            os.remove(kept_name)
+         os.rename(orig_name, kept_name)
+ 
+-    if os.path.exists(kept_names[-1]):
+-        os.remove(kept_names[-1])
+-
+     return

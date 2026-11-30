@@ -1,0 +1,20 @@
+{
+  "probe": {
+    "network": true,
+    "memory": true,
+    "cpu": true,
+    "pids": true,
+    "nonroot": true,
+    "readonly": true,
+    "no_caps": true,
+    "no_new_privs": true,
+    "secrets": true,
+    "verifier_private": true
+  },
+  "account_available": true,
+  "currency": "CNY",
+  "billing_guard": "per request, peak cache miss",
+  "calls": 60,
+  "tokens": 600000,
+  "max_estimated_usd": "0.290592"
+}

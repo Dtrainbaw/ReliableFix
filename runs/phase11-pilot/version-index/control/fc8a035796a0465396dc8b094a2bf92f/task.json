@@ -1,0 +1,35 @@
+{
+  "id": "version-index",
+  "repo": "../../experiments/semver-heldout.git",
+  "commit": "f3c7138120d7f49e190bd7c555c6e7eb155b482d",
+  "issue": "Version should accept objects implementing the Python index protocol for component access and slices. Preserve the existing rule for negative indices.",
+  "files": [
+    "src/semver/__about__.py",
+    "src/semver/__init__.py",
+    "src/semver/__main__.py",
+    "src/semver/_deprecated.py",
+    "src/semver/_types.py",
+    "src/semver/cli.py",
+    "src/semver/version.py"
+  ],
+  "cases": [
+    {
+      "id": "slice",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom semver import Version\nclass Index:\n    def __init__(self,n):\n        self.n=n\n    def __index__(self):\n        return self.n\nv=Version.parse('4.7.9')\nprint(json.dumps(v[Index(0):Index(2)]))",
+      "expected": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": "scalar",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom semver import Version\nclass Index:\n    def __init__(self,n):\n        self.n=n\n    def __index__(self):\n        return self.n\nv=Version.parse('4.7.9')\nprint(json.dumps(v[Index(1)]))",
+      "expected": 7
+    },
+    {
+      "id": "negative",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom semver import Version\nclass Index:\n    def __init__(self,n):\n        self.n=n\n    def __index__(self):\n        return self.n\nv=Version.parse('4.7.9')\ntry: v[-1]\nexcept IndexError: print(json.dumps('rejected'))",
+      "expected": "rejected"
+    }
+  ]
+}

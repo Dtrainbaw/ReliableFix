@@ -1,0 +1,41 @@
+{
+  "id": "inherited-cache",
+  "repo": "../../experiments/cachetools-heldout.git",
+  "commit": "aa73a19299432530eb9b1c0f9acecde6ad96c9e0",
+  "issue": "An override calling a cached parent method works on the first invocation but later direct calls can skip the override. Preserve normal per-instance memoization and parent dispatch.",
+  "files": [
+    "src/cachetools/__init__.py",
+    "src/cachetools/_cached.py",
+    "src/cachetools/_cachedmethod.py",
+    "src/cachetools/func.py",
+    "src/cachetools/keys.py"
+  ],
+  "cases": [
+    {
+      "id": "second-call",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom cachetools import cachedmethod\nclass Base:\n    def __init__(self):\n        self.cache = {}\n    @cachedmethod(lambda obj: obj.cache)\n    def value(self,x):\n        return x * 3\nclass Child(Base):\n    def value(self,x):\n        return super().value(x) + 2\nc=Child()\nprint(json.dumps([c.value(2),c.value(2),c.value(3)]))",
+      "expected": [
+        8,
+        8,
+        11
+      ]
+    },
+    {
+      "id": "parent-first",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom cachetools import cachedmethod\nclass Base:\n    def __init__(self):\n        self.cache = {}\n    @cachedmethod(lambda obj: obj.cache)\n    def value(self,x):\n        return x * 3\nclass Child(Base):\n    def value(self,x):\n        return super().value(x) + 2\nc=Child()\nprint(json.dumps([super(Child,c).value(2),c.value(2)]))",
+      "expected": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "base",
+      "program": "import sys,json\nsys.path.insert(0,'/tmp/src')\nfrom cachetools import cachedmethod\nclass Base:\n    def __init__(self):\n        self.cache = {}\n    @cachedmethod(lambda obj: obj.cache)\n    def value(self,x):\n        return x * 3\nclass Child(Base):\n    def value(self,x):\n        return super().value(x) + 2\nb=Base()\nprint(json.dumps([b.value(2),b.value(2),len(b.cache)]))",
+      "expected": [
+        6,
+        6,
+        1
+      ]
+    }
+  ]
+}

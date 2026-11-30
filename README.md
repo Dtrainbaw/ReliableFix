@@ -1,6 +1,6 @@
 # ReliableFix
 
-ReliableFix 接收固定 Git 提交上的 Python 缺陷，通过受控工具形成候选，在隔离环境执行后由独立验证器裁决。阶段十已冻结 6 道保留题和单变量配对设计；最终真实模型评测待授权。第一次使用请从 [安装、运行与五条演示路径](docs/deployment.md) 开始。[架构与信任边界](docs/adr-integration.md)
+ReliableFix 接收固定 Git 提交上的 Python 缺陷，通过受控工具形成候选，在隔离环境执行后由独立验证器裁决。阶段十已冻结 6 道保留题和单变量配对设计；其中三题已完成真实配对，词面与 AST 两组各通过 1/3。[逐题实验记录](runs/phase11-pilot/)。第一次使用请从 [安装、运行与五条演示路径](docs/deployment.md) 开始。[架构与信任边界](docs/adr-integration.md)
 
 阶段九正式 CLI 支持 `--config configs/base.json`，通过 `configs/shadow.json` 可以观察同一修复过程；本地双视角规则审查使用 `configs/review.json`。在项目根目录运行 `python -m benchmark.security_eval run runs/my-new-eval` 可执行含真实 Docker 的全量评测并归档逐项结果。[配置与架构](docs/adr-integration.md)
 
